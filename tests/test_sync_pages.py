@@ -89,11 +89,12 @@ class NotLivePage20Nov(unittest.TestCase):
         self.assertIn(["gh", "workflow", "disable", "pick.yml", "-R", "nithiyananthamQA/tiruvallurminnal-autopost"], calls)
         self.assertEqual(sum("disable" in c for c in calls), 1)
 
-    def test_full_news_page_values(self):
+    def test_power_cut_page_values(self):      # owner 30 Nov: Tiruvallur is a power-cut page now
         import json, make_page
         sys.path.insert(0, str(ROOT / "districts"))
         d, PL = make_page.page_values("tiruvallur")
-        self.assertIsNone(d.get("jobs"))      # every job, like Chennai
+        self.assertEqual(make_page.PAGE["tiruvallur"]["jobs"], make_page.POWERCUT_JOBS)
+        self.assertNotIn("cover_sub", d)
         cfg = make_page.config_values(json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8")), d, PL)
         self.assertEqual(cfg["instagram"]["shared_token_page"], "")      # its own Meta app token
         src = make_page.allnews_values((ROOT / "research_free" / "allnews.py").read_text(encoding="utf-8"), d, PL)

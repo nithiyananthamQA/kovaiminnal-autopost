@@ -38,13 +38,14 @@ PAGE = {"chennai": {"fb_page_id": "1450975134763291", "repo": "nithiyananthamQA/
                   "repo": "nithiyananthamQA/salemminnal-autopost", "folder": "salemminnal",
                   "bot": "salemminnal-bot", "own_token": True, "ref": "news360-tn/salem360-autopost",
                   "jobs": POWERCUT_JOBS},
-        # owner 20 Nov: "this district is for full news like others" - every job (like Chennai), its OWN Meta app token + Apps Script and
-        # its OWN free AI accounts (new e-mail; secrets from the TIRUVALLUR_* lines of .env). The reference has no Tiruvallur page (no `ref`).
-        # gold_city: the gold-rate sites have no Tiruvallur page (3 of 4 answer 404, 20 Nov) - the Chennai rate is read.
+        # owner 30 Nov: Tiruvallur is a POWER-CUT page ("salem also use the seperate ai setup becuase there is more to come unders this
+        # powercut") - it was planned as full news on 20 Nov. All power-cut pages share ONE separate AI set (.env POWERCUT_*) and ONE Apps
+        # Script (apps_script/Code.powercut.gs = Salem's own script, same URL; the page is the key's ending). The reference has no Tiruvallur
+        # page (no `ref`). Runs on the owner's Cloudflare account, never on GitHub Actions.
         "tiruvallur": {"fb_page_id": "1455129871018647", "ig_user_id": "",      # 20 Nov: Facebook page made by Claude (profile 61596457243906)
                        "handle": "tiruvallur_minnal",
                        "repo": "nithiyananthamQA/tiruvallurminnal-autopost", "folder": "tiruvallurminnal",
-                       "bot": "tiruvallurminnal-bot", "own_token": True, "gold_city": "chennai",
+                       "bot": "tiruvallurminnal-bot", "own_token": True, "jobs": POWERCUT_JOBS,
                        "live": False}}      # owner 20 Nov: "dont live as of now ... only finish setups" - no job runs (timer, sync) until True
 
 # owner 18 Nov ("chennai is the most populated city ... add even more small areas", suburbs: yes): the copy had only "சென்னை" as a
@@ -93,7 +94,7 @@ AREAS = {"chennai": {
     "politics": ["தவெக", "திமுக", "அதிமுக", "பாஜக", "காங்கிரஸ்", "நாம் தமிழர்", "பாமக", "விசிக", "மதிமுக", "தேமுதிக", "சட்டப்பேரவை",
                  "தலைமைச் செயலக", "ஆளுநர்"],
 },
-    # owner 20 Nov (full-news page): Tiruvallur district = 9 taluks since the 2018 Chennai expansion - Avadi, Poonamallee, Tiruvallur,
+    # owner 20 Nov: Tiruvallur district = 9 taluks since the 2018 Chennai expansion - Avadi, Poonamallee, Tiruvallur,
     # Uthukottai, Ponneri, Gummidipoondi, Tiruttani, Pallipattu, R.K. Pet. Avadi / Poonamallee / Thiruverkadu / Minjur / Redhills are in
     # Chennai's list too (the suburbs people call Chennai) - owner 20 Nov: such news goes on both pages. Names that are also towns
     # elsewhere (திருவாலங்காடு, பூண்டி alone, அத்திப்பட்டு, வல்லூர், ஆரம்பாக்கம்) are left out.
@@ -122,11 +123,11 @@ AREAS = {"chennai": {
                   "சென்னை-கொல்கத்தா", "சென்னை - கொல்கத்தா", "சென்னை வெளிவட்ட சாலை", "சென்னை புறவழிச்சாலை", "near Chennai"],
 }}
 
-SKIP = re.compile(r"^(districts/|apps_script/Code\.districts\.gs$|\.github/workflows/district_powercut\.yml$|tests/test_district|"
+SKIP = re.compile(r"^(districts/|apps_script/Code\.(districts|powercut)\.gs$|\.github/workflows/district_powercut\.yml$|tests/test_district|"
                   r"tests/test_districts|tests/test_kovai_timer|tests/test_kovai_unified|research_free/archive/|research_free/results/|poster/insights/history\.json$|poster/fb_posted/|"
                   r"poster/prebuilt/|poster/fixed/|poster/queue|poster/story_shared\.json$|poster/comments_ignored\.json$|goldrate/state/posted_|"
                   r"rasipalan/state/|LIVE$|research_free/ENABLED$|\.last_check$|docs/(GO_LIVE_CHENNAI|KOVAI_AUDIT|SETUP_KOVAI_MINNAL)\.md$|"
-                  r"brand/|tools/make_page\.py$|tools/make_brand\.py$|tools/meta_fb_token\.sh$|tools/sync_pages\.py$|tests/test_sync_pages\.py$|workers/|tools/make_timer\.py$|tests/test_timer_worker\.py$)")
+                  r"brand/|tools/make_page\.py$|tools/make_brand\.py$|tools/meta_fb_token\.sh$|tools/sync_pages\.py$|tests/test_sync_pages\.py$|tests/test_powercut_bridge\.py$|tests/powercut_bridge_harness\.js$|workers/|tools/make_timer\.py$|tests/test_timer_worker\.py$)")
 TEXT = re.compile(r"\.(py|yml|yaml|json|md|gs|txt|sh|html|css|js|cfg|toml)$|^[A-Z_]+$|^\.gitignore$")
 # tests of Kovai's own places / city-only rule / the district engine: the word swap makes them meaningless on another page
 KOVAI_ONLY_TESTS = {"test_regressions.py": ["test_posting_gate_city_only", "test_towns_outside_the_city_skipped", "test_places",

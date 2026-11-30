@@ -97,6 +97,11 @@ bot salem-bot, Sheet "Salem Minnal Log", repo nithiyananthamQA/salemminnal-autop
 - Kovai-place tests fail on a page with the reference's lists → REF_PLACE_TESTS skip them (make_page).
 - Worker TIMER_URL/TIMER_KEY are not in .env → the page's posting chain sleeps on GitHub (11 min) when 2+ cuts wait. Fix later.
 
+**30 Nov - every power-cut page after Salem (owner: one AI set + one Apps Script):** skip F.1-F.4. PAGE entry with `jobs: POWERCUT_JOBS`
+→ `python3 districts/make_powercut_bridge.py` → owner pastes the code into the "Salem Minnal bridge" script and deploys a NEW VERSION of the
+same deployment (URL stays). BRIDGE_URL = POWERCUT_BRIDGE_URL, BRIDGE_KEY = POWERCUT_BRIDGE_KEY + ".<key>". AI secrets = POWERCUT_*.
+Jobs run on Cloudflare, never on GitHub Actions.
+
 ## FULL-NEWS PAGE (Tiruvallur, 20 Nov 2026; owner: "this district is for full news like others") - the one-day runbook above, plus:
 
 - texts in districts/districts.json are the NEWS ones (ig_name `<City> Minnal | <City> News`, ig_bio / fb_intro like Chennai's, `cover_sub`

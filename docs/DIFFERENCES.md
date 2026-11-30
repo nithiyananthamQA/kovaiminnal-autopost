@@ -24,6 +24,10 @@ posting starts - a power-cut-only page has no pick round (his pages have autofix
 powercut.py notices are "picked" and skipped every date check, so a late-lifted hold could post a finished cut (his code has this gap).
 NOT yet ported: picked_wrong_district (23 Nov), 28-29 Nov posting rules / backend / campaigns / YouTube.
 
+Also ported (owner 30 Nov): **77703119 (NVIDIA pictures without 'seed')** - checked live: with seed 422, without 200. Ours: ONE Apps Script
+for every power-cut page (districts/make_powercut_bridge.py, replaces the code of Salem's own script; the page is the key's ending) and one
+separate AI set (.env POWERCUT_*). Tiruvallur = power cuts only (was planned as full news on 20 Nov).
+
 ## 1. Owner's choice: reel template and voice (owner 17 Nov: "voice and video template is ours")
 
 - Reel design v5 (reel/reel5.py on reel4.py): our layout, top strip, place pin, no footer; our own music bed (tools/make_music.py,
