@@ -18,6 +18,12 @@ gold reel / 360 clock design = template, not taken).
 - Posting gap: the reference posts every ready news of a window at once (c9cf170a, config posting.spacing_min 0); we keep 12 minutes
   between posts (not ported - owner to decide: 0 = his way, 7-10 reels in one burst when a window opens).
 
+Also ported (owner 30 Nov "fix the salem"): **40683a44 + abb99e6b (27 Nov) power cuts are never missed** - a held cut is written again
+(autofix.py powercut), judged by its cut day, cancellations / changes post too. Ours on top: (1) in EVERY powercut.yml check, saved before
+posting starts - a power-cut-only page has no pick round (his pages have autofix.yml every 30 minutes); (2) post.power_cut_notice_over -
+powercut.py notices are "picked" and skipped every date check, so a late-lifted hold could post a finished cut (his code has this gap).
+NOT yet ported: picked_wrong_district (23 Nov), 28-29 Nov posting rules / backend / campaigns / YouTube.
+
 ## 1. Owner's choice: reel template and voice (owner 17 Nov: "voice and video template is ours")
 
 - Reel design v5 (reel/reel5.py on reel4.py): our layout, top strip, place pin, no footer; our own music bed (tools/make_music.py,

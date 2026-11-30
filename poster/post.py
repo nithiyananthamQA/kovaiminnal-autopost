@@ -340,6 +340,46 @@ def owner_picked(row):
     return any("C" + hashlib.sha1(x.encode()).hexdigest()[:7] in _PICKED for x in forms)
 
 
+def _source_ids(row):
+    u = str(row.get("source") or "").strip()
+    if not u:
+        return set()
+    import hashlib
+    forms = {u, u.replace("://www.dinamalar", "://l-www.dinamalar"), u.replace("://l-www.dinamalar", "://www.dinamalar"),
+             u.replace("/amp/story/", "/"), u.rstrip("/")}
+    return {"C" + hashlib.sha1(x.encode()).hexdigest()[:7] for x in forms}
+
+
+def power_cut_notice_over(row, today=None):
+    """owner 30 Nov (Salem): the notices of research_free/powercut.py count as owner-picked and skipped EVERY date check, so a held notice
+    written again days later (autofix.py powercut) could go out after its cut. Judged by the cut day powercut.py saved; on the day itself it
+    is not posted either (owner 19 Nov: only before its day). Other picked news is not touched. '' = still ahead."""
+    try:
+        done = json.loads((ROOT / "research_free" / "archive" / "powercut_state.json").read_text(encoding="utf-8")).get("done", {})
+    except Exception:
+        return ""
+    today = (today or datetime.now(IST).date()).isoformat()
+    for i in _source_ids(row):
+        day = str((done.get(i) or {}).get("cut_day") or "")
+        if day and day <= today:
+            return f"stale: the power cut was on {day} - over" if day < today else f"stale: power cut is today ({day}) - posted only before its day"
+    return ""
+
+
+def power_cut_day_passed(row, nd=None):
+    """owner 27 Nov (Tirupur RN-259, a 25 Nov cut posted on 27 Nov): a power cut is judged by its CUT day on every path - also a
+    'manual' link (the power-cut job files its notices as manual links, and a manual link skipped the age check). '' = not over."""
+    import freshness
+    head = f"{row.get('headline_ta') or ''} {row.get('headline_en') or ''}"
+    if not re.search(r"மின்\s*தடை|மின்தடை|மின்\s*நிறுத்த|மின்\s*வெட்டு|power\s*(cut|shut)", head, re.I):
+        return ""
+    pub = row.get("published") or (nd.isoformat() if nd else "")
+    day, _ = freshness.cut_day(head, pub)
+    if day and day < datetime.now(IST).date():
+        return f"stale: the power cut was on {day:%d %b} - over"
+    return ""
+
+
 def _skip_reason_base(row):
     """'' = fine to post. Otherwise why this story must not go out: its announced date has passed (power cut, job fair, 'today' news ...),
     or the same news was already posted under another story id."""
@@ -351,6 +391,9 @@ def _skip_reason_base(row):
         ki = known_issues.problems(fixed)
         if ki:
             return f"known issue {ki[0][0]}: {ki[0][1]}"
+    over = power_cut_notice_over(row)
+    if over:
+        return over
     if owner_picked(row):
         return ""
     f = filed_at(row)
@@ -358,6 +401,9 @@ def _skip_reason_base(row):
     nd = freshness.news_date(row.get("published"), row.get("source"), f)
     manual = "manual" in " ".join(str(row.get(k) or "") for k in ("notes", "batch", "review", "source")).lower()
     max_age = int(os.environ.get("POST_MAX_AGE_DAYS", "1") or 1)      # owner 29 Oct 18:29: Coimbatore 0 = only news published TODAY
+    over = power_cut_day_passed(row, nd)
+    if over:
+        return over
     if not manual and max_age == 0 and not nd:
         return "stale: no publish date known - today's news only"
     if (nd and not manual and (datetime.now(IST).date() - nd).days > max_age      # owner: only today's (or yesterday's) news is posted
@@ -2230,7 +2276,8 @@ _ARTICLE_TEXT = {}
 def _location_still_wrong(row, problem):
     """owner 2 Nov (RN-284 'பரமத்தி வேலூர்' vs the article's 'ப.வேலுார்'): a 'location not in the article' note saved before the check was
     fixed is judged again against the article with today's check. Article not readable -> the note stands (held)."""
-    if not problem.startswith("not grounded: location"):
+    kind = next((k for k in ("not grounded: location", "not grounded: place word") if problem.startswith(k)), "")      # owner 27 Nov: place word too (RN-259)
+    if not kind:
         return True
     src = str(row.get("source") or "").strip()
     if not src.startswith("http"):
@@ -2245,8 +2292,9 @@ def _location_still_wrong(row, problem):
         if len(art) < 200:
             return True
         sp = json.loads(row.get("slides_spec") or "{}")
-        now = [p for p in validate.grounding_problems({"slides_spec": sp, "tamil_headline": "", "reel_script": "", "caption": ""}, art)
-               if p.startswith("not grounded: location")]
+        head = str(row.get("headline_ta") or "") if kind.endswith("word") else ""
+        now = [p for p in validate.grounding_problems({"slides_spec": sp, "tamil_headline": head, "reel_script": "", "caption": ""}, art)
+               if p.startswith(kind)]
         if not now:
             log("hold lifted:", row.get("story_id"), "-", problem[:80], "- the location IS in the article (checked again)")
         return bool(now)
@@ -2348,7 +2396,10 @@ def skip_reason(row):
 
 
 def change_hold(row):
-    """owner 11 Nov: a power-cut cancellation / postponement is posted ONLY when this page posted that power cut before"""
+    """owner 11 Nov: a power-cut cancellation / postponement is posted ONLY when this page posted that power cut before.
+    owner 27 Nov ("power shutdown already announced but cancelled - that news also post it"): every cancellation / change is posted
+    (its cut day is checked like any power cut, power_cut_day_passed) - this hold is off."""
+    return ""
     import freshness
     head = " ".join(str(row.get(k) or "") for k in ("headline_ta", "headline_en"))
     if not freshness.cut_change(head):
