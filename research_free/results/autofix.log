@@ -1,9 +1,9 @@
-21:08:08 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-21:08:12 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-21:08:17 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-21:08:19 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-21:08:22 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
-21:08:32 1 held news to fix: ['RN-468']
+01:07:20 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+01:07:29 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+01:07:38 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+01:07:41 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+01:07:48 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
+01:08:06 1 held news to fix: ['RN-468']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -22,50 +22,32 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-dead for this round: groq/qwen/qwen3.8-27b
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script and caption say the incident happened at Rottikkadai, but the article only says Rottikkadai is the area near Valparai and does not place the 7:50 pm incident specifically there; the article places it near the anganwadi (this is a mild place mismatch worth checking).
-  The caption adds a 'மக்கள் கவனத்திற்கு' safety advisory asking students and people living near forest areas to be careful, which is not in the article.
-  The caption's English line 'Leopard carries off cat in Valparai residential area | Coimbatore news' is an addition not in the article (not Tamil text, but an unsupported claim of framing).
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script and caption say the incident happened at Rottikkadai, but the article only says Rottikkadai is the area near Valparai and does not place the 7:50 pm incident specifically there; the article places it near the anganwadi (this is a mild place mismatch worth checking).
-  fact-check: The caption adds a 'மக்கள் கவனத்திற்கு' safety advisory asking students and people living near forest areas to be careful, which is not in the article.
-  fact-check: The caption's English line 'Leopard carries off cat in Valparai residential area | Coimbatore news' is an addition not in the article (not Tamil text, but an unsupported claim of framing).
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 1 problems
-  The reel_script states 'மக்கள் நிம்மதியிழந்துள்ளனர்' (residents have lost peace of mind), a paraphrase that is close to the article's 'நிம்மதியிழந்து தவிக்கிறோம' but is attributed as a general statement; minor. The main problem: the caption's 'நடவடிக்கை' line states that residents demand action, which is accurate, but the caption's closing English line 'Leopard carries off cat in Valparai residential area' is not part of the Tamil text and adds an English headline not checked against the article beyond the same facts, which is acceptable. The actual error: the caption and reel_script describe the cat as an ordinary 'பூனை' while the article says 'பூனையை' - consistent. No verified factual errors remain beyond the minor wording point above.
 claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  fact-check: The reel_script states 'மக்கள் நிம்மதியிழந்துள்ளனர்' (residents have lost peace of mind), a paraphrase that is close to the article's 'நிம்மதியிழந்து தவிக்கிறோம' but is attributed as a general statement; minor. The main problem: the caption's 'நடவடிக்கை' line states that residents demand action, which is accurate, but the caption's closing English line 'Leopard carries off cat in Valparai residential area' is not part of the Tamil text and adds an English headline not checked against the article beyond the same facts, which is acceptable. The actual error: the caption and reel_script describe the cat as an ordinary 'பூனை' while the article says 'பூனையை' - consistent. No verified factual errors remain beyond the minor wording point above.
+  caption must contain the exact follow line
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script and slides_spec say the incident happened in Rottikkadai, but the article only says the leopard entered a residential area near Valparai and does not name the Rottikkadai area as the place of the cat incident; it mentions Rottikkadai only as the general area where the leopard frequently comes (the article's place for the cat incident is an unnamed residential area near the Anganwadi).
-  The reel_script states the cat was carried off in the Rottikkadai area near an Anganwadi, which conflates the general area and the specific incident location.
-  The caption's account of the incident ("ரொட்டிக்கடை பகுதியில் குடியிருப்புக்குள் நுழைந்த சிறுத்தை... அங்கன்வாடி அருகே") merges the general area with the specific event, mixing two facts into one sentence.
-  The slides_spec describes the cat as a 'வளர்ப்பு பூனை' (pet cat); the article says the leopard took a pet/cat from homes generally, which is acceptable, but the reel_script's 'ஒரு பூனையைக்' is fine; no clear error here, so this is not a problem.
-  The caption's 'மக்கள் கவனத்திற்கு' advice (keep pets indoors, school children be careful) is an invented safety recommendation not present in the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script and slides_spec say the incident happened in Rottikkadai, but the article only says the leopard entered a residential area near Valparai and does not name the Rottikkadai area as the place of the cat incident; it mentions Rottikkadai only as the general area where the leopard frequently comes (the article's place for the cat incident is an unnamed residential area near the Anganwadi).
-  fact-check: The reel_script states the cat was carried off in the Rottikkadai area near an Anganwadi, which conflates the general area and the specific incident location.
-  fact-check: The caption's account of the incident ("ரொட்டிக்கடை பகுதியில் குடியிருப்புக்குள் நுழைந்த சிறுத்தை... அங்கன்வாடி அருகே") merges the general area with the specific event, mixing two facts into one sentence.
-  fact-check: The slides_spec describes the cat as a 'வளர்ப்பு பூனை' (pet cat); the article says the leopard took a pet/cat from homes generally, which is acceptable, but the reel_script's 'ஒரு பூனையைக்' is fine; no clear error here, so this is not a problem.
-  fact-check: The caption's 'மக்கள் கவனத்திற்கு' advice (keep pets indoors, school children be careful) is an invented safety recommendation not present in the article.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-21:09:07 RN-468 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: The reel_script states 'மக்கள் நிம்மதியிழந்துள்ளனர்' (residents have lost peace of mind), a paraphrase that is close to the article's 'நிம்மதியிழந்த
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+proofread by groq/qwen/qwen3.8-27b: 0 problems
+01:09:11 RN-468 FIXED - posts with the corrected text: வால்பாறை அருகே குடியிருப்புப் பகுதியில் பூனையைக் கவ்விச் சென்ற சிறுத்தை; மக்கள் 
