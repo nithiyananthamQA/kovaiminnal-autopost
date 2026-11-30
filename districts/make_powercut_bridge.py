@@ -8,7 +8,8 @@ and the owner makes no new Sheet, script or key. Never Kovai's / Chennai's bridg
   - the page is the ending of the key: "<BRIDGE_KEY>" = salem (as today), "<BRIDGE_KEY>.tiruvallur" = tiruvallur
   - a page only ever sees and changes its OWN rows (post_to "<District> Minnal"); another page's row is refused
   - e-mail tag POWERCUTMINNAL: no other bridge in the same Gmail reads its mails
-Pages = make_page.PAGE entries whose jobs are POWERCUT_JOBS; a new city = its PAGE entry, run this, paste the code once."""
+Pages = EVERY district of districts.json except the full-news pages (they have their own bridge), so the owner pastes the code ONCE: a new
+power-cut city needs no new paste, only its key ending (owner 30 Nov: nothing is made and then changed again)."""
 import json
 import re
 import sys
@@ -25,7 +26,9 @@ def pages():
     sys.path.insert(0, str(ROOT / "tools"))
     import make_page
     ds = json.loads((ROOT / "districts" / "districts.json").read_text(encoding="utf-8"))["districts"]
-    return {k: ds[k] for k, v in make_page.PAGE.items() if v.get("jobs") == make_page.POWERCUT_JOBS}
+    full_news = {k for k, v in make_page.PAGE.items() if v.get("jobs") != make_page.POWERCUT_JOBS}
+    first = [k for k, v in make_page.PAGE.items() if v.get("jobs") == make_page.POWERCUT_JOBS]      # made pages first, then every other district
+    return {k: ds[k] for k in first + sorted(k for k in ds if k not in full_news and k not in first)}
 
 
 def build():
@@ -43,7 +46,7 @@ def build():
     labels = ", ".join(f"{k}: '{d['name_ta']}'" for k, d in ps.items())
     names_re = "|".join(re.escape(d["name_en"]).replace("\\ ", " ") for d in ps.values())
     rep(" * Kovai Minnal bridge (Coimbatore district page கோவை மின்னல்) – copied from the Namakkal News360 bridge.",
-        " * POWER-CUT PAGES bridge (one script for every power-cut page: " + ", ".join(d["name_en"] for d in ps.values()) + ")\n"
+        f" * POWER-CUT PAGES bridge (one script for every power-cut page, {len(ps)} districts ready: the key's ending is the page)\n"
         " * MADE BY districts/make_powercut_bridge.py FROM Code.gs, do not edit. It replaces the code of Salem's own script.")
     rep("var PAGE_LABEL = { coimbatore: 'கோவை மின்னல்' };",
         "var PAGE_LABEL = { " + labels + " };\n"
@@ -67,7 +70,7 @@ def build():
     rep("  return targets_(r.post_to).every(function (p) {", "  var ts = targets_(r.post_to);\n  if (!ts.length) return true;      // no known page: never posted by any page\n  return ts.every(function (p) {")
     # every page reads its own link name (<page>_link) from the one link column
     rep("  for (var k in C) o[k] = String(values[C[k] - 1] || '');\n  return o;",
-        "  for (var k in C) o[k] = String(values[C[k] - 1] || '');\n  for (var p in PAGE_LABEL) o[p + '_link'] = targets_(o.post_to)[0] === p ? o.coimbatore_link : '';\n  return o;")
+        "  for (var k in C) o[k] = String(values[C[k] - 1] || '');\n  var pg = targets_(o.post_to)[0];\n  if (pg) o[pg + '_link'] = o.coimbatore_link;\n  return o;")
     # reads: own rows only
     rep("    if (!r.story_id || !r.slides_spec || !r.images) continue;", "    if (!mine_(r) || !r.story_id || !r.slides_spec || !r.images) continue;")
     rep("    if (r.post_status === 'Auto images' && r.prompts) {", "    if (mine_(r) && r.post_status === 'Auto images' && r.prompts) {")
@@ -75,8 +78,8 @@ def build():
         "    if (!mine_(r) || !r.story_id || (st.indexOf('posted') !== 0 && st.indexOf('partly') !== 0)) continue;")
     rep("reel_link: r.reel_link, coimbatore_link: r.coimbatore_link, spare_link: r.spare_link });",
         "reel_link: r.reel_link, coimbatore_link: r.coimbatore_link, spare_link: r.spare_link });\n"
-        "    for (var p in PAGE_LABEL) out[out.length - 1][p + '_link'] = r[p + '_link'];")
-    rep("  var from = Math.max(2, last - 149);", "  var from = Math.max(2, last - 150 * Object.keys(PAGE_LABEL).length + 1);      // 150 rows for every page")
+        "    var pg = targets_(r.post_to)[0];\n    if (pg) out[out.length - 1][pg + '_link'] = r[pg + '_link'];")
+    rep("  var from = Math.max(2, last - 149);", "  var from = Math.max(2, last - 599);      // the last 600 rows of all pages together (a power-cut page writes about one row a day)")
     rep("""  return data.map(function (v, i) {
     var r = rowObj_(v, from + i);
     return { story_id""", """  return data.map(function (v, i) { return rowObj_(v, from + i); }).filter(mine_).map(function (r) {

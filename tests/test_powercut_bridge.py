@@ -34,20 +34,27 @@ class UpToDate(unittest.TestCase):
         self.assertEqual(GS.read_text(encoding="utf-8"), M.build(), "run: python districts/make_powercut_bridge.py")
 
     def test_pages(self):
-        self.assertEqual(sorted(M.pages()), ["salem", "tiruvallur"])
+        ps = M.pages()
+        self.assertEqual(list(ps)[:2], ["salem", "tiruvallur"])
+        self.assertGreaterEqual(len(ps), 36)      # every district is ready: the owner pastes the script once
+        self.assertFalse({"chennai", "coimbatore"} & set(ps))      # full-news pages keep their own bridge
+        for f in ("name_ta", "name_en"):
+            v = [d[f] for d in ps.values()]
+            self.assertEqual(len(v), len(set(v)))
+            self.assertTrue(all(v))
 
 
 @unittest.skipUnless(shutil.which("node"), "node not installed")
 class OneScriptManyPages(unittest.TestCase):
     ROWS = [row(1, "Salem Minnal"), row(2, "Tiruvallur Minnal"), row(3, "Salem Minnal", "Posted", reel="சேலம் மின்னல்: https://ig/3"),
             row(4, "Tiruvallur Minnal", "Auto images"), row(5, "Salem Minnal", "Auto images"),
-            row(6, "Tiruvallur Minnal", "Posted", reel="திருவள்ளூர் மின்னல்: https://ig/6"), row(7, "Erode Minnal")]
+            row(6, "Tiruvallur Minnal", "Posted", reel="திருவள்ளூர் மின்னல்: https://ig/6"), row(7, "Chennai Minnal"), row(8, "Kovai Minnal")]
 
     def ids(self, key, action):
         return [r["story_id"] for r in run(GS, self.ROWS, [{"key": key, "get": {"action": action}}])["out"][0]["rows"]]
 
     def test_keys(self):
-        bad = [KEY + ".erode", KEY + ".", KEY + "x", "", KEY + ".constructor", "." + "tiruvallur"]
+        bad = [KEY + ".chennai", KEY + ".coimbatore", KEY + ".nowhere", KEY + ".", KEY + "x", "", KEY + ".constructor", "." + "tiruvallur"]
         out = run(GS, self.ROWS, [{"key": k, "get": {"action": "queue"}} for k in bad])["out"]
         self.assertTrue(all(o == {"ok": False, "error": "unauthorized"} for o in out), out)
 
@@ -60,6 +67,20 @@ class OneScriptManyPages(unittest.TestCase):
         self.assertEqual(self.ids(KEY + ".tiruvallur", "posted_rows"), ["RN-6"])
         self.assertEqual(self.ids(KEY, "autoPending"), ["RN-5"])
         self.assertEqual(self.ids(KEY + ".tiruvallur", "autoPending"), ["RN-4"])
+
+    def test_every_district_works_without_a_new_paste(self):
+        ps = [k for k in M.pages() if k not in ("salem", "tiruvallur")]
+        names = M.pages()
+        rows = self.ROWS + [row(100 + i, names[k]["name_en"]) for i, k in enumerate(ps)]
+        out = run(GS, rows, [{"key": KEY + "." + k, "get": {"action": "queue"}} for k in ps])["out"]
+        for i, k in enumerate(ps):
+            self.assertEqual([r["story_id"] for r in out[i]["rows"]], [f"RN-{100 + i}"], k)
+            self.assertIn(k + "_link", out[i]["rows"][0])
+
+    def test_recent_reads_at_most_600_rows(self):
+        rows = [row(i, "Salem Minnal") for i in range(1, 701)]
+        out = run(GS, rows, [{"key": KEY, "get": {"action": "recent"}}])["out"][0]["rows"]
+        self.assertEqual((len(out), out[0]["story_id"], out[-1]["story_id"]), (600, "RN-101", "RN-700"))
 
     def test_posted_marks_the_row_and_leaves_the_queue(self):
         t = KEY + ".tiruvallur"
@@ -87,7 +108,7 @@ class OneScriptManyPages(unittest.TestCase):
         st = lambda p: {"post_to": p, "tamil_headline": "h", "slides_spec": {}, "images": ["i"], "prompts": "p"}
         d = run(GS, self.ROWS, [{"key": KEY + ".tiruvallur", "post": {"action": "addStories", "stories": [st("Tiruvallur Minnal")]}},
                                 {"key": KEY, "post": {"action": "addStories", "stories": [st("Salem Minnal")]}}])
-        self.assertEqual([o["first"] for o in d["out"]], ["RN-8", "RN-9"])
+        self.assertEqual([o["first"] for o in d["out"]], ["RN-9", "RN-10"])
 
 
 if __name__ == "__main__":

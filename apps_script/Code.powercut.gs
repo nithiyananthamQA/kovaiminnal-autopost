@@ -1,5 +1,5 @@
 /**
- * POWER-CUT PAGES bridge (one script for every power-cut page: Salem Minnal, Tiruvallur Minnal)
+ * POWER-CUT PAGES bridge (one script for every power-cut page, 36 districts ready: the key's ending is the page)
  * MADE BY districts/make_powercut_bridge.py FROM Code.gs, do not edit. It replaces the code of Salem's own script.
  * It must run in its OWN Google account with its OWN Sheet, Drive folder and Cloudinary account (never the Namakkal ones).
  * The GitHub posting job talks to this web app to:
@@ -34,13 +34,13 @@ var UPLOAD_PRESET = 'UPLOAD_PRESET_HERE';                 // OWNER SETS: unsigne
 var MIN_IMAGES = 1;     // Coimbatore: ONE image per reel
 var EXPIRE_HOURS = 2;   // owner request 24 Oct: after 3 hours without the owner's images, automatic images are made and the story is posted
 var COLLAB_USERNAME = '';        // Coimbatore: one page, no collaborator
-var PAGE_LABEL = { salem: 'சேலம் மின்னல்', tiruvallur: 'திருவள்ளூர் மின்னல்' };
-var PAGE_OF = {"Salem Minnal": "salem", "Tiruvallur Minnal": "tiruvallur"};
+var PAGE_LABEL = { salem: 'சேலம் மின்னல்', tiruvallur: 'திருவள்ளூர் மின்னல்', ariyalur: 'அரியலூர் மின்னல்', chengalpattu: 'செங்கல்பட்டு மின்னல்', cuddalore: 'கடலூர் மின்னல்', dharmapuri: 'தருமபுரி மின்னல்', dindigul: 'திண்டுக்கல் மின்னல்', erode: 'ஈரோடு மின்னல்', kallakurichi: 'கள்ளக்குறிச்சி மின்னல்', kanchipuram: 'காஞ்சிபுரம் மின்னல்', kanyakumari: 'கன்னியாகுமரி மின்னல்', karur: 'கரூர் மின்னல்', krishnagiri: 'கிருஷ்ணகிரி மின்னல்', madurai: 'மதுரை மின்னல்', mayiladuthurai: 'மயிலாடுதுறை மின்னல்', nagapattinam: 'நாகப்பட்டினம் மின்னல்', namakkal: 'நாமக்கல் மின்னல்', nilgiris: 'நீலகிரி மின்னல்', perambalur: 'பெரம்பலூர் மின்னல்', pudukkottai: 'புதுக்கோட்டை மின்னல்', ramanathapuram: 'ராமநாதபுரம் மின்னல்', ranipet: 'ராணிப்பேட்டை மின்னல்', sivagangai: 'சிவகங்கை மின்னல்', tenkasi: 'தென்காசி மின்னல்', thanjavur: 'தஞ்சாவூர் மின்னல்', theni: 'தேனி மின்னல்', thoothukudi: 'தூத்துக்குடி மின்னல்', tirunelveli: 'திருநெல்வேலி மின்னல்', tirupathur: 'திருப்பத்தூர் மின்னல்', tiruppur: 'திருப்பூர் மின்னல்', tiruvannamalai: 'திருவண்ணாமலை மின்னல்', tiruvarur: 'திருவாரூர் மின்னல்', trichy: 'திருச்சி மின்னல்', vellore: 'வேலூர் மின்னல்', viluppuram: 'விழுப்புரம் மின்னல்', virudhunagar: 'விருதுநகர் மின்னல்' };
+var PAGE_OF = {"Salem Minnal": "salem", "Tiruvallur Minnal": "tiruvallur", "Ariyalur Minnal": "ariyalur", "Chengalpattu Minnal": "chengalpattu", "Cuddalore Minnal": "cuddalore", "Dharmapuri Minnal": "dharmapuri", "Dindigul Minnal": "dindigul", "Erode Minnal": "erode", "Kallakurichi Minnal": "kallakurichi", "Kanchipuram Minnal": "kanchipuram", "Kanyakumari Minnal": "kanyakumari", "Karur Minnal": "karur", "Krishnagiri Minnal": "krishnagiri", "Madurai Minnal": "madurai", "Mayiladuthurai Minnal": "mayiladuthurai", "Nagapattinam Minnal": "nagapattinam", "Namakkal Minnal": "namakkal", "Nilgiris Minnal": "nilgiris", "Perambalur Minnal": "perambalur", "Pudukkottai Minnal": "pudukkottai", "Ramanathapuram Minnal": "ramanathapuram", "Ranipet Minnal": "ranipet", "Sivagangai Minnal": "sivagangai", "Tenkasi Minnal": "tenkasi", "Thanjavur Minnal": "thanjavur", "Theni Minnal": "theni", "Thoothukudi Minnal": "thoothukudi", "Tirunelveli Minnal": "tirunelveli", "Tirupathur Minnal": "tirupathur", "Tiruppur Minnal": "tiruppur", "Tiruvannamalai Minnal": "tiruvannamalai", "Tiruvarur Minnal": "tiruvarur", "Trichy Minnal": "trichy", "Vellore Minnal": "vellore", "Viluppuram Minnal": "viluppuram", "Virudhunagar Minnal": "virudhunagar"};
 var FIRST_PAGE = 'salem';      // the bare BRIDGE_KEY is this page's key
 var PAGE = '';                  // the page of this request (from its key); '' = a timer / e-mail job of the script itself
 function mine_(r) { return !PAGE || targets_(r.post_to)[0] === PAGE; }
 function notMine_(r) { return { ok: false, error: 'row of another page (' + r.post_to + ')' }; }
-var PAGE_COL = { salem: C.coimbatore_link, tiruvallur: C.coimbatore_link };
+var PAGE_COL = { salem: C.coimbatore_link, tiruvallur: C.coimbatore_link, ariyalur: C.coimbatore_link, chengalpattu: C.coimbatore_link, cuddalore: C.coimbatore_link, dharmapuri: C.coimbatore_link, dindigul: C.coimbatore_link, erode: C.coimbatore_link, kallakurichi: C.coimbatore_link, kanchipuram: C.coimbatore_link, kanyakumari: C.coimbatore_link, karur: C.coimbatore_link, krishnagiri: C.coimbatore_link, madurai: C.coimbatore_link, mayiladuthurai: C.coimbatore_link, nagapattinam: C.coimbatore_link, namakkal: C.coimbatore_link, nilgiris: C.coimbatore_link, perambalur: C.coimbatore_link, pudukkottai: C.coimbatore_link, ramanathapuram: C.coimbatore_link, ranipet: C.coimbatore_link, sivagangai: C.coimbatore_link, tenkasi: C.coimbatore_link, thanjavur: C.coimbatore_link, theni: C.coimbatore_link, thoothukudi: C.coimbatore_link, tirunelveli: C.coimbatore_link, tirupathur: C.coimbatore_link, tiruppur: C.coimbatore_link, tiruvannamalai: C.coimbatore_link, tiruvarur: C.coimbatore_link, trichy: C.coimbatore_link, vellore: C.coimbatore_link, viluppuram: C.coimbatore_link, virudhunagar: C.coimbatore_link };
 
 function json_(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
@@ -127,7 +127,8 @@ function repost_(b) {
 function rowObj_(values, rowNum) {
   var o = { row: rowNum };
   for (var k in C) o[k] = String(values[C[k] - 1] || '');
-  for (var p in PAGE_LABEL) o[p + '_link'] = targets_(o.post_to)[0] === p ? o.coimbatore_link : '';
+  var pg = targets_(o.post_to)[0];
+  if (pg) o[pg + '_link'] = o.coimbatore_link;
   return o;
 }
 /** Coimbatore: there is ONE page (கோவை மின்னல், post_to "Kovai Minnal"), no collaborator - every story posts on it (same rule as poster/post.py pages_of). */
@@ -179,7 +180,7 @@ function systemUserToken_(t) {
 }
 /** Runs weekly (trigger made by setup): keeps the 60-day Instagram token alive. 14 Nov: a system-user token (EAA...) is skipped. */
 function refreshTokens() {
-  ["SALEM", "TIRUVALLUR"].forEach(function (p) {
+  ["SALEM", "TIRUVALLUR", "ARIYALUR", "CHENGALPATTU", "CUDDALORE", "DHARMAPURI", "DINDIGUL", "ERODE", "KALLAKURICHI", "KANCHIPURAM", "KANYAKUMARI", "KARUR", "KRISHNAGIRI", "MADURAI", "MAYILADUTHURAI", "NAGAPATTINAM", "NAMAKKAL", "NILGIRIS", "PERAMBALUR", "PUDUKKOTTAI", "RAMANATHAPURAM", "RANIPET", "SIVAGANGAI", "TENKASI", "THANJAVUR", "THENI", "THOOTHUKUDI", "TIRUNELVELI", "TIRUPATHUR", "TIRUPPUR", "TIRUVANNAMALAI", "TIRUVARUR", "TRICHY", "VELLORE", "VILUPPURAM", "VIRUDHUNAGAR"].forEach(function (p) {
     var key = 'IG_TOKEN_' + p, t = props_().getProperty(key);
     if (!t) return;
     if (systemUserToken_(t)) return;      // never expires - refreshing it would only fail and e-mail every Sunday
@@ -406,7 +407,7 @@ function manualProblems_(st, recent) {
     ln.forEach(function (l, j) { if (stripTags_(l).length > 60) p.push('slide ' + (i + 1) + ' line ' + (j + 1) + ' longer than 60 characters'); });
   });
   if (['High', 'Medium', 'Low'].indexOf(st.importance) < 0) p.push('importance must be High, Medium or Low');
-  if (!/^(Salem Minnal|Tiruvallur Minnal)\s*$/.test(st.post_to)) p.push("post_to must be one power-cut page name, e.g. 'Salem Minnal'");
+  if (!/^(Salem Minnal|Tiruvallur Minnal|Ariyalur Minnal|Chengalpattu Minnal|Cuddalore Minnal|Dharmapuri Minnal|Dindigul Minnal|Erode Minnal|Kallakurichi Minnal|Kanchipuram Minnal|Kanyakumari Minnal|Karur Minnal|Krishnagiri Minnal|Madurai Minnal|Mayiladuthurai Minnal|Nagapattinam Minnal|Namakkal Minnal|Nilgiris Minnal|Perambalur Minnal|Pudukkottai Minnal|Ramanathapuram Minnal|Ranipet Minnal|Sivagangai Minnal|Tenkasi Minnal|Thanjavur Minnal|Theni Minnal|Thoothukudi Minnal|Tirunelveli Minnal|Tirupathur Minnal|Tiruppur Minnal|Tiruvannamalai Minnal|Tiruvarur Minnal|Trichy Minnal|Vellore Minnal|Viluppuram Minnal|Virudhunagar Minnal)\s*$/.test(st.post_to)) p.push("post_to must be one power-cut page name, e.g. 'Salem Minnal'");
   var rs = String(st.reel_script).trim();
   if (rs.indexOf(MANUAL_LAST) < 0) rs = rs.replace(/\s+$/, '') + ' ' + MANUAL_LAST;   // fixed closing line is added if missing
   st.reel_script = rs;
@@ -888,7 +889,7 @@ function recent_() {
   var sh = sheet_();
   var last = sh.getLastRow();
   if (last < 2) return [];
-  var from = Math.max(2, last - 150 * Object.keys(PAGE_LABEL).length + 1);      // 150 rows for every page
+  var from = Math.max(2, last - 599);      // the last 600 rows of all pages together (a power-cut page writes about one row a day)
   var data = sh.getRange(from, 1, last - from + 1, NCOLS).getValues();
   return data.map(function (v, i) { return rowObj_(v, from + i); }).filter(mine_).map(function (r) {
     return { story_id: r.story_id, researched: r.researched, headline_ta: r.headline_ta, headline_en: r.headline_en, source: r.source, post_status: r.post_status, images: r.images, category: r.category, location: r.location, post_to: r.post_to };
@@ -909,7 +910,8 @@ function postedRows_() {
     out.push({ story_id: r.story_id, researched: r.researched, published: r.published, headline_ta: r.headline_ta, headline_en: r.headline_en,
                category: r.category, location: r.location, source: r.source, caption: r.caption, reel_script: r.reel_script,
                images: r.images, reel_link: r.reel_link, coimbatore_link: r.coimbatore_link, spare_link: r.spare_link });
-    for (var p in PAGE_LABEL) out[out.length - 1][p + '_link'] = r[p + '_link'];
+    var pg = targets_(r.post_to)[0];
+    if (pg) out[out.length - 1][pg + '_link'] = r[pg + '_link'];
   }
   return out;
 }
