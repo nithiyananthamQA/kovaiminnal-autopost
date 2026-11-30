@@ -8,7 +8,7 @@ and the owner makes no new Sheet, script or key. Never Kovai's / Chennai's bridg
   - the page is the ending of the key: "<BRIDGE_KEY>" = salem (as today), "<BRIDGE_KEY>.tiruvallur" = tiruvallur
   - a page only ever sees and changes its OWN rows (post_to "<District> Minnal"); another page's row is refused
   - e-mail tag POWERCUTMINNAL: no other bridge in the same Gmail reads its mails
-Pages = EVERY district of districts.json except the full-news pages (they have their own bridge), so the owner pastes the code ONCE: a new
+Pages = EVERY district of districts.json except Chennai (its own full-news bridge), so the owner pastes the code ONCE: a new
 power-cut city needs no new paste, only its key ending (owner 30 Nov: nothing is made and then changed again)."""
 import json
 import re
@@ -23,12 +23,10 @@ FIRST = "salem"      # the page whose script this is: the bare BRIDGE_KEY stays 
 
 
 def pages():
-    sys.path.insert(0, str(ROOT / "tools"))
-    import make_page
+    """Salem (the bare key) + every district except Chennai, which has its own full-news bridge. Never depends on which pages are made: the
+    pasted script stays the same when a new city starts (30 Nov: adding Madurai's entry changed the generated code)."""
     ds = json.loads((ROOT / "districts" / "districts.json").read_text(encoding="utf-8"))["districts"]
-    full_news = {k for k, v in make_page.PAGE.items() if v.get("jobs") != make_page.POWERCUT_JOBS}
-    first = [k for k, v in make_page.PAGE.items() if v.get("jobs") == make_page.POWERCUT_JOBS]      # made pages first, then every other district
-    return {k: ds[k] for k in first + sorted(k for k in ds if k not in full_news and k not in first)}
+    return {k: ds[k] for k in [FIRST] + sorted(k for k in ds if k not in (FIRST, "chennai", "coimbatore"))}
 
 
 def build():

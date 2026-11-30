@@ -35,7 +35,8 @@ class UpToDate(unittest.TestCase):
 
     def test_pages(self):
         ps = M.pages()
-        self.assertEqual(list(ps)[:2], ["salem", "tiruvallur"])
+        self.assertEqual(list(ps)[0], "salem")
+        self.assertTrue({"tiruvallur", "madurai", "thanjavur", "dindigul"} <= set(ps))
         self.assertGreaterEqual(len(ps), 36)      # every district is ready: the owner pastes the script once
         self.assertFalse({"chennai", "coimbatore"} & set(ps))      # full-news pages keep their own bridge
         for f in ("name_ta", "name_en"):
