@@ -44,6 +44,7 @@ PAGE = {"chennai": {"fb_page_id": "1450975134763291", "repo": "nithiyananthamQA/
         # page (no `ref`). Runs on the owner's Cloudflare account, never on GitHub Actions.
         "tiruvallur": {"fb_page_id": "1455129871018647", "ig_user_id": "",      # 20 Nov: Facebook page made by Claude (profile 61596457243906)
                        "handle": "tiruvallur_minnal",
+                       "dinamani": "edition-chennai/thiruvallur",      # 30 Nov: Dinamani files Tiruvallur under its Chennai edition
                        "repo": "nithiyananthamQA/tiruvallurminnal-autopost", "folder": "tiruvallurminnal",
                        "bot": "tiruvallurminnal-bot", "own_token": True, "jobs": POWERCUT_JOBS,
                        "live": False}}      # owner 20 Nov: "dont live as of now ... only finish setups" - no job runs (timer, sync) until True
@@ -378,6 +379,31 @@ def skip_tests(out, table, why):
         p.write_text(t, encoding="utf-8")
 
 
+def paper_addresses(out, key, d):
+    """30 Nov: the papers do not always spell a district as we do (Dinamalar: thiruvallur; our key: tiruvallur -> 404, the page never read
+    its own Dinamalar list). Every Dinamalar / Dinamani address of the copy gets the paper's own name (7 districts differ)."""
+    dm = d.get("dinamani") or f"edition-{d['dinamalar']}/{d['dinamalar']}"
+    if d["dinamalar"] == key and not d.get("dinamani"):
+        return
+    pairs = [(rf"district-news-{key}\b", f"district-news-{d['dinamalar']}"),
+             (rf"edition-(?:{key}/{key}|{d['dinamalar']}/{d['dinamalar']})\b", dm), (rf"\bedition-(?:{key}|{d['dinamalar']})(?![\w/])", dm)]
+    post = out / "poster" / "post.py"      # the last gate before posting knows both spellings (else: "source filed under thiruvallur")
+    src = post.read_text(encoding="utf-8")
+    new, k = re.subn(r'^DISTRICTS = \(.*?\)', f'DISTRICTS = ("{d["dinamalar"]}", "{key}")', src, flags=re.M)
+    if k != 1:
+        raise SystemExit(f"poster/post.py: DISTRICTS not found ({k})")
+    post.write_text(new, encoding="utf-8")
+    reg = out / "tests" / "test_regressions.py"
+    reg.write_text(reg.read_text(encoding="utf-8").replace(f'assertEqual("{key}", allnews.url_district(', f'assertEqual("{d["dinamalar"]}", allnews.url_district('), encoding="utf-8")
+    for p in list(out.glob("research_free/*.py")) + list(out.glob("research_free/*.json")) + list(out.glob("tests/*.py")):
+        t = p.read_text(encoding="utf-8")
+        n = t
+        for a, b in pairs:
+            n = re.sub(a, b, n)
+        if n != t:
+            p.write_text(n, encoding="utf-8")
+
+
 def main(key, out):
     d, PL = page_values(key)
     out = Path(out).expanduser()
@@ -437,6 +463,7 @@ def main(key, out):
         if k != 1:
             raise SystemExit(f"goldrate/gold_daily.py: the page's \"city\": \"{key}\" not found ({k})")
         p.write_text(t, encoding="utf-8")
+    paper_addresses(out, key, d)
     # no district engine in a copy: keeper does not start it
     for f, pat in (("tools/keeper.py", r'^    "district_powercut\.yml": .*\n'),
                    ("tests/test_keeper.py", r'"district_powercut\.yml": 34,\s*|^        self\.assertEqual\(first\["district_powercut\.yml"\], "05:35"\)\n')):
