@@ -1033,6 +1033,14 @@ def render_reel(row, spec, images, work, voice_file=None):
 
 # ---------------------------------------------------------------- hosting + Instagram
 def upload(path, kind):
+    import mediahost      # owner 30 Nov: the power-cut pages' own storage (R2); not set up or failing = Cloudinary as before
+    if mediahost.enabled():
+        try:
+            return mediahost.put(Path(path).read_bytes(), Path(path).name)
+        except Exception as e:
+            if not (CLOUD and PRESET):
+                raise
+            log("media storage failed - Cloudinary is used:", str(e)[:120])
     url = f"https://api.cloudinary.com/v1_1/{CLOUD}/{'video' if kind == 'video' else 'image'}/upload"
     with open(path, "rb") as f:
         r = requests.post(url, data={"upload_preset": PRESET, "folder": "kovaiminnal"}, files={"file": f}, timeout=600)
@@ -2096,8 +2104,9 @@ def live_allowed():
 
 
 def missing_setup():
+    import mediahost
     for name, val in (("BRIDGE_URL", BRIDGE_URL), ("BRIDGE_KEY", BRIDGE_KEY), ("CLOUDINARY_CLOUD", CLOUD), ("CLOUDINARY_PRESET", PRESET)):
-        if not val:
+        if not val and not (name.startswith("CLOUDINARY") and mediahost.enabled()):      # owner 30 Nov: own storage instead of Cloudinary
             log(f"Setup not finished: secret {name} is missing - nothing to do.")
             return True
     return False

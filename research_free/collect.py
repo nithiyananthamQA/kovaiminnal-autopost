@@ -586,6 +586,15 @@ STYLE = ""      # the full photo style is in IMG_TEMPLATE (the old square / "dra
 
 
 def _upload_image(data):
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "poster"))
+    import mediahost      # owner 30 Nov: the power-cut pages' own storage (R2); not set up or failing = Cloudinary as before
+    if mediahost.enabled():
+        try:
+            return mediahost.put(data, "img.jpg")
+        except Exception as e:
+            if not (os.environ.get("CLOUDINARY_CLOUD") and os.environ.get("CLOUDINARY_PRESET")):
+                raise
+            print("media storage failed - Cloudinary is used:", str(e)[:120])
     cloud, preset = os.environ.get("CLOUDINARY_CLOUD"), os.environ.get("CLOUDINARY_PRESET")
     if not cloud or not preset:
         raise RuntimeError("Cloudinary secrets missing")

@@ -32,6 +32,10 @@ Owner 30 Nov ("mainly ensure github safety"), ours: the next posting check start
 Cloudflare timer waits); pick.yml never sleeps on a GitHub machine - the NEXT round checks the last one and fails loudly. What posts, how
 many and when is unchanged.
 
+Storage of the power-cut pages (owner 30 Nov "R2 ok, Cloudinary vendam"; the reference moved to R2 on 25 Nov, 5dfaba5a): our own Worker
+workers/media (R2 bucket powercut-media on fashion freelance, poster/mediahost.py) - no R2 keys, its own daily clean-up: older than a month
+goes, above 4 GB the oldest go first, the last 3 days are never deleted. Kovai / Chennai stay on Cloudinary.
+
 ## 1. Owner's choice: reel template and voice (owner 17 Nov: "voice and video template is ours")
 
 - Reel design v5 (reel/reel5.py on reel4.py): our layout, top strip, place pin, no footer; our own music bed (tools/make_music.py,

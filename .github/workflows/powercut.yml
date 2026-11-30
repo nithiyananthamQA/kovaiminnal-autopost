@@ -44,6 +44,8 @@ jobs:
       ANTHROPIC_MODEL: claude-haiku-5-5
       CLOUDINARY_CLOUD: ${{ secrets.CLOUDINARY_CLOUD }}
       CLOUDINARY_PRESET: ${{ secrets.CLOUDINARY_PRESET }}
+      MEDIA_URL: ${{ secrets.MEDIA_URL }}      # owner 30 Nov: the power-cut pages' own storage (poster/mediahost.py); empty = Cloudinary
+      MEDIA_KEY: ${{ secrets.MEDIA_KEY }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GH_REPO: ${{ github.repository }}
     steps:

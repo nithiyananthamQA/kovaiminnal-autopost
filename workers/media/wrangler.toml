@@ -1,0 +1,17 @@
+# powercut-media (owner 30 Nov): storage of the power-cut pages (Set 2) instead of Cloudinary - pictures and reels in an R2 bucket of its own,
+# public links, and a daily clean-up. Separate from the timer Worker "test": nothing of Kovai / Chennai depends on it.
+# Deploy (fashion freelance login, /home/nathi/minnal/cf_login.sh): npx wrangler r2 bucket create powercut-media, npx wrangler secret put MEDIA_KEY, npx wrangler deploy
+name = "powercut-media"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "powercut-media"
+
+[triggers]
+crons = ["30 20 * * *"]      # 02:00 IST every day: the clean-up
+
+[observability]
+enabled = true
