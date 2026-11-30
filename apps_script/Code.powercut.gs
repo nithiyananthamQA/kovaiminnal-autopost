@@ -170,7 +170,7 @@ function carouselOff_(r) {
 
 // ------------------------------------------------------------------ tokens
 function token_(page) {
-  var t = props_().getProperty('IG_TOKEN_' + String(page).toUpperCase());
+  var t = PAGE_LABEL[page] && (props_().getProperty('IG_TOKEN_' + String(page).toUpperCase()) || props_().getProperty('IG_TOKEN_' + FIRST_PAGE.toUpperCase()));
   if (!t) throw new Error('No Instagram token saved for ' + page);
   return t;
 }
@@ -543,7 +543,7 @@ function allFiles_(msg, report) {
 function uploadVideo_(blob, story) {
   var res = UrlFetchApp.fetch('https://api.cloudinary.com/v1_1/' + CLOUD_NAME + '/video/upload', {
     method: 'post', muteHttpExceptions: true,
-    payload: { file: blob, upload_preset: UPLOAD_PRESET, folder: 'kovaiminnal/ready/' + story, resource_type: 'video' }
+    payload: { file: blob, upload_preset: UPLOAD_PRESET, folder: 'powercutminnal/ready/' + story, resource_type: 'video' }
   });
   var d = JSON.parse(res.getContentText());
   if (!d.secure_url) throw new Error('Video upload failed for ' + story + ': ' + res.getContentText().slice(0, 300));
@@ -826,7 +826,7 @@ function promptCount_(r) {
 function uploadImage_(blob, story) {
   var res = UrlFetchApp.fetch('https://api.cloudinary.com/v1_1/' + CLOUD_NAME + '/image/upload', {
     method: 'post', muteHttpExceptions: true,
-    payload: { file: blob, upload_preset: UPLOAD_PRESET, folder: 'kovaiminnal/src/' + story }
+    payload: { file: blob, upload_preset: UPLOAD_PRESET, folder: 'powercutminnal/src/' + story }
   });
   var d = JSON.parse(res.getContentText());
   if (!d.secure_url) throw new Error('Image upload failed for ' + story + ': ' + res.getContentText().slice(0, 300));
@@ -1090,7 +1090,7 @@ var PICK_HEAD = ['Round', 'Token', 'Created (IST)', 'Deadline', 'Items', 'Auto p
 
 /** Run ONCE from the editor after pasting this code (Run -> authorizeForms): Google asks for the Forms permission. */
 function authorizeForms() {
-  var f = FormApp.create('Kovai Minnal - permission test');
+  var f = FormApp.create('Power Cut - permission test');
   DriveApp.getFileById(f.getId()).setTrashed(true);
   Logger.log('Google Forms permission OK');
 }

@@ -20,9 +20,9 @@ def row(n, page, status="Queued", link="", reel="", **kw):
     return r
 
 
-def run(gs, rows, calls):
+def run(gs, rows, calls, props=None):
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f, tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as js:
-        json.dump({"rows": rows, "props": {"BRIDGE_KEY": KEY}, "calls": calls}, f)
+        json.dump({"rows": rows, "props": dict({"BRIDGE_KEY": KEY}, **(props or {})), "calls": calls}, f)
         js.write(Path(gs).read_text(encoding="utf-8"))
     p = subprocess.run(["node", str(ROOT / "tests" / "powercut_bridge_harness.js"), js.name, f.name], capture_output=True, text=True)
     assert p.returncode == 0, p.stderr[-800:]
@@ -77,6 +77,14 @@ class OneScriptManyPages(unittest.TestCase):
         for i, k in enumerate(ps):
             self.assertEqual([r["story_id"] for r in out[i]["rows"]], [f"RN-{100 + i}"], k)
             self.assertIn(k + "_link", out[i]["rows"][0])
+
+    def test_one_token_for_every_page(self):
+        calls = [{"key": KEY + ".madurai", "get": {"action": "token", "page": "madurai"}}, {"key": KEY, "get": {"action": "token", "page": "salem"}},
+                 {"key": KEY, "get": {"action": "token", "page": "kovai"}}]
+        out = run(GS, self.ROWS, calls)["out"]
+        self.assertTrue(all(not o["ok"] for o in out))      # nothing saved: no token, never a crash
+        out = run(GS, self.ROWS, calls, {"IG_TOKEN_SALEM": "T"})["out"]
+        self.assertEqual([o.get("token") for o in out], ["T", "T", None])
 
     def test_recent_reads_at_most_600_rows(self):
         rows = [row(i, "Salem Minnal") for i in range(1, 701)]

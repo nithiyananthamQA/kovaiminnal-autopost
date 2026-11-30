@@ -66,6 +66,12 @@ def build():
     rep("function targets_(postTo) {\n  return ['coimbatore'];\n}",
         "function targets_(postTo) {\n  var k = PAGE_OF[String(postTo || '').trim()];\n  return k ? [k] : [];\n}")
     rep("  return targets_(r.post_to).every(function (p) {", "  var ts = targets_(r.post_to);\n  if (!ts.length) return true;      // no known page: never posted by any page\n  return ts.every(function (p) {")
+    # one bot for every power-cut page (powercut-bot): a page without its own saved token uses Salem's, so a new city needs no new property
+    rep("  var t = props_().getProperty('IG_TOKEN_' + String(page).toUpperCase());\n  if (!t) throw",
+        "  var t = PAGE_LABEL[page] && (props_().getProperty('IG_TOKEN_' + String(page).toUpperCase()) || props_().getProperty('IG_TOKEN_' + FIRST_PAGE.toUpperCase()));\n  if (!t) throw")
+    rep("'kovaiminnal/ready/'", "'powercutminnal/ready/'")      # e-mailed pictures / reels never land in Kovai's own folder
+    rep("'kovaiminnal/src/'", "'powercutminnal/src/'")
+    rep("FormApp.create('Kovai Minnal - permission test')", "FormApp.create('Power Cut - permission test')")
     # every page reads its own link name (<page>_link) from the one link column
     rep("  for (var k in C) o[k] = String(values[C[k] - 1] || '');\n  return o;",
         "  for (var k in C) o[k] = String(values[C[k] - 1] || '');\n  var pg = targets_(o.post_to)[0];\n  if (pg) o[pg + '_link'] = o.coimbatore_link;\n  return o;")
