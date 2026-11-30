@@ -23,6 +23,9 @@ Also ported (owner 30 Nov "fix the salem"): **40683a44 + abb99e6b (27 Nov) power
 posting starts - a power-cut-only page has no pick round (his pages have autofix.yml every 30 minutes); (2) post.power_cut_notice_over -
 powercut.py notices are "picked" and skipped every date check, so a late-lifted hold could post a finished cut (his code has this gap).
 NOT yet ported: picked_wrong_district (23 Nov), 28-29 Nov posting rules / backend / campaigns / YouTube.
+Ours (30 Nov, Chennai RN-367): post.power_cut_row_over + picked_too_old - a ticked story no longer skips the power-cut day check, and a ticked story
+older than 30 hours never posts (his code has both gaps). Backtest on 758 real posts: stops 5 power cuts posted on their own day and 11 old
+stories, no good post.
 
 Also ported (owner 30 Nov): **77703119 (NVIDIA pictures without 'seed')** - checked live: with seed 422, without 200. Ours: ONE Apps Script
 for every power-cut page (districts/make_powercut_bridge.py, replaces the code of Salem's own script; the page is the key's ending) and one

@@ -74,8 +74,9 @@ class NoticeDayGate(unittest.TestCase):
         self.write(-1)
         with mock.patch.object(post, "owner_picked", return_value=True), mock.patch.object(post, "is_ready_reel", return_value=True):
             self.assertTrue(post._skip_reason_base(dict(RN3)).startswith("stale"))
-            self.write(1)
-            self.assertEqual(post._skip_reason_base(dict(RN3)), "")
+            self.write(1)      # the notice is for tomorrow (its own headline is another gate: tests/test_late_posts.py)
+            with mock.patch.object(post, "power_cut_row_over", return_value=""), mock.patch.object(post, "picked_too_old", return_value=""):
+                self.assertEqual(post._skip_reason_base(dict(RN3)), "")
 
     def test_other_picked_news_is_not_touched(self):
         self.write(-1)

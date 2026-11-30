@@ -209,7 +209,9 @@ class EndToEndOwnerPick(unittest.TestCase):
         rows = []
         for k, u in enumerate(urls):
             rows.append({"story_id": f"RN-{10 + k}", "source": u.replace("l-www.", "www."), "published": "2026-10-20T18:00:00+05:30",
-                         "researched": "20 Oct 2026, 18:00", "headline_ta": posted_before["headline_ta"],      # looks like a duplicate
+                         # written now (a ticked story older than 30 hours is never posted, owner 30 Nov - tests/test_late_posts.py)
+                         "researched": __import__("datetime").datetime.now(post.IST).strftime("%d %b %Y, %H:%M"),
+                         "headline_ta": posted_before["headline_ta"],      # looks like a duplicate
                          "headline_en": "", "category": "Civic", "location": "Chennai", "reel_script": "", "caption": "",
                          "images": "x" * 50, "slides_spec": "{}", "review": "Auto", "post_to": "coimbatore"})
         old_all = post.ALL_ROWS

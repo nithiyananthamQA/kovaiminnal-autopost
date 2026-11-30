@@ -417,6 +417,36 @@ def power_cut_notice_over(row, today=None):
     return ""
 
 
+CUT_HEAD = re.compile(r"மின்\s*தடை|மின்தடை|மின்\s*நிறுத்த|மின்\s*வெட்டு|மின்\s*விநியோக|power\s*(cut|shut|outage)", re.I)
+
+
+def power_cut_row_over(row, today=None):
+    """owner 30 Nov (Chennai RN-367, "நவ.30 மின் தடை", posted on 30 Nov at 17:28): a TICKED story skipped every date check, and the gates of
+    27 / 30 Nov stood behind that door or looked only at the power-cut job's own notices. Every power-cut story is judged by the day its own
+    headline says (notice_day), on every path: never on that day, never after it. '' = ahead, or the headline does not say a day."""
+    head = f"{row.get('headline_ta') or ''} {row.get('headline_en') or ''}"
+    if not CUT_HEAD.search(head):
+        return ""
+    today = today or datetime.now(IST).date()
+    filed = filed_at(row)
+    day = notice_day(head, row.get("published") or (filed.date().isoformat() if filed else ""))
+    if not day or day > today:
+        return ""
+    return f"stale: the power cut was on {day:%d %b} - over" if day < today else f"stale: power cut is today ({day:%d %b}) - posted only before its day"
+
+
+def picked_too_old(row, now=None):
+    """owner 30 Nov: a ticked story waits in the queue for ever when the same news is already on Instagram, and that check reads only the last
+    50 posts (about 2 days) - then the old story went out (backtest: 11 of 754 stories, 34 to 74 hours old; every other one under 25 hours).
+    A ticked story older than posting.pick_max_age_h (30) hours is never posted. '' = fine."""
+    filed = filed_at(row)
+    limit = float((CONFIG.get("posting") or {}).get("pick_max_age_h", 30))
+    if not filed or not limit:
+        return ""
+    age = ((now or datetime.now(IST)) - filed).total_seconds() / 3600
+    return f"stale: written {age:.0f} hours ago (a ticked story posts within {limit:.0f} hours)" if age > limit else ""
+
+
 def power_cut_day_passed(row, nd=None):
     """owner 27 Nov (Tirupur RN-259, a 25 Nov cut posted on 27 Nov): a power cut is judged by its CUT day on every path - also a
     'manual' link (the power-cut job files its notices as manual links, and a manual link skipped the age check). '' = not over."""
@@ -445,8 +475,11 @@ def _skip_reason_base(row):
     over = power_cut_notice_over(row)
     if over:
         return over
+    over = power_cut_row_over(row)
+    if over:
+        return over
     if owner_picked(row):
-        return ""
+        return picked_too_old(row)
     f = filed_at(row)
     same_day = bool(f and f.date() == datetime.now(IST).date())      # filed today: it goes out today, whatever the clock says
     nd = freshness.news_date(row.get("published"), row.get("source"), f)
