@@ -82,34 +82,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-11-27 | `45dcd74` | goldrate posted |
-| 2026-11-27 | `6f807cd` | powercut: notices written |
-| 2026-11-27 | `2263f4c` | goldrate posted |
-| 2026-11-27 | `2f0d4e6` | pick: picked news saved |
-| 2026-11-27 | `3b05f3d` | pick: picked news saved |
-| 2026-11-27 | `02ffe78` | pick: picked news saved |
-| 2026-11-27 | `5bfa467` | pick: list sent |
-| 2026-11-27 | `5d1c8cd` | powercut: notices written |
-| 2026-11-27 | `3131d54` | powercut: notices written |
-| 2026-11-27 | `fe8faf2` | powercut: notices written |
-| 2026-11-27 | `afa4e57` | powercut: notices written |
-| 2026-11-26 | `6f0e1d2` | pick: written and posted |
-| 2026-11-26 | `0d515c8` | pick: picked news saved |
-| 2026-11-26 | `fd605c2` | pick: picked news saved |
-| 2026-11-26 | `6a695bd` | pick: picked news saved |
-| 2026-11-26 | `7b6975f` | pick: list sent |
-| 2026-11-26 | `805fe7c` | pick: written and posted |
-| 2026-11-26 | `583c794` | pick: picked news saved |
-| 2026-11-26 | `4406c27` | pick: picked news saved |
-| 2026-11-26 | `8a91692` | pick: picked news saved |
-| 2026-11-26 | `66cbb03` | pick: list sent |
-| 2026-11-26 | `05c5830` | powercut: notices written |
-| 2026-11-26 | `f48fb29` | pick: written and posted |
-| 2026-11-26 | `dcd8627` | powercut: notices written |
-| 2026-11-26 | `46cc506` | powercut: notices written |
-| 2026-11-26 | `13fd284` | pick: picked news saved |
-| 2026-11-26 | `dd54ff2` | pick: picked news saved |
-| 2026-11-26 | `b91d079` | pick: list sent |
-| 2026-11-26 | `5adeb5a` | powercut: notices written |
-| 2026-11-26 | `668960b` | pick: written and posted |
+| 2026-11-30 | `8c47366` | Power-cut pages: own storage on R2 instead of Cloudinary, cleaned every day |
+| 2026-11-30 | `8d07aa0` | gitignore: every .env.* file stays on this computer |
+| 2026-11-30 | `6e3b3c5` | powercut: notices written |
+| 2026-11-30 | `5dbb9cc` | GitHub safety: the next posting check starts only when something can post |
+| 2026-11-30 | `9f06b01` | facebook RN-458 |
+| 2026-11-30 | `2e50d11` | Power-cut pages: one Apps Script and one AI set; Tiruvallur is a power-cut page |
+| 2026-11-17 | `c797f81` | pictures: NVIDIA FLUX no longer accepts 'seed' (422) - dropped so the free NVIDIA pictures work again |
+| 2026-11-30 | `6b425b0` | Power cuts: the late-notice check judges the day the notice's title says |
+| 2026-11-30 | `ff53adb` | facebook RN-459 |
+| 2026-11-30 | `2ef69e2` | facebook RN-457 |
+| 2026-11-30 | `66c2a0e` | Power cuts are never missed: a held notice is rewritten in every check (owner 30 Nov: "fix the salem") |
+| 2026-11-30 | `666cbc2` | powercut: notices written |
+| 2026-11-30 | `a04f39b` | powercut: notices written |
+| 2026-11-30 | `d1dbd8b` | powercut: notices written |
+| 2026-11-30 | `01e8e26` | pick: written and posted |
+| 2026-11-30 | `ce47228` | pick: picked news saved |
+| 2026-11-30 | `7472c39` | pick: picked news saved |
+| 2026-11-30 | `b6aeef6` | pick: list sent |
+| 2026-11-30 | `3a993a6` | powercut: notices written |
+| 2026-11-30 | `0bfded0` | comments: normal comments recorded (not e-mailed) |
+| 2026-11-30 | `6a7fed5` | powercut: notices written |
+| 2026-11-30 | `37efd3d` | comments: normal comments recorded (not e-mailed) |
+| 2026-11-30 | `8818fee` | pick: written and posted |
+| 2026-11-30 | `13d2890` | facebook RN-455 |
+| 2026-11-30 | `9b97cd7` | facebook RN-454 |
+| 2026-11-30 | `5017fd9` | powercut: notices written |
+| 2026-11-30 | `21ea746` | facebook RN-445 |
+| 2026-11-30 | `08303d4` | facebook RN-440 |
+| 2026-11-30 | `da00ec7` | facebook RN-452 |
+| 2026-11-30 | `194cef1` | facebook RN-453 |
 <!-- recent-changes:end -->
