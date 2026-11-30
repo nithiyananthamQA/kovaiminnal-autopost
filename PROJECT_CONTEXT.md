@@ -82,6 +82,12 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-30 | `a9f918c` | A ticked story never skips the power-cut day, and never posts after 30 hours (Chennai RN-367) |
+| 2026-11-30 | `b4631ba` | Madurai: Facebook page id; the common bot token sees it |
+| 2026-11-30 | `21ca1f1` | powercut: notices written |
+| 2026-11-30 | `7e9eac5` | Power-cut Apps Script: one saved token serves every page, its own picture folder |
+| 2026-11-30 | `d5bafdd` | Power-cut Apps Script: the same code whichever cities are made (pasted once) |
+| 2026-11-30 | `d19b59a` | Madurai: power-cut page entry, 252 towns checked on 342 real notices (0 wrong, 0 missed); town check for every next city |
 | 2026-11-30 | `a011a32` | New-page runbook and a true city comparison |
 | 2026-11-30 | `7f955c6` | powercut: notices written |
 | 2026-11-30 | `9e08edd` | Page maker: each paper's own spelling of a district (Dinamalar, Dinamani, last posting gate) |
@@ -106,10 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-30 | `66c2a0e` | Power cuts are never missed: a held notice is rewritten in every check (owner 30 Nov: "fix the salem") |
 | 2026-11-30 | `666cbc2` | powercut: notices written |
 | 2026-11-30 | `a04f39b` | powercut: notices written |
-| 2026-11-30 | `d1dbd8b` | powercut: notices written |
-| 2026-11-30 | `01e8e26` | pick: written and posted |
-| 2026-11-30 | `ce47228` | pick: picked news saved |
-| 2026-11-30 | `7472c39` | pick: picked news saved |
-| 2026-11-30 | `b6aeef6` | pick: list sent |
-| 2026-11-30 | `3a993a6` | powercut: notices written |
 <!-- recent-changes:end -->
