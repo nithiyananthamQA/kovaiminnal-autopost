@@ -350,19 +350,39 @@ def _source_ids(row):
     return {"C" + hashlib.sha1(x.encode()).hexdigest()[:7] for x in forms}
 
 
+def notice_day(title, published):
+    """the day a power-cut notice announces, only when its TITLE says it: a printed date, else நாளை மறுநாள் / மறுதினம் (2 days after
+    printing), else நாளை / நாளைய (1 day after). None = the title does not say (never judged)."""
+    import freshness
+    pub = freshness.pub_date(published)
+    ref = pub or datetime.now(IST).date()
+    ds = [d for d in freshness.dates_in(title or "", ref.year) + freshness._num_dates(title or "") if abs((d - ref).days) < 300]
+    if ds:
+        return max(ds)
+    if not pub:
+        return None
+    if re.search(r"நாளை\s*(மறுநாள்|மறுதின)|day after tomorrow", title or "", re.I):
+        return pub + timedelta(days=2)
+    if re.search(r"நாளை|tomorrow", title or "", re.I):
+        return pub + timedelta(days=1)
+    return None
+
+
 def power_cut_notice_over(row, today=None):
     """owner 30 Nov (Salem): the notices of research_free/powercut.py count as owner-picked and skipped EVERY date check, so a held notice
-    written again days later (autofix.py powercut) could go out after its cut. Judged by the cut day powercut.py saved; on the day itself it
-    is not posted either (owner 19 Nov: only before its day). Other picked news is not touched. '' = still ahead."""
+    written again days later (autofix.py powercut) could go out after its cut. Judged by the day the notice's own title says (notice_day) -
+    never by the saved cut_day, which takes 'நாளை மறுதினம்' as the next day (backtest 30 Nov on every live notice: it would have
+    blocked Chennai's 18 Nov notice two days early). On the day itself it is not posted either (owner 19 Nov). '' = ahead or not known."""
     try:
         done = json.loads((ROOT / "research_free" / "archive" / "powercut_state.json").read_text(encoding="utf-8")).get("done", {})
     except Exception:
         return ""
-    today = (today or datetime.now(IST).date()).isoformat()
+    today = today or datetime.now(IST).date()
     for i in _source_ids(row):
-        day = str((done.get(i) or {}).get("cut_day") or "")
+        v = done.get(i)
+        day = notice_day(v.get("title"), v.get("published")) if isinstance(v, dict) else None
         if day and day <= today:
-            return f"stale: the power cut was on {day} - over" if day < today else f"stale: power cut is today ({day}) - posted only before its day"
+            return f"stale: the power cut was on {day:%d %b} - over" if day < today else f"stale: power cut is today ({day:%d %b}) - posted only before its day"
     return ""
 
 

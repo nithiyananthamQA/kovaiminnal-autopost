@@ -42,8 +42,11 @@ class NoticeDayGate(unittest.TestCase):
         d.mkdir(parents=True)
         self.id = sorted(post._source_ids(RN3))[0]
         self.today = datetime.datetime.now(IST).date()
-        self.write = lambda off: (d / "powercut_state.json").write_text(json.dumps(
-            {"done": {self.id: {"cut_day": (self.today + datetime.timedelta(days=off)).isoformat()}}}), encoding="utf-8")
+        def write(off, title="நாளை மின்தடை: அதனூர்பட்டி", ahead=1):      # printed `ahead` days before its day
+            pub = self.today + datetime.timedelta(days=off - ahead)
+            (d / "powercut_state.json").write_text(json.dumps({"done": {self.id: {"title": title, "published": pub.isoformat() + "T18:00:00+05:30",
+                                                                                  "cut_day": pub.isoformat()}}}), encoding="utf-8")
+        self.write = write
         self.p = mock.patch.object(post, "ROOT", self.tmp)
         self.p.start()
         self.addCleanup(self.p.stop)
@@ -54,6 +57,17 @@ class NoticeDayGate(unittest.TestCase):
         self.write(0)
         self.assertIn("only before its day", post.power_cut_notice_over(RN3))
         self.write(1)
+        self.assertEqual(post.power_cut_notice_over(RN3), "")
+
+    def test_backtest_real_notices_are_not_blocked(self):
+        """titles of live notices; the first version of this gate blocked the மறுதினம் one (Chennai 18 Nov) too early"""
+        self.write(1, "நாளைய மின் தடை")
+        self.assertEqual(post.power_cut_notice_over(RN3), "")
+        self.write(2, "சென்னையில் நாளை மறுதினம் மின் தடை", ahead=2)
+        self.assertEqual(post.power_cut_notice_over(RN3), "")
+        self.write(1, "சென்னையில் நாளை மறுதினம் மின் தடை", ahead=2)      # printed yesterday: its day is tomorrow
+        self.assertEqual(post.power_cut_notice_over(RN3), "")
+        self.write(1, "Chennai Power Cut: 10 மணிக்குள்ளே முடிச்சுடுங்க")      # the title does not say the day: not judged
         self.assertEqual(post.power_cut_notice_over(RN3), "")
 
     def test_a_picked_notice_is_refused_too(self):
