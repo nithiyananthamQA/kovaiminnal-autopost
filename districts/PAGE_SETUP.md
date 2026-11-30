@@ -1,5 +1,7 @@
 # New Minnal page – checklist (Instagram + Facebook + posting)
 
+**30 Nov 2026: open `docs/NEW_PAGE.md` first (the fast runbook). This file has the click-by-click details it points to.**
+
 Follow it top to bottom for every new page (Chennai and Kovai were done this way on 13–14 Nov 2026).
 **Owner** = only the owner can do it (account creation, passwords, codes, legal "Accept"). **Claude** = done in Chrome / code.
 Update this file whenever a step changes.
@@ -100,7 +102,7 @@ bot salem-bot, Sheet "Salem Minnal Log", repo nithiyananthamQA/salemminnal-autop
 **30 Nov - every power-cut page after Salem (owner: one AI set + one Apps Script):** skip F.1-F.4. PAGE entry with `jobs: POWERCUT_JOBS`
 → `python3 districts/make_powercut_bridge.py` → owner pastes the code into the "Salem Minnal bridge" script and deploys a NEW VERSION of the
 same deployment (URL stays). BRIDGE_URL = POWERCUT_BRIDGE_URL, BRIDGE_KEY = POWERCUT_BRIDGE_KEY + ".<key>". AI secrets = POWERCUT_*.
-Jobs run on Cloudflare, never on GitHub Actions.
+Jobs run on Cloudflare, never on GitHub Actions. The script now holds every district: it is pasted ONCE (docs/NEW_PAGE.md A4).
 
 ## FULL-NEWS PAGE (Tiruvallur, 20 Nov 2026; owner: "this district is for full news like others") - the one-day runbook above, plus:
 
