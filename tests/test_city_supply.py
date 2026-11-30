@@ -23,6 +23,10 @@ class Supply(unittest.TestCase):
                   "measures-taken-to-ensure-uninterrupted-power-supply-on-diwali", "சாலை-மறியல்-மின்தடை"):
             self.assertFalse(C.is_notice(s), s)
 
+    def test_place_names(self):
+        got = C.place_names("மேலூா், செக்கானூரணி, தெற்கு வெளி வீதி, காந்தி நகா், காலை 9 மணி முதல், பாலமேடு.")
+        self.assertEqual(got, {"மேலூர்", "செக்கானூரணி", "பாலமேடு"})
+
 
 if __name__ == "__main__":
     unittest.main()

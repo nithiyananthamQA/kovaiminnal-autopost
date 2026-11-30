@@ -47,7 +47,10 @@ PAGE = {"chennai": {"fb_page_id": "1450975134763291", "repo": "nithiyananthamQA/
                        "dinamani": "edition-chennai/thiruvallur",      # 30 Nov: Dinamani files Tiruvallur under its Chennai edition
                        "repo": "nithiyananthamQA/tiruvallurminnal-autopost", "folder": "tiruvallurminnal",
                        "bot": "tiruvallurminnal-bot", "own_token": True, "jobs": POWERCUT_JOBS,
-                       "live": False}}      # owner 20 Nov: "dont live as of now ... only finish setups" - no job runs (timer, sync) until True
+                       "live": False},      # owner 20 Nov: "dont live as of now ... only finish setups" - no job runs (timer, sync) until True
+        # owner 30 Nov (docs/NEW_PAGE.md): power-cut page, common set. Made by the fast runbook; runs only on Cloudflare.
+        "madurai": {"fb_page_id": "", "ig_user_id": "", "handle": "madurai_minnal", "repo": "nithiyananthamQA/maduraiminnal-autopost",
+                    "folder": "maduraiminnal", "bot": "maduraiminnal-bot", "own_token": True, "jobs": POWERCUT_JOBS, "live": False}}
 
 # owner 18 Nov ("chennai is the most populated city ... add even more small areas", suburbs: yes): the copy had only "சென்னை" as a
 # place word, so the page could not tell a Chennai area story from a state story datelined Chennai, and every pin said "சென்னை".
@@ -122,7 +125,54 @@ AREAS = {"chennai": {
         "roads": ["சென்னையை அடுத்துள்ள", "சென்னையை அடுத்த", "சென்னை அருகே", "சென்னை அருகில்", "சென்னை புறநகர்", "சென்னை-திருவள்ளூர்",
                   "சென்னை - திருவள்ளூர்", "சென்னை-திருப்பதி", "சென்னை - திருப்பதி", "சென்னை-பெங்களூரு", "சென்னை - பெங்களூரு",
                   "சென்னை-கொல்கத்தா", "சென்னை - கொல்கத்தா", "சென்னை வெளிவட்ட சாலை", "சென்னை புறவழிச்சாலை", "near Chennai"],
-}}
+    },
+    # owner 30 Nov: "each district antha antha oorlam add pannu ... chinna oora vitrukalam ... thappana oora add panna koodathu". Sources: the
+    # district's 11 taluks, 3 municipalities, 9 town panchayats and 13 unions, the city's own areas, and every village of Madurai's own
+    # EB notices (27 Oct - 30 Nov) that no other district's notice names. Names other districts share (புதுப்பட்டி, கோவில்பட்டி, விக்கிரமங்கலம்,
+    # ஆனையூர், மீனாட்சிபுரம் ...) are left out; a notice of Madurai's own paper page passes without them.
+    "madurai": {
+        "ta": ["மதுரை", "மேலூர்", "திருமங்கலம்", "உசிலம்பட்டி", "வாடிப்பட்டி", "வாடிபட்டி", "பேரையூர்", "கள்ளிக்குடி", "கள்ளிகுடி",
+               "திருப்பரங்குன்றம்", "அலங்காநல்லூர்", "சோழவந்தான்", "டி.கல்லுப்பட்டி", "டி. கல்லுப்பட்டி", "தே.கல்லுப்பட்டி", "தே. கல்லுப்பட்டி",
+               "எழுமலை", "பாலமேடு", "பரவை", "வெள்ளாளப்பட்டி", "கொட்டாம்பட்டி", "செல்லம்பட்டி", "சேடபட்டி", "சேடப்பட்டி", "தல்லாகுளம்",
+               "மாட்டுத்தாவணி", "கோரிப்பாளையம்", "சிம்மக்கல்", "அரசரடி", "காளவாசல்", "பழங்காநத்தம்", "பெத்தானியாபுரம்", "எல்லீஸ் நகர்",
+               "எல்லீஸ்நகர்", "பொன்மேனி", "ஜெய்ஹிந்த்புரம்", "அனுப்பானடி", "கீரைத்துறை", "முனிச்சாலை", "தத்தனேரி", "விளாங்குடி", "கூடல்நகர்",
+               "கூடல் நகர்", "ஐயர்பங்களா", "அய்யர்பங்களா", "நாகனாகுளம்", "திருப்பாலை", "ஊமச்சிகுளம்", "கடச்சனேந்தல்", "ஒத்தக்கடை", "யானைமலை",
+               "உத்தங்குடி", "வண்டியூர்", "கருப்பாயூரணி", "வரிச்சியூர்", "சிலைமான்", "விரகனூர்", "ஐராவதநல்லூர்", "வில்லாபுரம்", "அவனியாபுரம்",
+               "ஹார்விபட்டி", "தனக்கன்குளம்", "தோப்பூர்", "நிலையூர்", "கப்பலூர்", "பசுமலை", "நாகமலை", "துவரிமான்", "கோச்சடை", "மேலக்கால்",
+               "அழகர்கோவில்", "அழகர்கோயில்", "அழகர் கோவில்", "அழகர் கோயில்", "மேலமடை", "கோமதிபுரம்", "மாடக்குளம்", "விராட்டிபத்து", "சம்மட்டிபுரம்",
+               "ஆரப்பாளையம்", "மாகாளிப்பட்டி", "நரிமேடு", "நெல்பேட்டை", "சமயநல்லூர்", "செக்கானூரணி", "கருமாத்தூர்", "கொக்குளம்", "நாட்டாமங்கலம்",
+               "வாலாந்தூர்", "சாப்டூர்", "கோ.புதூர்", "கே.புதூர்", "அங்கப்பண்கோட்டை", "அதிகாரிபட்டி", "அத்திபட்டி", "அம்பட்டையன்பட்டி",
+               "அம்பட்டையம்பட்டி", "அம்பலகாரப்பட்டி", "அம்பலத்தடி", "அயோத்திபட்டி", "அய்யனகவுண்டம்பட்டி", "அய்யனார்குளம்", "அல்லிகுண்டம்",
+               "ஆரியபட்டி", "ஆலங்கொட்டாரம்", "ஆவலசேரி", "இலந்தைகுளம்", "உச்சபட்டி", "உடன்காட்டுப்பட்டி", "உறங்கான்பட்டி", "உலகநேரி", "உலைப்பட்டி",
+               "எர்ரம்பட்டி", "எலியார்பத்தி", "எழுவம்பட்டி", "கச்சைகட்டி", "கட்ராபாளையம்", "கண்மாய்பட்டி", "கன்னியம்பட்டி", "கரடிக்கல்",
+               "கருங்காலக்குடி", "கரையிப்பட்டி", "கலுங்குப்பட்டி", "கல்புளிச்சான்பட்டி", "கள்ளர்மடம்", "கள்வேலிப்பட்டி", "கழுங்குபட்டி",
+               "கிண்ணிமங்கலம்", "கீழநாப்பாளையம்", "கீழபெருமாள்பட்டி", "கீழவளவு", "குசவன்குண்டு", "குடிசேரி", "குட்டிமேய்க்கிப்பட்டி",
+               "குட்லாடம்பட்டி", "குத்தாலக்குடி", "குப்பணம்பட்டி", "குப்பல்நத்தம்", "குறவகுடி", "குறவக்குடி", "குறவன்குளம்", "குறிச்சிபட்டி",
+               "குலசேகரன்கோட்டை", "கூலாண்டிப்பட்டி", "கேத்துவார்பட்டி", "கொங்கம்பட்டி", "கொசவபட்டி", "கொட்டகுடி", "கொம்பாடி", "கோடநாயக்கன்பட்டி",
+               "கோடாங்கிபட்டி", "கோட்டநத்தாம்பட்டி", "கோணபட்டி", "கோழிப்பட்டி", "சக்கரப்பநாயக்கனூர்", "சத்திரவெள்ளாளப்பட்டி", "சந்தைப்பட்டி",
+               "சம்பக்குளம்", "சரந்தாங்கி", "சருகுவலையபட்டி", "சலுப்பபட்டி", "சாக்கலிப்பட்டி", "சாக்கிலிபட்டி", "சாணாம்பட்டி", "சிக்கம்பட்டி",
+               "சித்தாலங்குடி", "சின்னக்கட்டளை", "சின்னபாலமேடு", "சிலையனேரி", "செக்கான்கோவில்பட்டி", "செட்டியூரணி", "செம்பரணி", "செம்புகுடிபட்டி",
+               "செம்மினிபட்டி", "செல்லக்கவுண்டன்பட்டி", "சொக்கத்தேவன்பட்டி", "சோளங்குருணி", "ஜோதிநாயக்கனூர்", "ஜோதிமாணிக்கம்", "தனிச்சியம்",
+               "தனியாமங்கலம்", "தர்மதானப்பட்டி", "தாடையம்பட்டி", "தாதகவுண்டன்பட்டி", "தாதப்பநாயக்கன்பட்டி", "தாதம்பட்டி", "திடியன்", "திருமாணிக்கம்",
+               "திருமால்நத்தம்", "திருவாலவாயநல்லூர்", "தென்பழஞ்சி", "தேங்கல்பட்டி", "தேவசேரி", "தோடனேரி", "நடுமுதலைக்குளம்", "நரியம்பட்டி",
+               "நாவினிபட்டி", "நெடுமதுரை", "பண்ணைக்குடி", "பதினெட்டாங்குடி", "பன்னியான்", "பரமன்பட்டி", "பாண்டாங்குடி", "பாப்பிநாயக்கன்பட்டி",
+               "பாம்மனம்பட்டி", "பாரபத்தி", "பாலூத்துபட்டி", "பாலூத்துப்பட்டி", "பிரவியம்பட்டி", "பூச்சம்பட்டி", "பெரியஇலந்தைக்குளம்", "பெரியகட்டளை",
+               "பெருங்காமநல்லூர்", "பொட்டப்பட்டி", "பொட்டுலுபட்டி", "பொதும்பு", "பொந்துகம்பட்டி", "மங்கல்ரேவு", "மணப்பச்சேரி", "மணல்மேட்டுப்பட்டி",
+               "மம்மூட்டிபட்டி", "மறவர்ச்சாவடி", "மறவர்பட்டி", "மலம்பட்டி", "மாகாளிபட்டி", "மாணிக்கம்பட்டி", "மானூத்து", "மாலைப்பட்டி",
+               "மாவிலிபட்டி", "மீனாட்சிபட்டி", "முடுவார்பட்டி", "முத்துசாமிபட்டி", "முலக்குறிச்சி", "மூணான்டிபட்டி", "மூனாண்டிபட்டி",
+               "ராமநாயக்கன்பட்டி", "ராமையன்பட்டி", "வகுரணி", "வடபழஞ்சி", "வண்டப்புலி", "வண்ணாம்பாறைப்பட்டி", "வலங்காகுளம்", "வலங்கான்குளம்",
+               "வலையங்குளம்", "வின்னகுடி", "வின்னக்குடி", "வீராளம்பட்டி", "வெள்ளநாயக்கம்பட்டி", "வெள்ளினிபட்டி", "வைகாசிப்பட்டி", "வையத்தான்",
+               "வைரவநத்தம்"],
+        "services": ["மதுரை மாநகராட்சி", "மீனாட்சி அம்மன் கோவில்", "மீனாட்சி அம்மன் கோயில்", "மீனாட்சி சுந்தரேசுவரர்", "மதுரை பெருநகர் மின்"],
+        "en": ["Madurai", "Melur", "Thirumangalam", "Tirumangalam", "Usilampatti", "Vadipatti", "Peraiyur", "Kalligudi", "Thiruparankundram",
+               "Tirupparankundram", "Alanganallur", "Sholavandan", "Cholavandan", "T.Kallupatti", "T. Kallupatti", "Ezhumalai", "Elumalai",
+               "Palamedu", "Paravai", "Kottampatti", "Chellampatti", "Sedapatti", "Tallakulam", "Mattuthavani", "Goripalayam", "Simmakkal",
+               "Arasaradi", "Kalavasal", "Palanganatham", "Bethaniapuram", "Ellis Nagar", "Ponmeni", "Jaihindpuram", "Anuppanadi", "Vilangudi",
+               "Thiruppalai", "Oomachikulam", "Othakadai", "Vandiyur", "Karuppayurani", "Silaiman", "Viraganur", "Villapuram", "Avaniyapuram",
+               "Thoppur", "Kappalur", "Pasumalai", "Nagamalai", "Kochadai", "Alagarkovil", "Azhagarkovil", "Samayanallur", "Chekkanurani",
+               "Karumathur", "Arapalayam"],
+        "section": ["மதுரை", "அலங்காநல்லூர்", "சோழவந்தான்", "திருப்பரங்குன்றம்", "உசிலம்பட்டி", "சமயநல்லூர்", "செக்கானூரணி"],
+    }}
 
 SKIP = re.compile(r"^(districts/|apps_script/Code\.(districts|powercut)\.gs$|\.github/workflows/district_powercut\.yml$|tests/test_district|"
                   r"tests/test_districts|tests/test_kovai_timer|tests/test_kovai_unified|research_free/archive/|research_free/results/|poster/insights/history\.json$|poster/fb_posted/|"
@@ -225,6 +275,13 @@ CITY_LOOK = {"chennai": (
     " stations, Metro Rail and MRTS lines, Marina beach and the Cooum / Adyar rivers, IT corridor (OMR) offices, the port and Royapuram,\n"
     " TNEB substations and transformers on concrete poles; two-wheelers, autorickshaws, MTC and private buses; men in shirts with veshti or\n"
     " trousers, women in sarees or salwar; Tamil Nadu police in khaki; corporation workers; TNEB linemen.\n"),
+    "madurai": (
+    "CITY LOOK (Madurai): the four tall painted gopurams of the Meenakshi Amman temple above the Masi and Veli streets, the Vandiyur\n"
+    " Teppakulam tank, Thirumalai Nayakkar Mahal arches, the Vaigai river with the Albert Victor bridge at Goripalayam, Mattuthavani and Periyar\n"
+    " bus stands with TNSTC buses, Simmakkal and Town Hall Road shops, jasmine flower sellers, the Thiruparankundram and Yanaimalai rock hills,\n"
+    " Alagarkovil foothills, villages of Melur, Usilampatti and Vadipatti with palm trees, paddy and tanks, TNEB substations and transformers on\n"
+    " concrete poles; two-wheelers, autorickshaws, share autos; men in shirts with veshti or trousers, women in sarees or salwar; Tamil Nadu\n"
+    " police in khaki; corporation workers; TNEB linemen.\n"),
     "tiruvallur": (
     "CITY LOOK (Tiruvallur district): Tiruvallur town with the Veeraraghava Perumal temple and its tank, the Tiruttani Murugan hill temple and its\n"
     " steps, Avadi and Pattabiram with suburban EMU trains and the Heavy Vehicles Factory walls, Poonamallee and Thiruverkadu on the busy\n"

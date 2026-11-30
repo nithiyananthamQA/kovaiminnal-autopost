@@ -34,6 +34,12 @@ Last result: table at the end. Never measure with a Google search by district na
    Tirunelveli = edition-thirunelveli/thirunelveli, Trichy = edition-trichy/trichy, Vellore = edition-chennai/vellore).
 3. `tools/make_page.py`: PAGE (jobs POWERCUT_JOBS, own_token, handle, fb_page_id "", ig_user_id "", live False), **AREAS = every taluk and
    small town of the district, as Chennai has** (ta / en / section / roads), CITY_LOOK. If the reference runs the district: `tools/ref_lists.py`.
+   **Towns check (owner 30 Nov, every city): no small town left out, no wrong town added.**
+   - [ ] official names: taluks, municipalities, town panchayats, unions (Tamil Wikipedia page of the district) + the city's own areas
+   - [ ] `python3 tools/city_supply.py` then `... towns <key>`: take the names only this district's notices have, leave the shared ones out
+   - [ ] no name that another Minnal page already has; no generic name (புதுப்பட்டி, கோவில்பட்டி, மீனாட்சிபுரம் ...); `section` = only names no other district has
+   - [ ] `... replay <key> <copy>`: WRONG must be empty (other districts' notices refused) and MISSED empty (its own found)
+   Madurai (30 Nov): 252 names; replay of 337 real notices: 0 wrong, 0 missed (5 were printed on the day itself).
 4. Place tags: `districts/locations.json` (Facebook place ids; empty = no tag).
 5. `python3 tools/make_page.py <key> <scratch>/<key>` → its tests pass → run its finder once (read only, 3 minutes) → full Kovai tests → commit.
 
@@ -92,7 +98,7 @@ Owner 30 Nov: "may be power cut la irunthu ellam news poda sonna pudhusa create 
 | Thanjavur | 11 | 24.1 lakh | no | - |
 | Virudhunagar | 11 | 19.4 lakh | no | - |
 | Pudukkottai | 11 | - | no | - |
-| Madurai | 10 | 30.4 lakh | no | Instagram maduraiminnal suspended 13 Nov (Claude edited it in Chrome) |
+| Madurai | 10 | 30.4 lakh | no | **30 Nov: Facebook page made (profile 61597061041484)**; Instagram madurai_minnal = owner, phone (maduraiminnal was suspended 13 Nov after Claude edited it in Chrome) |
 | Ramanathapuram | 9 | 13.5 lakh | no | - |
 | Viluppuram | 9 | - | no | - |
 | Salem | 8 | 34.8 lakh | yes | Salem Minnal, live (power cuts) |
