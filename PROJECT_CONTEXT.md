@@ -82,6 +82,17 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-11-30 | `a011a32` | New-page runbook and a true city comparison |
+| 2026-11-30 | `7f955c6` | powercut: notices written |
+| 2026-11-30 | `9e08edd` | Page maker: each paper's own spelling of a district (Dinamalar, Dinamani, last posting gate) |
+| 2026-11-30 | `aef6260` | Power-cut Apps Script: every district ready, so the owner pastes it once |
+| 2026-11-30 | `bf1fd28` | facebook RN-462 |
+| 2026-11-30 | `adf0c31` | facebook RN-461 |
+| 2026-11-30 | `e74b6f6` | pick: written and posted |
+| 2026-11-30 | `2ac6ae5` | pick: picked news saved |
+| 2026-11-30 | `cffd163` | pick: picked news saved |
+| 2026-11-30 | `23fff04` | pick: list sent |
+| 2026-11-30 | `cb4881c` | powercut: notices written |
 | 2026-11-30 | `8c47366` | Power-cut pages: own storage on R2 instead of Cloudinary, cleaned every day |
 | 2026-11-30 | `8d07aa0` | gitignore: every .env.* file stays on this computer |
 | 2026-11-30 | `6e3b3c5` | powercut: notices written |
@@ -101,15 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-11-30 | `7472c39` | pick: picked news saved |
 | 2026-11-30 | `b6aeef6` | pick: list sent |
 | 2026-11-30 | `3a993a6` | powercut: notices written |
-| 2026-11-30 | `0bfded0` | comments: normal comments recorded (not e-mailed) |
-| 2026-11-30 | `6a7fed5` | powercut: notices written |
-| 2026-11-30 | `37efd3d` | comments: normal comments recorded (not e-mailed) |
-| 2026-11-30 | `8818fee` | pick: written and posted |
-| 2026-11-30 | `13d2890` | facebook RN-455 |
-| 2026-11-30 | `9b97cd7` | facebook RN-454 |
-| 2026-11-30 | `5017fd9` | powercut: notices written |
-| 2026-11-30 | `21ea746` | facebook RN-445 |
-| 2026-11-30 | `08303d4` | facebook RN-440 |
-| 2026-11-30 | `da00ec7` | facebook RN-452 |
-| 2026-11-30 | `194cef1` | facebook RN-453 |
 <!-- recent-changes:end -->
