@@ -49,7 +49,7 @@ PAGE = {"chennai": {"fb_page_id": "1450975134763291", "repo": "nithiyananthamQA/
                        "bot": "tiruvallurminnal-bot", "own_token": True, "jobs": POWERCUT_JOBS,
                        "live": False},      # owner 20 Nov: "dont live as of now ... only finish setups" - no job runs (timer, sync) until True
         # owner 30 Nov (docs/NEW_PAGE.md): power-cut page, common set. Made by the fast runbook; runs only on Cloudflare.
-        "madurai": {"fb_page_id": "1497938096737563", "ig_user_id": "", "handle": "madurai_minnal", "repo": "nithiyananthamQA/maduraiminnal-autopost",
+        "madurai": {"fb_page_id": "1497938096737563", "ig_user_id": "17841434599398334", "handle": "madurai_minnal", "repo": "nithiyananthamQA/maduraiminnal-autopost",
                     "folder": "maduraiminnal", "bot": "maduraiminnal-bot", "own_token": True, "jobs": POWERCUT_JOBS, "live": False}}
 
 # owner 18 Nov ("chennai is the most populated city ... add even more small areas", suburbs: yes): the copy had only "சென்னை" as a

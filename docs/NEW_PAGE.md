@@ -98,7 +98,7 @@ Owner 30 Nov: "may be power cut la irunthu ellam news poda sonna pudhusa create 
 | Thanjavur | 11 | 24.1 lakh | no | - |
 | Virudhunagar | 11 | 19.4 lakh | no | - |
 | Pudukkottai | 11 | - | no | - |
-| Madurai | 10 | 30.4 lakh | no | **30 Nov: Facebook page 1497938096737563 (profile 61597061041484) in Minnal Media, given to powercut-bot, the common token sees it**; Instagram madurai_minnal = owner, phone (maduraiminnal was suspended 13 Nov after Claude edited it in Chrome) |
+| Madurai | 10 | 30.4 lakh | no | **30 Nov: Facebook page 1497938096737563 (profile 61597061041484) in Minnal Media, given to powercut-bot, the common token sees it**; **Instagram madurai_minnal (17841434599398334) linked, powercut-bot token sees it (30 Nov 20:00)**; Name = owner, phone (an older account maduraiminnal was suspended 13 Nov after Claude edited it in Chrome) |
 | Ramanathapuram | 9 | 13.5 lakh | no | - |
 | Viluppuram | 9 | - | no | - |
 | Salem | 8 | 34.8 lakh | yes | Salem Minnal, live (power cuts) |
