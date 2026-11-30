@@ -208,6 +208,37 @@ def prime_wait(row, now=None):
     return f"waits for prime time ({nxt} IST)"
 
 
+def prime_open_in(now=None):
+    """seconds until the next posting window opens (0 = open now / no windows)"""
+    now = now or datetime.now(IST)
+    pt = CONFIG.get("prime_time") or {}
+    if not pt.get("enabled") or not pt.get("windows") or in_prime_time(now):
+        return 0
+    opens = []
+    for a, _ in pt["windows"]:
+        h, m = (int(x) for x in a.split(":"))
+        t = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        opens.append(t if t > now else t + timedelta(days=1))
+    return int((min(opens) - now).total_seconds())
+
+
+def next_check(posting, gaps, primes, spacing, now=None):
+    """GitHub safety (owner 30 Nov: "mainly ensure github safety"; 29 Nov: 260 posting runs, only 46 made a reel): when the next posting check
+    is really needed, in seconds; None = none (the hourly run is enough). posting = a story goes out in this run, gaps = minutes since the
+    last post of each story waiting only for the gap, primes = a story waits for the posting window. Stories that cannot post (already on
+    Instagram, the 24-hour limit, held) never start another run - they kept the check running every 6 minutes all night."""
+    at = []
+    if posting:
+        at.append(spacing * 60 + 15)      # the next waiting story, or this one again when it failed
+    at += [max(0.0, spacing - m) * 60 + 15 for m in gaps]
+    if primes:
+        at.append(prime_open_in(now) + 5)
+    if not at:
+        return None
+    s = int(max(60, min(at)))
+    return s if s <= 3600 else None      # further away: the hourly run asks again in time
+
+
 def high_signal(row, pt=None):
     """owner 25 Nov: (score, why) when this page's learned engine (research_free/learned.engine_score - topic, area, headline words, from
     the page's own Instagram insights) rates the news at least config prime_time.high_signal_min; None otherwise (also when the engine is
@@ -2225,6 +2256,7 @@ def main():
                     # the page's last post; the next run (every few minutes) posts the next one. Urgent news never waits.
                     spacing = float((CONFIG.get("posting") or {}).get("spacing_min", 12))
                     ids, waiting, slots = [], [], {}
+                    gaps, primes = [], 0      # why the waiting stories wait (next_check)
                     for r in (pick_all(rows) if n else []):
                         todo = [p for p in pages_of(r) if not page_done(r, p)]
                         # owner 11 Nov: the post job skips news already on Instagram but nothing records it, so the check chose the
@@ -2242,12 +2274,14 @@ def main():
                         why = prime_wait(r)
                         if pg and why:
                             waiting.append(r["story_id"]); log("  ", r["story_id"], why)
+                            primes += 1
                             continue
                         if not pg:
                             continue
                         busy = [p for p in pg if p in slots or minutes_since_last_post(p) < spacing]
                         if busy and not is_urgent(r):
                             waiting.append(r["story_id"])
+                            gaps.append(min(0 if p in slots else minutes_since_last_post(p) for p in busy))
                             log("  ", r["story_id"], f"waits for the {spacing:.0f}-minute gap after the last post on {busy}")
                             continue
                         k = max([slots.get(p, -1) for p in pg]) + 1      # urgent news of one run: 6 minutes apart
@@ -2267,6 +2301,8 @@ def main():
                         log("prebuilding ahead of the set start:", pre)
                     f.write(f"ready={1 if inc else 0}\n")
                     f.write("matrix=" + json.dumps({"include": inc}) + "\n")
+                    after = next_check(bool(ids), gaps, primes, spacing)
+                    log(f"next check in {after} s" if after else "next check: the hourly run")
         return
     want = sys.argv[2] if len(sys.argv) > 2 else ""
     row = next((r for r in (rows if PREBUILD else pick_all(rows)) if r.get("story_id") == want and (not PREBUILD or ready(r))), None) if want else pick(rows)

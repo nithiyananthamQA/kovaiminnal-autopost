@@ -85,6 +85,18 @@ jobs:
         run: |
           pip install -q requests googlenewsdecoder==0.2.2 pillow
           pip install -q opencv-contrib-python-headless==4.10.0.84 pillow-avif-plugin==1.4.6 || echo 'photo tools not installed'
+      - name: Was every news of the LAST round posted? (the job fails at the end if not - GitHub e-mails the owner; held / stale news count as skipped)
+        # owner 1 Nov: 7 of 12 ticked news were silently held by the poster ('stale') - a picked news may never stay unposted unnoticed
+        if: env.PICK_DRY != '1'
+        run: |
+          set +e
+          python -u research_free/pick.py verify > /tmp/last_round.log 2>&1; rc=$?
+          cat /tmp/last_round.log
+          if [ "$rc" = "3" ]; then
+            echo "LAST_ROUND_BAD=1" >> "$GITHUB_ENV"      # posting is started once more now
+            gh api -X POST "repos/$GH_REPO/actions/workflows/post.yml/dispatches" -f ref=main -f "inputs[dry_run]=false" -f "inputs[prebuild]=false" >/dev/null 2>&1
+          fi
+          exit 0
       - name: Read the latest Instagram insights (this round's news follow what viewers watch and share now)
         if: github.event_name != 'workflow_dispatch' || inputs.resume != '1'
         timeout-minutes: 8
@@ -166,18 +178,11 @@ jobs:
             python -u research_free/pick.py late 2>&1 | tee -a research_free/results/pick.log
             write
           done
-      - name: Check that EVERY picked news is on Instagram (else start posting again; after 2.5 hours fail loudly - GitHub e-mails the owner; held / stale news count as skipped)
-        # owner 1 Nov: 7 of 12 ticked news were silently held by the poster ('stale') - a picked news may never stay unposted unnoticed
+      - name: Show what of this round is posted (one look, no waiting)
+        # owner 30 Nov ("mainly ensure github safety"): this step slept up to 2.5 hours on a GitHub machine (143 minutes a day) and started a
+        # posting run every 5 minutes. The posting chain (post.yml, post.py next_check) posts them; the NEXT round checks this one (below).
         if: env.PICK_DRY != '1'
-        run: |
-          set -o pipefail      # the verify exit code must pass through tee
-          for i in $(seq 1 30); do      # owner 2 Nov: posts are 12+ minutes apart - 2.5 hours for 8 news (was 1 hour)
-            python -u research_free/pick.py verify 2>&1 | tee -a research_free/results/pick.log && exit 0
-            gh api -X POST "repos/$GH_REPO/actions/workflows/post.yml/dispatches" -f ref=main -f "inputs[dry_run]=false" -f "inputs[prebuild]=false" >/dev/null 2>&1 || true      # post now, do not wait for GitHub's schedule
-            sleep 300
-          done
-          python -u research_free/pick.py verify 2>&1 | tee -a research_free/results/pick.log && exit 0
-          echo "::error::some picked news is still not posted after 2.5 hours - see 'NOT POSTED' lines above"; exit 1
+        run: python -u research_free/pick.py verify 2>&1 | tee -a research_free/results/pick.log || true
       - name: Save logs and state
         if: always()
         run: |
@@ -186,7 +191,10 @@ jobs:
           git add -f poster/fixed 2>/dev/null || true      # own line: a missing folder must not stop the logs save
           git commit -qm "pick: written and posted" || true
           for i in 1 2 3 4 5; do git pull -q --rebase -X theirs --autostash origin main && git push -q && break; git rebase --abort 2>/dev/null || true; sleep $((i*4)); done || true
+      - name: Fail loudly if news of the LAST round is still not posted
+        if: always() && env.LAST_ROUND_BAD == '1'
+        run: echo "::error::some picked news of the last round is still not posted - see 'NOT POSTED' lines in the first steps"; exit 1
       - name: Fail loudly if the writer crashed (GitHub then e-mails the repo owner)
-        if: env.PICK_DRY != '1'
+        if: always() && env.PICK_DRY != '1'
         run: |
           if grep -q "Traceback" research_free/results/pick.log research_free/results/pick_write.log 2>/dev/null; then echo "crash - see the logs"; exit 1; fi

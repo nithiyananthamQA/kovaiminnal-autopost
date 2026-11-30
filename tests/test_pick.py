@@ -289,7 +289,7 @@ class EndToEndOwnerPick(unittest.TestCase):
     def test_workflow_checks_and_fails_loudly(self):
         wf = (ROOT / ".github" / "workflows" / "pick.yml").read_text(encoding="utf-8")
         self.assertIn("pick.py verify", wf)
-        self.assertIn("some picked news is still not posted after 2.5 hours", wf)
+        self.assertIn("some picked news of the last round is still not posted", wf)
         self.assertIn("actions/workflows/post.yml/dispatches", wf)
         # 1 Nov: a manual post.yml run defaults to TEST (dry_run) - every start must say dry_run=false or nothing is posted
         for line in wf.splitlines():

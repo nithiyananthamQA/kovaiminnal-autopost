@@ -66,6 +66,7 @@ jobs:
       ready: ${{ steps.chk.outputs.ready }}
       matrix: ${{ steps.chk.outputs.matrix }}
       more: ${{ steps.chk.outputs.more }}
+      after: ${{ steps.chk.outputs.after }}
       waiting: ${{ steps.chk.outputs.waiting }}
     steps:
       - uses: actions/checkout@v4
@@ -83,7 +84,10 @@ jobs:
             pip install -q requests==2.32.5 pillow==11.3.0
             pip install -q opencv-contrib-python-headless==4.10.0.84 pillow-avif-plugin==1.4.6 || echo 'photo tools not installed'      # owner 31 Oct: real news photos
             set +e; python poster/post.py check 2>&1 | tee .last_check; CHECK_RC=${PIPESTATUS[0]}; set -e      # owner 2 Nov: a crash must not look green
-            n=$(grep -oE "ready to post: [0-9]+" .last_check | grep -oE "[0-9]+" | head -1); if [ "${n:-0}" -gt 0 ] || grep -qE "auto images: (time for this run used up|credit cap)" .last_check; then echo "more=1" >> "$GITHUB_OUTPUT"; fi      # owner 16 Nov: news still waiting - this run starts the next one
+            # owner 30 Nov ("mainly ensure github safety"): the next run starts only when something can really post then (post.py next_check);
+            # it was every 6 minutes while ANY story was "ready", also one that could never post (29 Nov: 260 runs, 46 reels)
+            after=$(grep -oE "next check in [0-9]+" .last_check | grep -oE "[0-9]+" | tail -1); if [ -z "$after" ] && grep -qE "auto images: (time for this run used up|credit cap)" .last_check; then after=360; fi
+            if [ -n "$after" ]; then echo "more=1" >> "$GITHUB_OUTPUT"; echo "after=$after" >> "$GITHUB_OUTPUT"; fi
           fi
           git config user.name "kovaiminnal-bot"; git config user.email "kovaiminnal-bot@users.noreply.github.com"
           # owner 14 Nov: Google timer runs (POST_TIMER) save the check log like scheduled ones - not a commit every 5 minutes
@@ -158,7 +162,7 @@ jobs:
         run: |
           echo "${{ needs.check.outputs.waiting }} stories wait only for the gap"
           if [ -n "$TIMER_URL" ] && curl -fsS -m 30 -X POST "$TIMER_URL/next" -H "Authorization: Bearer $TIMER_KEY" -H "Content-Type: application/json" \
-               -d "{\"repo\": \"$GITHUB_REPOSITORY\", \"after\": 660}"; then echo "the timer starts the next posting run in 11 min"; exit 0; fi
+               -d "{\"repo\": \"$GITHUB_REPOSITORY\", \"after\": ${{ needs.check.outputs.after || 660 }}}"; then echo "the timer starts the next posting run in ${{ needs.check.outputs.after || 660 }} s"; exit 0; fi
           sleep 660      # no timer: the old way
           gh workflow run post.yml -R "$GITHUB_REPOSITORY" -f dry_run=false -f prebuild=false -f timer=true && echo "next posting run started"      # timer=true: the LIVE file still stops posting (17 Nov)
 
@@ -264,15 +268,17 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
-      - name: Start the next live posting check in 6 minutes
+      - name: Start the next live posting check when it is needed
         # 17 Nov (forced): timer=true = our scheduled run (the LIVE file still stops posting; tools/keeper.py sends the same)
         if: env.DRY_RUN == '' && env.PREBUILD == ''
         env:
+          AFTER: ${{ needs.check.outputs.after || 360 }}
           GH_TOKEN: ${{ github.token }}
           TIMER_URL: ${{ secrets.TIMER_URL }}      # owner 18 Nov: the Cloudflare timer waits instead of this machine
           TIMER_KEY: ${{ secrets.TIMER_KEY }}
         run: |
           if [ -n "$TIMER_URL" ] && curl -fsS -m 30 -X POST "$TIMER_URL/next" -H "Authorization: Bearer $TIMER_KEY" -H "Content-Type: application/json" \
-               -d "{\"repo\": \"$GITHUB_REPOSITORY\", \"after\": 360}"; then echo "the timer starts the next posting check in 6 min"; exit 0; fi
-          sleep 360      # no timer: the old way
+               -d "{\"repo\": \"$GITHUB_REPOSITORY\", \"after\": ${AFTER}}"; then echo "the timer starts the next posting check in ${AFTER} s"; exit 0; fi
+          [ "$AFTER" -le 780 ] || { echo "no timer and ${AFTER} s to go: the hourly run does it (no GitHub machine sleeps)"; exit 0; }
+          sleep $(( AFTER < 600 ? AFTER : 600 ))      # no timer: the old way
           gh api -X POST "repos/${{ github.repository }}/actions/workflows/post.yml/dispatches" -f ref=main -F "inputs[dry_run]=false" -F "inputs[timer]=true" || echo "next run not started (the 5-minute schedule still runs)"
