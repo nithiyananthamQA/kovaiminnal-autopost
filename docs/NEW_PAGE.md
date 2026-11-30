@@ -51,9 +51,9 @@ name, bio from `districts/<key>/upload/instagram_details.txt` → Professional �
 
 **A3. Connect** - OWNER in two popups (Minnal Media → Instagram profiles → Add; Pages → the page → Connected assets → Instagram).
 Claude: System users → the power-cut bot → Assign assets: the Facebook page + the Instagram (Content, Community activity, Insights).
-No new token: the bot's token never expires and is not limited to fixed pages (checked 30 Nov). Check: `me/accounts` shows the page.
+No new token: the bot's token never expires and is not limited to fixed pages (proved 30 Nov: Madurai appeared in `me/accounts` at once).
 
-**A4. Nothing else is made.** Apps Script: 36 districts are already in it (one paste, 30 Nov). BRIDGE_KEY = `POWERCUT_BRIDGE_KEY` + `.<key>`.
+**A4. Nothing else is made.** Apps Script "Power Cut bridge": 36 districts are in it, pasted and deployed 30 Nov 18:58, tested live. BRIDGE_KEY = `POWERCUT_BRIDGE_KEY` + `.<key>`.
 Check: `?action=queue` answers ok with it. Ids into PAGE, commit.
 
 **A5. Cloudflare job** - Claude: add the page to the power-cut runner, one dry run. **No GitHub repository, no GitHub secrets.**
@@ -98,7 +98,7 @@ Owner 30 Nov: "may be power cut la irunthu ellam news poda sonna pudhusa create 
 | Thanjavur | 11 | 24.1 lakh | no | - |
 | Virudhunagar | 11 | 19.4 lakh | no | - |
 | Pudukkottai | 11 | - | no | - |
-| Madurai | 10 | 30.4 lakh | no | **30 Nov: Facebook page made (profile 61597061041484)**; Instagram madurai_minnal = owner, phone (maduraiminnal was suspended 13 Nov after Claude edited it in Chrome) |
+| Madurai | 10 | 30.4 lakh | no | **30 Nov: Facebook page 1497938096737563 (profile 61597061041484) in Minnal Media, given to powercut-bot, the common token sees it**; Instagram madurai_minnal = owner, phone (maduraiminnal was suspended 13 Nov after Claude edited it in Chrome) |
 | Ramanathapuram | 9 | 13.5 lakh | no | - |
 | Viluppuram | 9 | - | no | - |
 | Salem | 8 | 34.8 lakh | yes | Salem Minnal, live (power cuts) |
