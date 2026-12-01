@@ -435,6 +435,43 @@ def power_cut_row_over(row, today=None):
     return f"stale: the power cut was on {day:%d %b} - over" if day < today else f"stale: power cut is today ({day:%d %b}) - posted only before its day"
 
 
+def cut_repeat(row):
+    """1 Dec (Madurai, its first day): the same cut from three papers - the power-cut job's notices count as TICKED (owner_picked), so the
+    duplicate check behind that door was never asked and two reels of one cut went out 7 minutes apart (Chennai RN-367 / RN-375 of 29 Nov: the same).
+    poster/config.json posting.cut_repeat_check true (Madurai): every power cut is compared with what is really OUT - the Sheet's posted rows
+    (headline + script) and Instagram's own last captions - on every path. A cancellation / change is another news. '' = not out yet.
+    When the Sheet's posted rows could not be read the cut waits: it is never posted blind."""
+    import freshness
+    head = row.get("headline_ta") or ""
+    if not (CONFIG.get("posting") or {}).get("cut_repeat_check") or not CUT_HEAD.search(f"{head} {row.get('headline_en') or ''}"):
+        return ""
+    if not RECENT_OK[0] and not any(ig_recent(pg) for pg in pages_of(row)):
+        return "waits: the posted rows could not be read (a power cut is never posted without the repeat check)"
+    mine = (head, row.get("reel_script") or "", row.get("published") or row.get("researched"))
+    def same(h, text, when):
+        return freshness.same_power_cut(h, when, head, mine[2]) or freshness.same_cut_areas(h, text, when, *mine)
+    for o in ALL_ROWS:
+        out_ = any(str(v).startswith("http") for k, v in o.items() if k.endswith("_link")) or str(o.get("post_status") or "").lower().startswith(("posted", "partly"))
+        if o.get("story_id") != row.get("story_id") and out_ and same(o.get("headline_ta") or "", script_of(o) or "", o.get("published") or o.get("researched")):
+            return f"duplicate of {o.get('story_id')}"
+    for pg in pages_of(row):
+        for ts, cap in ig_recent(pg):
+            h = (cap or "").strip().split("\n")[0]
+            if CUT_HEAD.search(h) and same(h, cap, ts):
+                return f"duplicate of the Instagram post of {ts} (the same power cut)"
+    return ""
+
+
+RECENT_OK = [True]      # False = bridge "recent" could not be read in this run
+
+
+def urgent_gap(row):
+    """1 Dec (Madurai): minutes that still have to pass before an urgent story may go out on its page - poster/config.json
+    posting.urgent_gap_min (missing / 0 = as before: urgent news of one run 6 minutes apart). 0 = may go out now."""
+    g = float((CONFIG.get("posting") or {}).get("urgent_gap_min") or 0)
+    return max([g - minutes_since_last_post(p) for p in pages_of(row)] + [0]) if g else 0
+
+
 def picked_too_old(row, now=None):
     """owner 30 Nov: a ticked story waits in the queue for ever when the same news is already on Instagram, and that check reads only the last
     50 posts (about 2 days) - then the old story went out (backtest: 11 of 754 stories, 34 to 74 hours old; every other one under 25 hours).
@@ -476,6 +513,9 @@ def _skip_reason_base(row):
     if over:
         return over
     over = power_cut_row_over(row)
+    if over:
+        return over
+    over = cut_repeat(row)
     if over:
         return over
     if owner_picked(row):
@@ -2266,10 +2306,12 @@ def main():
         rows = bridge_get("queue")["rows"]
         global ALL_ROWS
         ALL_ROWS = list(rows)
+        RECENT_OK[0] = True
         try:      # recent rows of the Sheet (already posted ones included) so the same news is never posted twice
             ALL_ROWS += [r for r in bridge_get("recent").get("rows", []) if r.get("story_id") not in {x.get("story_id") for x in rows}]
         except Exception as e:
             log("recent rows not available (duplicate check uses the queue only):", e)
+            RECENT_OK[0] = False
         n = len(pick_all(rows))
     if mode == "check":
         story_catchup()      # owner 1 Nov: no post without its story
@@ -2326,6 +2368,12 @@ def main():
                             gaps.append(min(0 if p in slots else minutes_since_last_post(p) for p in busy))
                             log("  ", r["story_id"], f"waits for the {spacing:.0f}-minute gap after the last post on {busy}")
                             continue
+                        ug = float((CONFIG.get("posting") or {}).get("urgent_gap_min") or 0)      # 1 Dec (Madurai): one reel, then the gap
+                        if ug and (any(p in slots for p in pg) or urgent_gap(r) > 0):
+                            waiting.append(r["story_id"])
+                            gaps.append(spacing - (ug if any(p in slots for p in pg) else urgent_gap(r)))
+                            log("  ", r["story_id"], f"waits for the {ug:.0f}-minute gap of this page")
+                            continue
                         k = max([slots.get(p, -1) for p in pg]) + 1      # urgent news of one run: 6 minutes apart
                         ids.append((r["story_id"], k * 6))
                         for p in pg:
@@ -2350,6 +2398,9 @@ def main():
     row = next((r for r in (rows if PREBUILD else pick_all(rows)) if r.get("story_id") == want and (not PREBUILD or ready(r))), None) if want else pick(rows)
     if not row:
         log("no story with images is waiting")
+        return
+    if not PREBUILD and not DRY and urgent_gap(row) > 1:      # 1 Dec: the last gate - a job that waited in the queue never posts inside the gap
+        log(row["story_id"], f"waits: {urgent_gap(row):.0f} more minutes of this page's gap")
         return
     log("->", row["story_id"], row.get("headline_ta"))
     done = run_story(row)

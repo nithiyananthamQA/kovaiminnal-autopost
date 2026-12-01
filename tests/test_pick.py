@@ -226,7 +226,9 @@ class EndToEndOwnerPick(unittest.TestCase):
         rows[0]["post_status"] = "Posted"
         post.ALL_ROWS, post._PICKED = rows + [posted_before], set(rnd["written"])      # verify uses the same posting rule as post.py
         try:
-            st = pick.picked_status(rnd, rows)
+            from unittest import mock
+            with mock.patch.object(post, "prime_wait", lambda *a, **k: ""):      # 1 Dec: the stories are written "now" - between 12 and 15 they wait for prime time and the test failed by the clock
+                st = pick.picked_status(rnd, rows)
             self.assertEqual(list(st.values()).count("posted"), 1)
             self.assertTrue(all(v.startswith("queued") for k, v in st.items() if v != "posted"), st)
             self.assertEqual(pick.picked_status(rnd, rows[:1])[pick.pid(urls[2])], "not written")

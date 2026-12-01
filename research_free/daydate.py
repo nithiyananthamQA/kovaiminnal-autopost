@@ -66,11 +66,81 @@ def screen(text, today, limit):
     return t if len(t) <= limit else text
 
 
-def add_dates(d, today=None):
+# 30 Nov (Salem RN-3 hl2 'நாலை காலை 9 – மாலை 4 வரை'): the writer misspelled நாளை, so it also got no date. Only before a time word,
+# மின்..., மறுநாள் or a bracket: நாலை is a real word too (நாலு = four).
+MISSPELT = re.compile(r"(?<![஀-௿])நாலை(?=\s*(?:காலை|மாலை|மதிய|பிற்பகல்|முற்பகல்|இரவு|அதிகாலை|மின்|மறுநாள்|மறுதினம்|\())")
+
+
+def _spelled(x):
+    """the same JSON with a misspelt நாளை put right (every text in it)"""
+    if isinstance(x, str):
+        return MISSPELT.sub("நாளை", x)
+    if isinstance(x, list):
+        return [_spelled(i) for i in x]
+    if isinstance(x, dict):
+        for k in x:
+            x[k] = _spelled(x[k])
+    return x
+
+
+def announced_day(art):
+    """the ONE coming day the newspaper's notice is about, None when it is not certain: a date printed in the TITLE, else the title's
+    நாளை மறுநாள் / மறுதினம் or நாளை counted from the day it was PRINTED. Never a date of the text: Chennai RN-329 (27 Nov) printed only
+    today's date there ("இன்று (27.11.2026) பறவைகள் உயிரிழந்தன ... நாளை முதல் 30-ம் தேதி வரை மூடல்") and its right நாளை would have become இன்று"""
+    import os
+    import sys
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "poster"))
+    import freshness as F
+    title, pub = str((art or {}).get("title") or ""), F.pub_date((art or {}).get("published"))
+    ref = pub or datetime.datetime.now(IST).date()
+    def dates(t):
+        return {x for x in list(F.dates_in(t, ref.year)) + list(F._num_dates(t)) if ref <= x <= ref + datetime.timedelta(days=20)}
+    ds = dates(title)
+    if not ds and pub:
+        m = DAY.search(title)
+        ds = {pub + datetime.timedelta(days=2 if m.group(1) else 1)} if m else set()
+    return next(iter(ds)) if len(ds) == 1 else None
+
+
+def right_words(x, day, today):
+    """1 Dec (Kovai RN-476, Chennai RN-375, the Madurai sample): the writer copied நாளை மறுதினம் from a notice printed YESTERDAY, so today it
+    meant the wrong day and got the wrong date. A day word that does not mean the notice's one day becomes the word that does; a word with another
+    date next to it is left alone (it speaks of something else)."""
+    if isinstance(x, list):
+        return [right_words(i, day, today) for i in x]
+    if isinstance(x, dict):
+        return {k: right_words(v, day, today) for k, v in x.items()}
+    if not isinstance(x, str):
+        return x
+    word = {0: "இன்று", 1: "நாளை", 2: "நாளை மறுதினம்"}.get((day - today).days)
+    out, pos = [], 0
+    for m in DAY.finditer(x):
+        out.append(x[pos:m.start()])
+        means, w = today + datetime.timedelta(days=2 if m.group(1) else 1), m.group(0)
+        if means != day and word:
+            near = x[m.end():m.end() + 22] + " " + x[max(0, m.start() - 14):m.start()]
+            if not _dated(x, m) or re.search(rf"(?<!\d){day.day}(?!\d)", near):
+                w = word
+        out.append(w)
+        pos = m.end()
+    out.append(x[pos:])
+    return "".join(out)
+
+
+def add_dates(d, today=None, art=None):
     """the finished draft (writer JSON): every நாளை gets its date - voice, headline, screen lines and caption"""
     if not isinstance(d, dict):
         return d
+    d = _spelled(d)
     today = today or datetime.datetime.now(IST).date()
+    try:
+        day = announced_day(art) if art else None
+        if day and day >= today:
+            for k in ("reel_script", "tamil_headline", "caption", "slides_spec"):
+                if d.get(k):
+                    d[k] = right_words(d[k], day, today)
+    except Exception as e:
+        print("day words not checked:", str(e)[:120])
     if d.get("reel_script"):
         d["reel_script"] = spoken(str(d["reel_script"]), today)
     for k in ("tamil_headline", "caption"):

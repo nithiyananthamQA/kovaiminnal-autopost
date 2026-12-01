@@ -322,6 +322,7 @@ def cmd_verify():
             rows += bridge_get(a).get("rows", [])
         except Exception as e:
             log(f"verify: bridge {a} failed: {e}")
+    _know(rows)
     stat = status(list(want), rows)
     refused = {k: v.get("why", "") for k, v in remember_refused(st).items()}      # this job's and earlier jobs' refusals
     by = {}
@@ -340,6 +341,10 @@ def cmd_verify():
         if why:
             log(f"   SKIPPED {k}: {why[:150]} - {want[k]['title'][:60]}")      # never posted on purpose - not a failure
             continue
+        left = _gap_left(by.get(k))
+        if left:
+            log(f"   WAITS {k}: {left:.0f} more minutes of this page's gap - {want[k]['title'][:60]}")      # 1 Dec (Madurai): not a failure, it posts after the gap
+            continue
         if fr().power_cut_over(want[k]["title"], "", want[k]["published"], now) or want[k]["cut_day"] < now.date().isoformat():
             log(f"   {k}: cut over before it was posted - {want[k]['title'][:60]}")
             continue
@@ -348,6 +353,26 @@ def cmd_verify():
     for k, v in bad.items():
         log(f"   NOT POSTED {k}: {v} - {want[k]['title'][:60]}")
     return 3 if bad else 0
+
+
+def _know(rows):
+    """1 Dec: the repeat stop (poster/post.py cut_repeat) compares with the posted rows here too - a stopped repeat is no alarm"""
+    try:
+        sys.path.insert(0, str(HERE.parent / "poster"))
+        import post
+        post.ALL_ROWS = list(rows)
+    except Exception as e:
+        log("verify: posted rows not known to the posting rule:", str(e)[:120])
+
+
+def _gap_left(row):
+    """minutes until this page may post again (poster/post.py urgent_gap; 0 on a page without its own gap)"""
+    try:
+        sys.path.insert(0, str(HERE.parent / "poster"))
+        import post
+        return post.urgent_gap(row) if row else 0
+    except Exception:
+        return 0
 
 
 def _never_posted(row):

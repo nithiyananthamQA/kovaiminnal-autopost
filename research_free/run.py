@@ -116,7 +116,7 @@ def write(art, today):
         raise RuntimeError("no usable answer from the models")
     d, model, errs, att = proofread(best, art)
     import daydate      # owner 22 Nov: never நாளை alone - the date goes with it (people watch the reel later)
-    return daydate.add_dates(d), model, errs, att
+    return daydate.add_dates(d, art=art), model, errs, att
 
 
 # owner 17 Nov (ours): names as the newspaper gives them ("if newspaper do then post that"), but the independent fact-check reports
@@ -133,10 +133,27 @@ def _cap_body(cap):
     return "\n".join(l for l in str(cap or "").split("\n") if not (l.strip().startswith(("\U0001F4CD", "#")) or "Follow" in l)).strip()
 
 
+def filed_note(art):
+    """1 Dec (Madurai): Dinamalar's own Madurai page prints a notice without the word Madurai, and the checker then called the headline's
+    "மதுரை" invented. Only a page with poster/config.json "filed_district" (Madurai) gets this line; the streets, towns, hours and day are
+    still checked. '' on every other page."""
+    try:
+        name = json.loads((HERE.parent / "poster" / "config.json").read_text(encoding="utf-8")).get("filed_district") or ""
+        if not name:
+            return ""
+        import allnews
+        if allnews.url_district(art.get("url") or "") not in allnews.DISTRICT_SLUGS:
+            return ""
+        return f"\n\nNOTE: the newspaper published this article on its own {name} district page. The district is therefore {name}: naming the district " \
+               "is NOT a problem even when the article's text does not name it. Every street, town, time, date and number must still be in the ARTICLE."
+    except Exception:
+        return ""
+
+
 def factcheck(d, art, claude=True):
     """independent second call: compares the draft with the article. Claude first when ANTHROPIC_API_KEY is set, else the free chain.
     Returns a list of problems."""
-    user = "ARTICLE:\n" + art["title"] + "\n" + art["text"][:6000] + "\n\nDRAFT:\n" + json.dumps(
+    user = "ARTICLE:\n" + art["title"] + "\n" + art["text"][:6000] + filed_note(art) + "\n\nDRAFT:\n" + json.dumps(
         {k: (_cap_body(d.get(k)) if k == "caption" else d.get(k)) for k in ("tamil_headline", "reel_script", "slides_spec", "caption")}, ensure_ascii=False)
     try:
         try:

@@ -971,7 +971,7 @@ class SpacedPostingMatrix(unittest.TestCase):
     """owner 2 Nov (review): one story per page per run, 12+ minutes after the page's last post; urgent news never waits;
     a reel + its story count 2 in Instagram's 50"""
 
-    def run_check(self, since):
+    def run_check(self, since, gap=0):
         from unittest import mock
         import tempfile as _t
         rows = [{"story_id": f"RN-{i}", "row": i} for i in (1, 2, 3)]
@@ -987,7 +987,8 @@ class SpacedPostingMatrix(unittest.TestCase):
         for p in patches:
             p.start()
         try:
-            with mock.patch.dict(os.environ, {"GITHUB_OUTPUT": out.name}), mock.patch.object(sys, "argv", ["post.py", "check"]):
+            with mock.patch.dict(os.environ, {"GITHUB_OUTPUT": out.name}), mock.patch.object(sys, "argv", ["post.py", "check"]), \
+                    mock.patch.dict(post.CONFIG, {"posting": dict(post.CONFIG.get("posting") or {}, urgent_gap_min=gap)}):      # 1 Dec: a page with its own gap (Madurai 60) is tested below
                 post.main()
         finally:
             for p in patches:
@@ -995,6 +996,11 @@ class SpacedPostingMatrix(unittest.TestCase):
         txt = open(out.name).read()
         os.unlink(out.name)
         return json.loads(txt.split("matrix=", 1)[1].split("\n")[0])["include"]
+
+    def test_a_page_with_a_gap_posts_one_and_waits(self):
+        """1 Dec (Madurai): posting.urgent_gap_min 60 - urgent news too goes out one at a time, an hour apart"""
+        self.assertEqual(len(self.run_check(1e9, gap=60)), 1)
+        self.assertEqual(self.run_check(20, gap=60), [])
 
     def test_one_per_page_and_urgent_news_never_waits(self):
         inc = self.run_check(1e9)

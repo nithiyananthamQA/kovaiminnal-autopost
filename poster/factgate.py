@@ -32,7 +32,7 @@ def check(row):
             return []
         d = {"tamil_headline": row.get("headline_ta", ""), "reel_script": row.get("reel_script", ""),
              "slides_spec": json.loads(row["slides_spec"]) if row.get("slides_spec") else "", "caption": _body(row.get("caption", ""))}
-        probs = run.factcheck(d, {"title": title or row.get("headline_ta", ""), "text": text})
+        probs = run.factcheck(d, {"title": title or row.get("headline_ta", ""), "text": text, "url": url})
         probs = [p for p in probs if not any(w in p.lower() for w in SOFT)]
         return confirm(probs, title, text) if probs else []
     except Exception as e:
@@ -97,7 +97,7 @@ def fix(row, probs):
                 continue
             chk = {"tamil_headline": r.get("tamil_headline") or d["tamil_headline"], "reel_script": r["reel_script"],
                    "slides_spec": r["slides_spec"], "caption": _body(r.get("caption") or d["caption"])}
-            left = [p for p in run.factcheck(chk, {"title": title, "text": text}) if not any(w in p.lower() for w in SOFT)]
+            left = [p for p in run.factcheck(chk, {"title": title, "text": text, "url": row["source"].strip()}) if not any(w in p.lower() for w in SOFT)]
             left = confirm(left, title, text) if left else []
             print(f"factgate fix by {m}: {len(left)} problems left")
             if not left:
