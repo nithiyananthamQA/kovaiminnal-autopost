@@ -1,11 +1,11 @@
-05:11:27 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-05:11:36 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-05:11:45 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-05:11:47 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-05:11:51 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
-05:12:05 2 held news to fix: ['RN-476', 'RN-480']
+09:05:03 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+09:05:12 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+09:05:20 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+09:05:23 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+09:05:28 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
+09:05:45 1 held news to fix: ['RN-482']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -28,65 +28,20 @@ dead for this round: groq/qwen/qwen3.8-27b
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 52 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script has 58 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 52 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 58 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script copies the article word for word (18 words in a row, 36% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (24 words in a row, 60% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  tamil_headline says 'இன்று' (today), but the article says the camp is on the day after tomorrow (2nd), not today
-  reel_script and caption name the month as டிசம்பர் (December); the article gives only the date '2ம் தேதி' with no month, so the month is an invented detail
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: tamil_headline says 'இன்று' (today), but the article says the camp is on the day after tomorrow (2nd), not today
-  fact-check: reel_script and caption name the month as டிசம்பர் (December); the article gives only the date '2ம் தேதி' with no month, so the month is an invented detail
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
-05:12:33 RN-476 FIXED - posts with the corrected text: குனியமுத்தூரில் மின் நுகர்வோர் குறை தீர்க்கும் முகாம்: டிசம்பர் 2ஆம் தேதி காலை 1
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slide 2 line 1 longer than 60 characters
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The draft's reel_script and slides_spec say the 5 people in the car were arrested, but the article says the Karnataka police arrested all 5 persons; this matches. However, the caption and reel_script say Raju's home was searched 'on Monday' with Valparai forest officials' cooperation, while the article says the searches were conducted at his house and other locations when he was taken there on Monday, which is consistent, so no issue there.
-  The caption says the seizure of tusks and the car occurred alongside arrests, which matches the article.
-  The slides_spec line 'விசாரணைக்காக திங்கள்கிழமை அழைத்து வந்தனர்' and other content are consistent with the article.
-  The caption describes the 5 arrested as 'அவர்களில் ஒருவர் வால்பாறையை அடுத்த முருகாளி எஸ்டேட் பகுதியைச் சேர்ந்த ராஜு' which matches the article.
-  Missing fact: the reel_script omits that Raju was taken back to Karnataka only after searches, which it does include; however the reel_script states the search was at 'அவரது முருகாளி எஸ்டேட் வீட்டுக்கு' and the article says 'ராஜுவின் வீடு உள்ளிட்ட இடங்களில் சோதனை' — the draft's 'ராஜுவின் வீடு உள்ளிட்ட இடங்களில்' is omitted in the reel_script, which describes only the house, a minor omission.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The draft's reel_script and slides_spec say the 5 people in the car were arrested, but the article says the Karnataka police arrested all 5 persons; this matches. However, the caption and reel_script say Raju's home was searched 'on Monday' with Valparai forest officials' cooperation, while the article says the searches were conducted at his house and other locations when he was taken there on Monday, which is consistent, so no issue there.
-  fact-check: The caption says the seizure of tusks and the car occurred alongside arrests, which matches the article.
-  fact-check: The slides_spec line 'விசாரணைக்காக திங்கள்கிழமை அழைத்து வந்தனர்' and other content are consistent with the article.
-  fact-check: The caption describes the 5 arrested as 'அவர்களில் ஒருவர் வால்பாறையை அடுத்த முருகாளி எஸ்டேட் பகுதியைச் சேர்ந்த ராஜு' which matches the article.
-  fact-check: Missing fact: the reel_script omits that Raju was taken back to Karnataka only after searches, which it does include; however the reel_script states the search was at 'அவரது முருகாளி எஸ்டேட் வீட்டுக்கு' and the article says 'ராஜுவின் வீடு உள்ளிட்ட இடங்களில் சோதனை' — the draft's 'ராஜுவின் வீடு உள்ளிட்ட இடங்களில்' is omitted in the reel_script, which describes only the house, a minor omission.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The caption calls the 5 people arrested 'காரில் இருந்த 5 பேரும் கைது செய்யப்பட்டனர்' and the reel_script says 5 people were arrested - this is consistent, but the slides_spec headline 'வால்பாறையர்' is an invented/ungrammatical word not supported by the article
-  The reel_script states 'கடந்த 28ஆம் தேதி' as the date of the vehicle check, which matches the article, but the caption's 'நாள்' line labels it as the date of the seizure - acceptable; however the reel_script says the 5 people were arrested without noting that the arrests were by Karnataka police, which the article states (minor omission of who did what)
-  The reel_script and caption say the 5 were arrested and the tusks and car seized; the article says the 5 were arrested, so this is fine, but the reel_script omits that Karnataka police made the arrest of Raju specifically and that the Valparai forest officials cooperated only in the Monday visit - the cooperation detail is present
-  The slide 'யார் அவர்?' line 'ஒருவர் வால்பாறையை அடுத்த முருகாளி எஸ்டேட்டைச் சேர்ந்தவர்' is grammatically incomplete as a sentence with no subject linking to Raju, and the slide 'இப்போது என்ன?' says the vehicle check and Monday house search were done but the reel_script omits that searches covered places beyond the house - minor
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The caption calls the 5 people arrested 'காரில் இருந்த 5 பேரும் கைது செய்யப்பட்டனர்' and the reel_script says 5 people were arrested - this is consistent, but the slides_spec headline 'வால்பாறையர்' is an invented/ungrammatical word not supported by the article
-  fact-check: The reel_script states 'கடந்த 28ஆம் தேதி' as the date of the vehicle check, which matches the article, but the caption's 'நாள்' line labels it as the date of the seizure - acceptable; however the reel_script says the 5 people were arrested without noting that the arrests were by Karnataka police, which the article states (minor omission of who did what)
-  fact-check: The reel_script and caption say the 5 were arrested and the tusks and car seized; the article says the 5 were arrested, so this is fine, but the reel_script omits that Karnataka police made the arrest of Raju specifically and that the Valparai forest officials cooperated only in the Monday visit - the cooperation detail is present
-  fact-check: The slide 'யார் அவர்?' line 'ஒருவர் வால்பாறையை அடுத்த முருகாளி எஸ்டேட்டைச் சேர்ந்தவர்' is grammatically incomplete as a sentence with no subject linking to Raju, and the slide 'இப்போது என்ன?' says the vehicle check and Monday house search were done but the reel_script omits that searches covered places beyond the house - minor
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-05:13:05 RN-480 FIXED - posts with the corrected text: யானை தந்தங்கள் கடத்தல்: வால்பாறையைச் சேர்ந்தவர் கர்நாடக போலீசாரால் கைது
+09:06:11 RN-482 FIXED - posts with the corrected text: கோவில்பாளையத்தில் உலக திருக்குறள் கூட்டமைப்பு கூட்டம்: சான்றோர்களுக்கு கவுரவம்
