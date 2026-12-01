@@ -303,3 +303,13 @@ Llama - the reference writes with Gemini then Groq, Claude only when both fail).
   Differences that remain: (1) a restricted account (2207050) pauses 2 h (ig_restricted_pause_hours) - the reference retries it
   through a retry plan this repo does not have; (2) our 12-minute gap stays (reference 5) - the owner asked for slower posting;
   (3) the gold-rate job also skips a paused page (goldrate/gold_daily.py).
+
+## Two fixes of ours (1 Dec 2026)
+- **The notice's own day** (research_free/daydate.py `announced_day`, `right_words`; run.py passes the article): a notice printed yesterday with
+  நாளை மறுதினம் and written today got tomorrow's neighbour as its date (Kovai RN-476: voice "டிசம்பர் 2 ... நாளை மறுதினம், டிசம்பர் 3"; Chennai RN-375:
+  "டிச.1" for a cut of 30 Nov). Only a date or day word of the TITLE counts, never one of the text (Chennai RN-329). Replayed on 282 live stories:
+  2 changed, both wrong before, nothing else touched.
+- **One power cut is never posted twice** (poster/post.py `cut_repeat`, config posting.cut_repeat_check): the power-cut job's notices count as ticked
+  and skipped every duplicate check, so the same cut from two papers went out twice (Chennai RN-367/375 and RN-430/431, Salem RN-4/5, Madurai
+  RN-7/8). Compared with the Sheet's posted rows and Instagram's own captions. Replayed on 14 posted cuts: 3 stopped, all three real repeats.
+  `urgent_gap` (posting.urgent_gap_min) is used by Madurai only; `filed_note` (filed_district) too.
