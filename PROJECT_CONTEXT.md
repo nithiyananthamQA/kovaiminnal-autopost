@@ -82,34 +82,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-11-30 | `a9f918c` | A ticked story never skips the power-cut day, and never posts after 30 hours (Chennai RN-367) |
-| 2026-11-30 | `b4631ba` | Madurai: Facebook page id; the common bot token sees it |
-| 2026-11-30 | `21ca1f1` | powercut: notices written |
-| 2026-11-30 | `7e9eac5` | Power-cut Apps Script: one saved token serves every page, its own picture folder |
-| 2026-11-30 | `d5bafdd` | Power-cut Apps Script: the same code whichever cities are made (pasted once) |
-| 2026-11-30 | `d19b59a` | Madurai: power-cut page entry, 252 towns checked on 342 real notices (0 wrong, 0 missed); town check for every next city |
-| 2026-11-30 | `a011a32` | New-page runbook and a true city comparison |
-| 2026-11-30 | `7f955c6` | powercut: notices written |
-| 2026-11-30 | `9e08edd` | Page maker: each paper's own spelling of a district (Dinamalar, Dinamani, last posting gate) |
-| 2026-11-30 | `aef6260` | Power-cut Apps Script: every district ready, so the owner pastes it once |
-| 2026-11-30 | `bf1fd28` | facebook RN-462 |
-| 2026-11-30 | `adf0c31` | facebook RN-461 |
-| 2026-11-30 | `e74b6f6` | pick: written and posted |
-| 2026-11-30 | `2ac6ae5` | pick: picked news saved |
-| 2026-11-30 | `cffd163` | pick: picked news saved |
-| 2026-11-30 | `23fff04` | pick: list sent |
-| 2026-11-30 | `cb4881c` | powercut: notices written |
-| 2026-11-30 | `8c47366` | Power-cut pages: own storage on R2 instead of Cloudinary, cleaned every day |
-| 2026-11-30 | `8d07aa0` | gitignore: every .env.* file stays on this computer |
-| 2026-11-30 | `6e3b3c5` | powercut: notices written |
-| 2026-11-30 | `5dbb9cc` | GitHub safety: the next posting check starts only when something can post |
-| 2026-11-30 | `9f06b01` | facebook RN-458 |
-| 2026-11-30 | `2e50d11` | Power-cut pages: one Apps Script and one AI set; Tiruvallur is a power-cut page |
-| 2026-11-17 | `c797f81` | pictures: NVIDIA FLUX no longer accepts 'seed' (422) - dropped so the free NVIDIA pictures work again |
-| 2026-11-30 | `6b425b0` | Power cuts: the late-notice check judges the day the notice's title says |
-| 2026-11-30 | `ff53adb` | facebook RN-459 |
-| 2026-11-30 | `2ef69e2` | facebook RN-457 |
-| 2026-11-30 | `66c2a0e` | Power cuts are never missed: a held notice is rewritten in every check (owner 30 Nov: "fix the salem") |
-| 2026-11-30 | `666cbc2` | powercut: notices written |
-| 2026-11-30 | `a04f39b` | powercut: notices written |
+| 2026-12-01 | `10ad40e` | pick: written and posted |
+| 2026-12-01 | `efd7c19` | pick: picked news saved |
+| 2026-12-01 | `05afaa6` | pick: picked news saved |
+| 2026-12-01 | `5bbcf5a` | Differences: the two fixes of 1 Dec |
+| 2026-12-01 | `4026f33` | Two fixes: the notice's own day (Kovai RN-476, Chennai RN-375), and one power cut is never posted twice (Chennai RN-367/375, RN-430/431, Salem RN-4/5) |
+| 2026-12-01 | `cf8d3d6` | pick: picked news saved |
+| 2026-12-01 | `2d48b76` | pick: list sent |
+| 2026-12-01 | `59fcae0` | powercut: notices written |
+| 2026-12-01 | `7984191` | powercut: notices written |
+| 2026-12-01 | `89820bb` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-01 | `2c1a7a7` | powercut: notices written |
+| 2026-12-01 | `daf53da` | facebook RN-482 |
+| 2026-12-01 | `2101dd1` | powercut: notices written |
+| 2026-12-01 | `dfd77b7` | facebook RN-475 |
+| 2026-12-01 | `1723a3a` | facebook RN-467 |
+| 2026-12-01 | `8959be7` | goldrate posted |
+| 2026-12-01 | `2823f6d` | facebook RN-483 |
+| 2026-12-01 | `13954d6` | facebook RN-484 |
+| 2026-12-01 | `549e107` | pick: written and posted |
+| 2026-12-01 | `56c7a51` | pick: picked news saved |
+| 2026-12-01 | `ec0a47d` | pick: picked news saved |
+| 2026-12-01 | `bd81400` | pick: picked news saved |
+| 2026-12-01 | `2bdc6e2` | pick: list sent |
+| 2026-12-01 | `65a49d8` | facebook RN-480 |
+| 2026-12-01 | `3fcb35f` | powercut: notices written |
+| 2026-12-01 | `0b4f742` | facebook RN-477 |
+| 2026-12-01 | `6d98117` | facebook RN-478 |
+| 2026-12-01 | `9349945` | facebook RN-479 |
+| 2026-12-01 | `dd9b6e0` | powercut: notices written |
+| 2026-12-01 | `e277741` | facebook RN-476 |
 <!-- recent-changes:end -->
