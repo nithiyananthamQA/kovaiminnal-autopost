@@ -112,6 +112,13 @@ def wait_ready(cid, token, minutes=6):
 
 
 def upload(path, kind="image"):
+    try:      # owner 2 Dec: Cloudinary disabled - our own storage first (poster/mediahost.py), Cloudinary only without it
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "poster"))
+        import mediahost
+        if mediahost.enabled():
+            return mediahost.put(Path(path).read_bytes(), Path(path).name)
+    except Exception as e:
+        print("media storage failed - Cloudinary is used:", str(e)[:120], flush=True)
     with open(path, "rb") as f:
         r = requests.post(f"https://api.cloudinary.com/v1_1/{os.environ['CLOUDINARY_CLOUD']}/{kind}/upload",
                           data={"upload_preset": os.environ["CLOUDINARY_PRESET"], "folder": "goldrate"}, files={"file": f}, timeout=300)

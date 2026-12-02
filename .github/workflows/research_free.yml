@@ -63,6 +63,8 @@ jobs:
           DISTRICT_BRIDGE_KEY: ${{ secrets.DISTRICT_BRIDGE_KEY }}
           IG_SYSTEM_TOKEN: ${{ secrets.IG_SYSTEM_TOKEN }}      # owner 16 Nov: minnal-bot token with the insights permission (empty = the bridge's token)
           CLOUDINARY_CLOUD: ${{ secrets.CLOUDINARY_CLOUD }}
+          MEDIA_URL: ${{ secrets.MEDIA_URL }}      # owner 2 Dec: Cloudinary disabled - pictures / reels go to our own storage (poster/mediahost.py)
+          MEDIA_KEY: ${{ secrets.MEDIA_KEY }}
           CLOUDINARY_PRESET: ${{ secrets.CLOUDINARY_PRESET }}
           BUDGET_MIN: "55"
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

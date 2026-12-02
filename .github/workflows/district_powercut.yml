@@ -131,6 +131,8 @@ jobs:
       ANTHROPIC_MODEL: claude-haiku-5-5
       CLAUDE_MAX_CALLS: "30"      # cost guard per district run (a notice needs at most a few calls)
       CLOUDINARY_CLOUD: ${{ secrets.CLOUDINARY_CLOUD }}
+      MEDIA_URL: ${{ secrets.MEDIA_URL }}      # owner 2 Dec: Cloudinary disabled - pictures / reels go to our own storage (poster/mediahost.py)
+      MEDIA_KEY: ${{ secrets.MEDIA_KEY }}
       CLOUDINARY_PRESET: ${{ secrets.CLOUDINARY_PRESET }}
     steps:
       - uses: actions/checkout@v4

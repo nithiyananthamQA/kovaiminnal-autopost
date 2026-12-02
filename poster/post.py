@@ -1152,7 +1152,7 @@ def links_alive(media):
     urls = [media.get("reel"), media.get("cover"), media.get("story")] + list(media.get("carousel") or [])
     for u in [u for u in urls if u]:
         try:
-            if requests.head(u, timeout=20, allow_redirects=True).status_code in (404, 410):
+            if requests.head(u, timeout=20, allow_redirects=True).status_code in (401, 403, 404, 410):      # 401: Cloudinary disabled (2 Dec)
                 return False
         except Exception:
             pass

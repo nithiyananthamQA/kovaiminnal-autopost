@@ -34,6 +34,8 @@ jobs:
       DISTRICT_BRIDGE_KEY: ${{ secrets.DISTRICT_BRIDGE_KEY }}
       IG_SYSTEM_TOKEN: ${{ secrets.IG_SYSTEM_TOKEN }}
       CLOUDINARY_CLOUD: ${{ secrets.CLOUDINARY_CLOUD }}
+      MEDIA_URL: ${{ secrets.MEDIA_URL }}      # owner 2 Dec: Cloudinary disabled - pictures / reels go to our own storage (poster/mediahost.py)
+      MEDIA_KEY: ${{ secrets.MEDIA_KEY }}
       CLOUDINARY_PRESET: ${{ secrets.CLOUDINARY_PRESET }}
       FB_PAGE_ID_COIMBATORE: ${{ secrets.FB_PAGE_ID_COIMBATORE }}
       FB_TOKEN_COIMBATORE: ${{ secrets.FB_TOKEN_COIMBATORE }}
