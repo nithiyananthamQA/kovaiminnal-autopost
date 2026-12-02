@@ -1594,16 +1594,23 @@ def posts_today(page, now=None):
 
 
 def cap_wait(row, page=None):
-    """owner 2 Dec: a page posts at most DAILY_CAP (20) news a day; the next DAILY_MAX - DAILY_CAP (4) only for urgent news (power cut,
-    importance High); after DAILY_MAX (24) nothing more today - the rest waits for tomorrow (and is dropped when it is too old by then).
+    """owner 2 Dec: a page posts at most DAILY_CAP (20) news a day; the next DAILY_MAX - DAILY_CAP (4) only for must_go news (power cut,
+    or rated viral by our insights); after DAILY_MAX (24) nothing more today - the rest waits for tomorrow (and is dropped when it is too old by then).
     '' = may post."""
     for pg in ([page] if page else pages_of(row)):
         n = posts_today(pg)
         if DAY_MAX and n >= DAY_MAX:
             return f"waits: {n} posts today on {pg} (at most {DAY_MAX} a day)"
-        if n >= SOFT_CAP and not is_urgent(row):
-            return f"waits: {n} posts today on {pg} (after {SOFT_CAP} only urgent news, at most {DAY_MAX or 'no limit'})"
+        if n >= SOFT_CAP and not must_go(row):
+            return f"waits: {n} posts today on {pg} (after {SOFT_CAP} only a power cut or a news our insights rate viral, at most {DAY_MAX or 'no limit'})"
     return ""
+
+
+def must_go(row):
+    """owner 2 Dec: the last 4 of the day only for news that must go and will be viral - a power cut (our best-watched news), or a news
+    this page's own insights engine rates high (high_signal, prime_time.high_signal_min 0.3: 9 of 19 such Kovai news reached 2,000 views).
+    The writer's own 'High' label alone is not enough."""
+    return is_shutdown(row) or bool(high_signal(row))
 
 
 LIMIT = {}      # page -> True once Instagram's 24-hour publishing limit (50 posts per account) is reached

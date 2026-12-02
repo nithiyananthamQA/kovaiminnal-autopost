@@ -32,13 +32,18 @@ class DailyLimit(unittest.TestCase):
 
     def test_twenty_then_urgent_then_nothing(self):
         self.assertEqual(self.wait(NEWS, 19), "")
-        self.assertIn("only urgent", self.wait(NEWS, 20))
-        self.assertEqual(self.wait(CUT, 20), "")
-        self.assertEqual(self.wait(dict(NEWS, importance="High"), 23), "")
-        self.assertIn("at most 24", self.wait(CUT, 24))
+        with mock.patch.object(post, "high_signal", lambda r: None):
+            self.assertIn("only a power cut", self.wait(NEWS, 20))
+            self.assertIn("only a power cut", self.wait(dict(NEWS, importance="High"), 21))      # the writer's label alone is not enough
+            self.assertEqual(self.wait(CUT, 20), "")
+            self.assertIn("at most 24", self.wait(CUT, 24))
+        with mock.patch.object(post, "high_signal", lambda r: (0.6, "crime")):
+            self.assertEqual(self.wait(NEWS, 23), "")      # rated viral by our insights
+            self.assertIn("at most 24", self.wait(NEWS, 24))
 
     def test_instagram_not_readable(self):
-        self.assertIn("only urgent", self.wait(NEWS, None, used=21))      # the 24-hour count is used, never 0
+        with mock.patch.object(post, "high_signal", lambda r: None):
+            self.assertIn("only a power cut", self.wait(NEWS, None, used=21))      # the 24-hour count is used, never 0
         self.assertEqual(self.wait(NEWS, None, used=5), "")
 
     def test_verify_counts_it_as_waiting(self):

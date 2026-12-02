@@ -1058,7 +1058,7 @@ class IndependentReviewFixes(unittest.TestCase):
 
     def test_over_the_cap_only_urgent_news_is_scheduled(self):
         from unittest import mock
-        with mock.patch.object(post, "SOFT_CAP", 10):
+        with mock.patch.object(post, "SOFT_CAP", 10), mock.patch.object(post, "must_go", lambda r: r["story_id"] == "RN-3"):      # owner 2 Dec: over the cap only a must-go (viral) news
             inc = SpacedPostingMatrix.run_check(self, 1e9)
         self.assertEqual([x["story"] for x in inc], ["RN-3"])
 
