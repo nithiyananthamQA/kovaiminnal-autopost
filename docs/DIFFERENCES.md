@@ -313,3 +313,10 @@ Llama - the reference writes with Gemini then Groq, Claude only when both fail).
   and skipped every duplicate check, so the same cut from two papers went out twice (Chennai RN-367/375 and RN-430/431, Salem RN-4/5, Madurai
   RN-7/8). Compared with the Sheet's posted rows and Instagram's own captions. Replayed on 14 posted cuts: 3 stopped, all three real repeats.
   `urgent_gap` (posting.urgent_gap_min) is used by Madurai only; `filed_note` (filed_district) too.
+
+## Daily count (owner 2 Dec 2026: "20 to 24 is enough; the last 4 only for immediate best news, else leave it")
+- poster/post.py `cap_wait` / `posts_today`: a page posts at most DAILY_CAP **20** a day (IST calendar day, counted on Instagram itself),
+  then only urgent news (power cut, importance High) up to DAILY_MAX **24**; after 24 nothing more that day. The reference: 30 a day
+  (27 Nov), ours was 35 (26 Nov). Instagram's own 50-in-24-hours guard stays as it was.
+- pick.yml: PICK_ROUND_TOP 3/5/3/3/3/2 = 19 a day (+ the gold-rate reel = 20; power cuts on top), PICK_EXTRA_MAX 0 (was 28 + up to 3 a round).
+- research_free/pick.py verify: a news waiting for tomorrow under the limit is "waiting", not a failure (no red job, no e-mail).

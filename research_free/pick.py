@@ -624,7 +624,7 @@ def _waits(row):
     try:
         sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "poster"))
         import post
-        return post.prime_wait(row)
+        return post.prime_wait(row) or post.cap_wait(row)      # owner 2 Dec: waiting for tomorrow under the daily limit is not a failure
     except Exception as e:
         log("verify: posting start not checked:", str(e)[:120])
         return ""

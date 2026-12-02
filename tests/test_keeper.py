@@ -74,7 +74,7 @@ class Keeper(unittest.TestCase):
                 if k in ("dry", "dry_run", "prebuild", "repost", "post_only"):
                     self.assertIn(v, ("0", "false"), (wf, k))
         self.assertEqual(K.LIVE_INPUTS["post.yml"]["timer"], "true")      # post.yml: counts as scheduled (LIVE file, no commit every 5 min)
-        self.assertIn('PICK_ROUND_TOP: "1=4,5=7,9=5,13=4,17=4,21=4"', (ROOT / ".github/workflows/pick.yml").read_text(encoding="utf-8"))      # owner 25 Nov "keep same count": 28 a day in the Worker's 6 rounds
+        self.assertIn('PICK_ROUND_TOP: "1=3,5=5,9=3,13=3,17=3,21=2"', (ROOT / ".github/workflows/pick.yml").read_text(encoding="utf-8"))      # owner 2 Dec: 19 a day (was 28)      # owner 25 Nov "keep same count": 28 a day in the Worker's 6 rounds
 
     def test_a_whole_day_starts_each_time_once(self):
         gh = run_day(FakeGh())

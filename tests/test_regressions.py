@@ -118,7 +118,8 @@ class CoimbatorePriority(unittest.TestCase):
         self.assertNotIn('age("collect") > 160 else', (wf / "post.yml").read_text())      # the watchdog never starts a round
         for f in ("research_free.yml", "write_stories.yml"):
             self.assertIn('DAILY_CAP: "1000"', (wf / f).read_text(), f)      # owner 31 Oct 4:48 PM: no daily limit of our own
-        self.assertIn('DAILY_CAP: "35"', (wf / "post.yml").read_text())      # owner 26 Nov (as the reference): 35 a day, was 44 (Kovai blocked 26 Nov)
+        self.assertIn('DAILY_CAP: "20"', (wf / "post.yml").read_text())      # owner 2 Dec: 20 a day, then urgent news up to 24 (26 Nov: 35, as the reference)
+        self.assertIn('DAILY_MAX: "24"', (wf / "post.yml").read_text())
         for wf in ("research_free.yml", "write_stories.yml"):
             self.assertIn('FRESH_DAYS: "1"', (ROOT / ".github" / "workflows" / wf).read_text())
 
@@ -529,19 +530,18 @@ class PrimeTime(unittest.TestCase):
                 self.assertEqual("", got, now)
 
     def test_the_rounds_keep_the_count_that_ran(self):
-        # owner 25 Nov "keep same count": 19-25 Nov the Worker's rounds 01/05/09/13/17/21 read the 19 Nov string 4=7,8=5,13=4,16=4,18=4
-        # as 4/7/5/4/4/4 = 28 a day; the explicit string keeps exactly that, the posting windows unchanged
+        # owner 25 Nov "keep same count" (4/7/5/4/4/4 = 28); owner 2 Dec "20 to 24 is enough": 3/5/3/3/3/2 = 19 + the gold-rate reel = 20,
+        # power cuts on top (up to 24, poster/post.py cap_wait); the round times and posting windows unchanged
         import re as _re
         import pick
         wf = (ROOT / ".github" / "workflows" / "pick.yml").read_text(encoding="utf-8")
         new = _re.search(r'PICK_ROUND_TOP: "([^"]+)"', wf).group(1)
+        got = []
         for h in (1, 5, 9, 13, 17, 21):
-            t = datetime.datetime.combine(TODAY, datetime.time(h, 3), IST)
-            with mock.patch.object(pick, "ROUND_TOP", "4=7,8=5,13=4,16=4,18=4"):
-                was = pick.round_top(t)
             with mock.patch.object(pick, "ROUND_TOP", new):
-                self.assertEqual(pick.round_top(t), was, h)
-        self.assertEqual(sum(int(x.split("=")[1]) for x in new.split(",")), 28)
+                got.append(pick.round_top(datetime.datetime.combine(TODAY, datetime.time(h, 3), IST)))
+        self.assertEqual(got, [3, 5, 3, 3, 3, 2])
+        self.assertEqual(sum(int(x.split("=")[1]) for x in new.split(",")), 19)
 
     def test_only_power_cut_posts_at_once(self):
         self.assertEqual("", self.wait(self.row("காளப்பநாயக்கன்பட்டி பகுதியில் நாளை மின் தடை", 21, 30), self.at(23)))
@@ -2319,7 +2319,7 @@ class RoundsTopThree(unittest.TestCase):
         times = sorted(((int(h) * 60 + int(m) + 330) % 1440) / 60 for m, hs in re.findall(r'cron: "(\d+) ([\d,]+) \* \* \*"', wf)
                        for h in hs.split(","))
         self.assertEqual([1, 5, 9, 13, 17, 21], times)      # owner 25 Nov: the Worker's own round times (a backup cron at another time = a second round)
-        self.assertIn('PICK_ROUND_TOP: "1=4,5=7,9=5,13=4,17=4,21=4"', wf)      # owner 25 Nov "keep same count": 4+7+5+4+4+4 = 28 a day (what ran 19-25 Nov)
+        self.assertIn('PICK_ROUND_TOP: "1=3,5=5,9=3,13=3,17=3,21=2"', wf)      # owner 2 Dec: 19 a day (25 Nov: 28)
         self.assertIn('PICK_EMAIL: "0"', wf)      # "do not ask me to confirm"
 
     def test_each_round_writes_top_3_of_the_whole_district(self):
@@ -2763,12 +2763,12 @@ class InstagramBlockPause26Nov(unittest.TestCase):
         post.ig_pause_file(post.PAGE).write_text(json.dumps({"until": "2026-01-01T00:00:00+00:00", "kind": "block"}), encoding="utf-8")
         self.assertEqual(post.ig_paused(post.PAGE), "")
 
-    def test_reels_only_and_cap_35_like_the_reference(self):
+    def test_reels_only_and_the_daily_cap(self):
         cfg = json.loads((ROOT / "poster" / "config.json").read_text(encoding="utf-8"))
         self.assertFalse(cfg["post_stories"])
         self.assertEqual(cfg["ig_block_pause_hours"], 6)
         wf = (ROOT / ".github" / "workflows" / "post.yml").read_text(encoding="utf-8")
-        self.assertIn('DAILY_CAP: "35"', wf)
+        self.assertIn('DAILY_CAP: "20"', wf)      # owner 2 Dec (26 Nov: 35, as the reference)
         self.assertIn("poster/prebuilt/_ig_paused_*.json", wf)      # a pause made by the check job is kept for the next runs
 
     def test_gold_job_skips_a_paused_page(self):

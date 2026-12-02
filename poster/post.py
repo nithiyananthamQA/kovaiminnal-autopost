@@ -1574,6 +1574,36 @@ IG_LIMIT = int(os.environ.get("IG_DAILY_LIMIT", "50"))      # real Instagram lim
 TOTAL = {}
 SOFT_CAP = int(os.environ.get("DAILY_CAP", "25") or 25)     # Kovai Minnal starts at 25 reels per 24 h (post.yml sets DAILY_CAP); above the cap only High / power-cut news goes out. Instagram's own limit is IG_LIMIT (50)
 USED = {}
+DAY_MAX = int(os.environ.get("DAILY_MAX", "0") or 0)      # owner 2 Dec: at most this many posts a day, urgent news included (0 = no hard limit)
+
+
+def posts_today(page, now=None):
+    """owner 2 Dec ("20 to 24 a day"): this page's Instagram posts of TODAY (IST calendar day, read from Instagram itself); when Instagram
+    cannot be read, the 24-hour publishing count (USED) - never 0 by mistake"""
+    today = (now or datetime.now(IST)).date()
+    rec = ig_recent(page)
+    if not rec:
+        return USED.get(page, 0)
+    n = 0
+    for ts, _ in rec:
+        try:
+            n += datetime.fromisoformat(ts.replace("+0000", "+00:00")).astimezone(IST).date() == today
+        except Exception:
+            pass
+    return n
+
+
+def cap_wait(row, page=None):
+    """owner 2 Dec: a page posts at most DAILY_CAP (20) news a day; the next DAILY_MAX - DAILY_CAP (4) only for urgent news (power cut,
+    importance High); after DAILY_MAX (24) nothing more today - the rest waits for tomorrow (and is dropped when it is too old by then).
+    '' = may post."""
+    for pg in ([page] if page else pages_of(row)):
+        n = posts_today(pg)
+        if DAY_MAX and n >= DAY_MAX:
+            return f"waits: {n} posts today on {pg} (at most {DAY_MAX} a day)"
+        if n >= SOFT_CAP and not is_urgent(row):
+            return f"waits: {n} posts today on {pg} (after {SOFT_CAP} only urgent news, at most {DAY_MAX or 'no limit'})"
+    return ""
 
 
 LIMIT = {}      # page -> True once Instagram's 24-hour publishing limit (50 posts per account) is reached
@@ -1789,8 +1819,9 @@ def run_story(row):
         if limit_reached(pg):
             log("LIMIT: 24-hour Instagram post limit reached for", pg, "- ", row.get("story_id"), "waits")
             continue
-        if limit_reached(pg) is False and USED.get(pg, 0) >= SOFT_CAP and not is_urgent(row):
-            log(f"CAP: {pg} already has {USED[pg]} posts in 24 h (cap {SOFT_CAP}) - only important news now,", row.get("story_id"), "waits")
+        why = cap_wait(row, pg)
+        if why:
+            log("CAP:", row.get("story_id"), why)
             continue
         done += run_story_page(row, pg) or []
     return done
@@ -2351,9 +2382,9 @@ def main():
                             continue
                         ps = per_story if wants_story(r) else 1      # owner 14 Nov: no story share = 1 post for this news
                         pg = [p for p in todo if p not in full and left.get(p, ps) >= ps
-                              and (is_urgent(r) or USED.get(p, 0) < SOFT_CAP)]      # owner 2 Nov (review): over the cap only urgent news
+                              and not cap_wait(r, p)]      # owner 2 Dec: 20 a day, then only urgent news up to 24
                         if todo and not pg:
-                            log("  ", r["story_id"], "waits: Instagram's 24-hour post limit is (almost) used on", todo)
+                            log("  ", r["story_id"], cap_wait(r) or f"waits: Instagram's 24-hour post limit is (almost) used on {todo}")
                             continue
                         why = prime_wait(r)
                         if pg and why:
