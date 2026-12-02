@@ -82,34 +82,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-01 | `10ad40e` | pick: written and posted |
-| 2026-12-01 | `efd7c19` | pick: picked news saved |
-| 2026-12-01 | `05afaa6` | pick: picked news saved |
-| 2026-12-01 | `5bbcf5a` | Differences: the two fixes of 1 Dec |
-| 2026-12-01 | `4026f33` | Two fixes: the notice's own day (Kovai RN-476, Chennai RN-375), and one power cut is never posted twice (Chennai RN-367/375, RN-430/431, Salem RN-4/5) |
-| 2026-12-01 | `cf8d3d6` | pick: picked news saved |
-| 2026-12-01 | `2d48b76` | pick: list sent |
-| 2026-12-01 | `59fcae0` | powercut: notices written |
-| 2026-12-01 | `7984191` | powercut: notices written |
-| 2026-12-01 | `89820bb` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-01 | `2c1a7a7` | powercut: notices written |
-| 2026-12-01 | `daf53da` | facebook RN-482 |
-| 2026-12-01 | `2101dd1` | powercut: notices written |
-| 2026-12-01 | `dfd77b7` | facebook RN-475 |
-| 2026-12-01 | `1723a3a` | facebook RN-467 |
-| 2026-12-01 | `8959be7` | goldrate posted |
-| 2026-12-01 | `2823f6d` | facebook RN-483 |
-| 2026-12-01 | `13954d6` | facebook RN-484 |
-| 2026-12-01 | `549e107` | pick: written and posted |
-| 2026-12-01 | `56c7a51` | pick: picked news saved |
-| 2026-12-01 | `ec0a47d` | pick: picked news saved |
-| 2026-12-01 | `bd81400` | pick: picked news saved |
-| 2026-12-01 | `2bdc6e2` | pick: list sent |
-| 2026-12-01 | `65a49d8` | facebook RN-480 |
-| 2026-12-01 | `3fcb35f` | powercut: notices written |
-| 2026-12-01 | `0b4f742` | facebook RN-477 |
-| 2026-12-01 | `6d98117` | facebook RN-478 |
-| 2026-12-01 | `9349945` | facebook RN-479 |
-| 2026-12-01 | `dd9b6e0` | powercut: notices written |
-| 2026-12-01 | `e277741` | facebook RN-476 |
+| 2026-12-02 | `84ef5d8` | facebook RN-518 |
+| 2026-12-02 | `a77358f` | facebook RN-519 |
+| 2026-12-02 | `25db67b` | pick: written and posted |
+| 2026-12-02 | `bf0799a` | pick: picked news saved |
+| 2026-12-02 | `b624083` | pick: picked news saved |
+| 2026-12-02 | `1ee61e2` | pick: list sent |
+| 2026-12-02 | `72b61f7` | powercut: notices written |
+| 2026-12-02 | `26e4b9f` | The last 4 of the day only for a power cut or a news our insights rate viral (owner 2 Dec) |
+| 2026-12-02 | `630c560` | powercut: notices written |
+| 2026-12-02 | `3c9388c` | Cloudinary disabled (2 Dec, 'cloud_name is disabled'): every job uploads to our own storage when MEDIA_URL/MEDIA_KEY are set; a 401 link is made again |
+| 2026-12-02 | `7e1c894` | powercut: notices written |
+| 2026-12-02 | `83dc7ca` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-02 | `ee3952a` | powercut: notices written |
+| 2026-12-02 | `ac1903a` | pick: written and posted |
+| 2026-12-02 | `559fcde` | pick: picked news saved |
+| 2026-12-02 | `2e44dc5` | pick: picked news saved |
+| 2026-12-02 | `fc434a0` | pick: list sent |
+| 2026-12-02 | `b504131` | powercut: notices written |
+| 2026-12-02 | `477be9a` | powercut: notices written |
+| 2026-12-02 | `16ec9ad` | Daily count: 20 news a day, then only urgent news up to 24; 19 picked a day (owner 2 Dec) |
+| 2026-12-02 | `c72ea1f` | powercut: notices written |
+| 2026-12-02 | `713c533` | facebook RN-510 |
+| 2026-12-02 | `9638b34` | powercut: notices written |
+| 2026-12-02 | `43b202a` | goldrate posted |
+| 2026-12-02 | `7d5c67e` | facebook RN-511 |
+| 2026-12-02 | `8684cd2` | facebook RN-508 |
+| 2026-12-02 | `53cb389` | facebook RN-509 |
+| 2026-12-02 | `182b73a` | pick: written and posted |
+| 2026-12-02 | `6385f4f` | pick: picked news saved |
+| 2026-12-02 | `43c3afe` | pick: picked news saved |
 <!-- recent-changes:end -->
