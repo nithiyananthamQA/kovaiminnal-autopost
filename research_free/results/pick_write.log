@@ -1,158 +1,346 @@
-writing [N]: பாதாள சாக்கடை ‘பம்பிங்’ லைனில் கசிவு ரோடு உள்வாங்கியதால் விப
-writing [N]: ‘திருமஞ்சன நீர் சாக்கடையில் கலப்பதை தடுக்க வேண்டும்’
+writing [N]: காங்கிரசுக்கு ராகுல்காந்தி சரியான தலைவர் இல்லை; எல்.முருகன் 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+writing [N]: ‘பள்ளி செல்லாத குழந்தைகள் பற்றி தகவல் கூற வேண்டும்’
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+writing [N]: அரசுப்பள்ளி மாணவர்களுக்கு ஸ்டீல் குடிநீர் பாட்டில்கள்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-writing [N]: விட்டு விட்டு பெய்கிறது மழை காய்ச்சல் இருந்தால் ஜாக்கிரதை
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 73 words; need 85-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'கோவை விமான நிலையம்', e.g. 'கோவை விமான நிலையம்: ...' or 'கோவை விமான நிலையம்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 50 ('இதன் மூலம் தமிழ்நாட்டுக்கு நாடாளுமன்ற தொகுதிகளின் எண்ணிக்கை ')
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-dead for this round: groq/qwen/qwen3.8-27b
+switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  caption copies the article word for word (54 words in a row, 93% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 77 words; need 85-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption copies the article word for word (23 words in a row, 26% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script copies the article word for word (15 words in a row, 22% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  caption copies the article word for word (16 words in a row, 19% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue repeated_words: word said twice in a row ('விட்டு') - rewrite so it does not happen again
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'அன்னூர்', e.g. 'அன்னூர்: ...' or 'அன்னூர்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'கோவை விமான நிலையம்', e.g. 'கோவை விமான நிலையம்: ...' or 'கோவை விமான நிலையம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script copies the article word for word (15 words in a row, 20% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Congress does not have a suitable leader': real photos switched off
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The article describes the girl as a 4th-grade student who was absent 74 days; the draft's headline and slides are fine, but the caption's 'மூதாட்டி'-free content is fine; however the caption and reel_script say 'மாணவி' (girl) which is acceptable, and no minor name is given, so no naming issue there.
+  The caption's 'தொடர்புக்கு' (contact) line presents the village administrative officer and headmistress as contacts, which the article does not state; the article only says information should be given to them.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The article describes the girl as a 4th-grade student who was absent 74 days; the draft's headline and slides are fine, but the caption's 'மூதாட்டி'-free content is fine; however the caption and reel_script say 'மாணவி' (girl) which is acceptable, and no minor name is given, so no naming issue there.
+  fact-check: The caption's 'தொடர்புக்கு' (contact) line presents the village administrative officer and headmistress as contacts, which the article does not state; the article only says information should be given to them.
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Demand to stop holy abhishekam water fro': real photos switched off
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script copies the article word for word (17 words in a row, 31% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (16 words in a row, 41% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  hl1 (the first headline on screen) must name the place 'அன்னூர்', e.g. 'அன்னூர்: ...' or 'அன்னூர்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Congress does not have a suitable leader'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0505","first":"RN-528"}
+posting job started at once
+real photo step skipped for 'Steel water bottles given to all student': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+writing [N]: போக்குவரத்து கழகத்தினர் கண்டன ஆர்ப்பாட்டம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Steel water bottles given to all student'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0505","first":"RN-529"}
+real photo step skipped for 'Anyone aware of children not going to sc': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The caption's 'முழு விவரம்' section and the English line 'Pollachi transport workers protest against officials' are part of body text, but the article says the complaint was about officials' actions — caption wording is acceptable; however the reel_script states 'அதிகாரிகள் மீது கண்டனம்' as a general claim, which matches the article, so no mismatch found there.
+  The slides_spec 'என்ன கோரிக்கை?' slide lists 'பணியாளர் இறக்கம்' and 'உடல் நிலை பாதிப்பு பிரச்சனை' as demands, but the article only describes these as complaints, not demands — a mislabelled claim.
+  The reel_script says the protest was held 'முன்பு' the depot and by 'தொ மு ச' union without noting it was a protest by the union on behalf of workers; the article's main claim that the workers' welfare concerns were raised is only partly reflected, but no invented fact here.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The caption's 'முழு விவரம்' section and the English line 'Pollachi transport workers protest against officials' are part of body text, but the article says the complaint was about officials' actions — caption wording is acceptable; however the reel_script states 'அதிகாரிகள் மீது கண்டனம்' as a general claim, which matches the article, so no mismatch found there.
+  fact-check: The slides_spec 'என்ன கோரிக்கை?' slide lists 'பணியாளர் இறக்கம்' and 'உடல் நிலை பாதிப்பு பிரச்சனை' as demands, but the article only describes these as complaints, not demands — a mislabelled claim.
+  fact-check: The reel_script says the protest was held 'முன்பு' the depot and by 'தொ மு ச' union without noting it was a protest by the union on behalf of workers; the article's main claim that the workers' welfare concerns were raised is only partly reflected, but no invented fact here.
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Anyone aware of children not going to sc'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0505","first":"RN-530"}
+writing [N]: நாளைய மின்தடை: கள்ளிமடை
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+writing [N]: ரூ.40 கோடியில் ‘ஒட்டு வேலை’ துவக்கியது நெடுஞ்சாலைத்துறை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The tamil_headline says the workers protested 'against officials' (அதிகாரிகள் மீது), but the article only says the protest was held in front of the depot; the target as stated is an interpretive framing, though the article does condemn officials' actions.
+  The reel_script and caption say the workers were 'dropped' (இறக்கிவிடப்படுவதாக) from the bus; the article says 'பணியாற்றும் பஸ்சில் இருந்து இறக்குதல', which is closer to being removed from the bus duty, so the wording is slightly altered.
+  The caption's English line 'Pollachi transport workers protest against officials' is a translation not in the article, adding a claim that the protest targeted officials.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The tamil_headline says the workers protested 'against officials' (அதிகாரிகள் மீது), but the article only says the protest was held in front of the depot; the target as stated is an interpretive framing, though the article does condemn officials' actions.
+  fact-check: The reel_script and caption say the workers were 'dropped' (இறக்கிவிடப்படுவதாக) from the bus; the article says 'பணியாற்றும் பஸ்சில் இருந்து இறக்குதல', which is closer to being removed from the bus duty, so the wording is slightly altered.
+  fact-check: The caption's English line 'Pollachi transport workers protest against officials' is a translation not in the article, adding a claim that the protest targeted officials.
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 38 problems
+  stray Tamil sign '்' after 'ா' in «ாமராஜா் சா»
+  stray Tamil sign '்' after 'ா' in «தி நகா், ச»
+  stray Tamil sign '்' after 'ா' in «தி நகா், ஜ»
+  stray Tamil sign '்' after 'ா' in «தி நகா், ர»
+  stray Tamil sign '்' after 'ா' in «ுஜ நகா், ந»
+  stray Tamil sign 'ா' after 'ூ' in «ாநல்லூா், »
+  stray Tamil sign '்' after 'ா' in «நல்லூா், ஜ»
+  stray Tamil sign '்' after 'ா' in «ரா நகா், ப»
+  stray Tamil sign '்' after 'ா' in «ன் நகா், ச»
+  stray Tamil sign '்' after 'ா' in «ா், சா்க்க»
+  stray Tamil sign 'ா' after 'ா' in «ட்டியாா் ந»
+  stray Tamil sign '்' after 'ா' in «்டியாா் நக»
+  stray Tamil sign '்' after 'ா' in «ா் நகா், எ»
+  stray Tamil sign 'ா' after 'ஆ' in «என்ஜிஆா் ந»
+  stray Tamil sign '்' after 'ா' in «ன்ஜிஆா் நக»
+  stray Tamil sign '்' after 'ா' in «ா் நகா் பக»
+  stray Tamil sign '்' after 'ா' in «தா நகா், ஹ»
+  stray Tamil sign 'ா' after 'ூ' in «ப்புதூா் ஒ»
+  stray Tamil sign '்' after 'ா' in «்புதூா் ஒர»
+  stray Tamil sign '்' after 'ா' in «ாமராஜா் சா»
+  stray Tamil sign '்' after 'ா' in «தி நகா், ச»
+  stray Tamil sign '்' after 'ா' in «தி நகா், ஜ»
+  stray Tamil sign '்' after 'ா' in «தி நகா், ர»
+  stray Tamil sign '்' after 'ா' in «ுஜ நகா், ந»
+  stray Tamil sign 'ா' after 'ூ' in «ாநல்லூா், »
+  stray Tamil sign '்' after 'ா' in «நல்லூா், ஜ»
+  stray Tamil sign '்' after 'ா' in «ரா நகா், ப»
+  stray Tamil sign '்' after 'ா' in «ன் நகா், ச»
+  stray Tamil sign '்' after 'ா' in «ா், சா்க்க»
+  stray Tamil sign 'ா' after 'ா' in «ட்டியாா் ந»
+  stray Tamil sign '்' after 'ா' in «்டியாா் நக»
+  stray Tamil sign '்' after 'ா' in «ா் நகா், எ»
+  stray Tamil sign 'ா' after 'ஆ' in «என்ஜிஆா் ந»
+  stray Tamil sign '்' after 'ா' in «ன்ஜிஆா் நக»
+  stray Tamil sign '்' after 'ா' in «ா் நகா், ஹ»
+  stray Tamil sign '்' after 'ா' in «தா நகா், ஹ»
+  stray Tamil sign 'ா' after 'ூ' in «ப்புதூா் (»
+  stray Tamil sign '்' after 'ா' in «்புதூா் (ஒ»
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The reel_script says the 7th is the date the tender was called, but the article only says tenders are invited on the 7th (வரும் 7ல் டெண்டர் கோரப்பட்டிருக்கிறது) - this is roughly consistent, but the reel_script says the 8 km tenders are 'roads including Avinashi Road' etc. without the Thudiyalur-Saravanampatti and Marudhamalai breakdown; minor omission rather than error.
+  The reel_script says Marudhamalai Road, Ganapathy-Avarampalayam Road and Thudiyalur-Saravanampatti Road are among places where work is happening, which matches the article; however the reel_script states 'கிராஸ்கட் ரோட்டில் மின் ஒயர் இருப்பதால்' and the slide says 'வேலை நடக்கவில்லை' (work did not happen), which overstates the article's 'வேலை செய்ய முடிவதில்லை' (work cannot be done) as a completed fact.
+  The caption's 'குடியிருப்போர் கருத்து' (residents' opinion) line is inaccurate: the quotes come from highway department officials (நெடுஞ்சாலைத்துறையினர்), not residents.
+  The caption attributes the 'ரோடு 2 நாளில் இறங்கி விடுகிறது' observation to residents' opinion, misattributing the source.
+  The reel_script says 'ரூ.40 கோடியில் நெடுஞ்சாலைத்துறை ரோடுகளில் ஒட்டு வேலை தொடங்கியுள்ளது' while the article says the 'ஒட்டு வேலை' is ongoing work (நடந்து வருகிறது) - acceptable, but the reel_script's 'Coimbatore Rs 40 crore' English line in caption is not a problem per se.
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The reel_script says the 7th is the date the tender was called, but the article only says tenders are invited on the 7th (வரும் 7ல் டெண்டர் கோரப்பட்டிருக்கிறது) - this is roughly consistent, but the reel_script says the 8 km tenders are 'roads including Avinashi Road' etc. without the Thudiyalur-Saravanampatti and Marudhamalai breakdown; minor omission rather than error.
+  fact-check: The reel_script says Marudhamalai Road, Ganapathy-Avarampalayam Road and Thudiyalur-Saravanampatti Road are among places where work is happening, which matches the article; however the reel_script states 'கிராஸ்கட் ரோட்டில் மின் ஒயர் இருப்பதால்' and the slide says 'வேலை நடக்கவில்லை' (work did not happen), which overstates the article's 'வேலை செய்ய முடிவதில்லை' (work cannot be done) as a completed fact.
+  fact-check: The caption's 'குடியிருப்போர் கருத்து' (residents' opinion) line is inaccurate: the quotes come from highway department officials (நெடுஞ்சாலைத்துறையினர்), not residents.
+  fact-check: The caption attributes the 'ரோடு 2 நாளில் இறங்கி விடுகிறது' observation to residents' opinion, misattributing the source.
+  fact-check: The reel_script says 'ரூ.40 கோடியில் நெடுஞ்சாலைத்துறை ரோடுகளில் ஒட்டு வேலை தொடங்கியுள்ளது' while the article says the 'ஒட்டு வேலை' is ongoing work (நடந்து வருகிறது) - acceptable, but the reel_script's 'Coimbatore Rs 40 crore' English line in caption is not a problem per se.
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Pollachi transport workers protest over ': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+images made: 2 for 'Pollachi transport workers protest over '
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script says the power cut is for 'nalai' (tomorrow) and gives the date as December 4, which matches the article's 'Friday (December 4)' — no issue there — but the reel_script and slides_spec add the advice 'மின்தடை நேரத்தில் மின்சாதனங்களை அணைத்து வையுங்கள்' (switch off electrical appliances during the outage), which is not in the article
+  The reel_script states 'ஒண்டிப்புதூர் ஒரு பகுதியிலும்' and the reel_script says 'ராமானுஜ நகர்' while the article has 'ராமாணுஜ நகா்' (spelling variant, not a factual change), and the reel_script omits 'ஒண்டிப்புதூா்' detail only partially; the reel_script otherwise covers the listed areas
+  The reel_script says 'மொபைல் சார்ஜ், குடிநீரை முன்கூட்டியே தயார் செய்துகொள்ளுங்கள்' as an instruction not stated in the article, which only says the supply will be stopped
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script says the power cut is for 'nalai' (tomorrow) and gives the date as December 4, which matches the article's 'Friday (December 4)' — no issue there — but the reel_script and slides_spec add the advice 'மின்தடை நேரத்தில் மின்சாதனங்களை அணைத்து வையுங்கள்' (switch off electrical appliances during the outage), which is not in the article
+  fact-check: The reel_script states 'ஒண்டிப்புதூர் ஒரு பகுதியிலும்' and the reel_script says 'ராமானுஜ நகர்' while the article has 'ராமாணுஜ நகா்' (spelling variant, not a factual change), and the reel_script omits 'ஒண்டிப்புதூா்' detail only partially; the reel_script otherwise covers the listed areas
+  fact-check: The reel_script says 'மொபைல் சார்ஜ், குடிநீரை முன்கூட்டியே தயார் செய்துகொள்ளுங்கள்' as an instruction not stated in the article, which only says the supply will be stopped
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0505","first":"RN-531"}
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Kalimadai substation maintenance: power ': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 6 problems
-  The draft says 'விபத்து' (accident) happened / risk framing differs slightly, but more importantly: the slides_spec hl1 says 'ரோடு உள்வாங்கி விபத்து' and the headline and slide titles present an accident as occurred, whereas the article only reports a risk of accident (விபத்து அபாயம்), not an actual accident.
-  The reel_script and captions state that the sewage leak 'caused' the road to cave in as established fact; the article attributes this only to the councillor's statement and says the leak is possible ('உடைப்பு அல்லது கசிவு' - breakage or leak), not confirmed.
-  The reel_script says 'கழிவுநீர் வெளியேறியதால்' as definite, while the article hedges with 'உடைப்பு அல்லது கசிவு' (breakage or leak) - the cause is stated without the uncertainty present in the article.
-  The slides_spec 'ஏன்?' slide and the 'அடுத்து?' slide add 'வாகன ஓட்டிகள் கவனமாகச் செல்லுங்கள்' - an advisory not in the article.
-  The caption's 'மக்கள் கவனத்திற்கு' advisory to drivers is an invented detail not present in the article.
-  The English caption line 'Pollachi road caves in Chathiram Street, sewage leak' states the sewage leak as fact, again beyond the article's hedged wording.
+  Reel script and slides say the 26 km / 12 packages and the 8 km tender are for 'roads' in general, but the article's 'ஒட்டு வேலை' is specifically a patch-up (repair) job; minor, but the slide 'நிலை நிலையாகச் செய்ய வேண்டும்' (must be done stage by stage) is a garbled rendering of 'ஸ்டேஜ் பை ஸ்டேஜ்' and does not clearly convey the officials' point.
+  Slide 4 says 'குழி மண் இறுக ஐந்து மீட்டர் ஆழத்துக்கு நாட்கள் ஆகும்' - the article says 4-5 metre deep pits are dug and soil takes days to compact; the Tamil is ungrammatical and mixes the depth with the compaction time into one unclear sentence.
+  Reel script states 'மொத்தம் 26 கிலோமீட்டர் சாலைகள்' and 'குழி தோண்டிய பின் மண் இறுக நாட்கள் ஆகும்' but omits that the Highways department said the 6 other works also had tenders called, and the caption says 'மேலும் 6 வேலைகளுக்கு டெண்டர்' without the article's note that 2 locations still have incomplete water-board work; the reel mentions the 2 places but the officials' statement about the Highway department itself being the body doing the work is blurred.
+  Caption says the tender is for '8 கி.மீ.' and slides say the same, but the reel/caption wording 'வரும் 7ஆம் தேதி' is the article's date and is acceptable; however the caption's 'மருதமலை சாலையில் 1.7 கி.மீ.' and '800 மீட்டர்' breakdown is correct, so no issue there.
+  Caption line 'அவிநாசி சாலை, வெள்ளக்கிணறு சாலை, துடியலூர் – கோயில்பாளையம் சாலை' and slide 'துடியலூர், வெள்ளக்கிணறு சாலைகளிலும் வேலை நடக்கிறது' - the slide wrongly implies work is ongoing on the tender roads (Avinashi, Koil palayam) while the article says those are tender-stage only.
+  Slide 1 claims 'மருதமலை, கணபதி, கவுண்டம்பாளையம் சாலைகள் உட்பட ... வேலை நடக்கிறது' generally, which is supported, but the reel's phrase 'அவிநாசி சாலை, வெள்ளக்கிணறு சாலை உள்ளிட்ட 8 கிலோமீட்டர் சாலைகளுக்கு' lumps tender roads with the 'வேலை' roads, muddying which roads have active work.
 claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: The draft says 'விபத்து' (accident) happened / risk framing differs slightly, but more importantly: the slides_spec hl1 says 'ரோடு உள்வாங்கி விபத்து' and the headline and slide titles present an accident as occurred, whereas the article only reports a risk of accident (விபத்து அபாயம்), not an actual accident.
-  fact-check: The reel_script and captions state that the sewage leak 'caused' the road to cave in as established fact; the article attributes this only to the councillor's statement and says the leak is possible ('உடைப்பு அல்லது கசிவு' - breakage or leak), not confirmed.
-  fact-check: The reel_script says 'கழிவுநீர் வெளியேறியதால்' as definite, while the article hedges with 'உடைப்பு அல்லது கசிவு' (breakage or leak) - the cause is stated without the uncertainty present in the article.
-  fact-check: The slides_spec 'ஏன்?' slide and the 'அடுத்து?' slide add 'வாகன ஓட்டிகள் கவனமாகச் செல்லுங்கள்' - an advisory not in the article.
-  fact-check: The caption's 'மக்கள் கவனத்திற்கு' advisory to drivers is an invented detail not present in the article.
-  fact-check: The English caption line 'Pollachi road caves in Chathiram Street, sewage leak' states the sewage leak as fact, again beyond the article's hedged wording.
+  fact-check: Reel script and slides say the 26 km / 12 packages and the 8 km tender are for 'roads' in general, but the article's 'ஒட்டு வேலை' is specifically a patch-up (repair) job; minor, but the slide 'நிலை நிலையாகச் செய்ய வேண்டும்' (must be done stage by stage) is a garbled rendering of 'ஸ்டேஜ் பை ஸ்டேஜ்' and does not clearly convey the officials' point.
+  fact-check: Slide 4 says 'குழி மண் இறுக ஐந்து மீட்டர் ஆழத்துக்கு நாட்கள் ஆகும்' - the article says 4-5 metre deep pits are dug and soil takes days to compact; the Tamil is ungrammatical and mixes the depth with the compaction time into one unclear sentence.
+  fact-check: Reel script states 'மொத்தம் 26 கிலோமீட்டர் சாலைகள்' and 'குழி தோண்டிய பின் மண் இறுக நாட்கள் ஆகும்' but omits that the Highways department said the 6 other works also had tenders called, and the caption says 'மேலும் 6 வேலைகளுக்கு டெண்டர்' without the article's note that 2 locations still have incomplete water-board work; the reel mentions the 2 places but the officials' statement about the Highway department itself being the body doing the work is blurred.
+  fact-check: Caption says the tender is for '8 கி.மீ.' and slides say the same, but the reel/caption wording 'வரும் 7ஆம் தேதி' is the article's date and is acceptable; however the caption's 'மருதமலை சாலையில் 1.7 கி.மீ.' and '800 மீட்டர்' breakdown is correct, so no issue there.
+  fact-check: Caption line 'அவிநாசி சாலை, வெள்ளக்கிணறு சாலை, துடியலூர் – கோயில்பாளையம் சாலை' and slide 'துடியலூர், வெள்ளக்கிணறு சாலைகளிலும் வேலை நடக்கிறது' - the slide wrongly implies work is ongoing on the tender roads (Avinashi, Koil palayam) while the article says those are tender-stage only.
+  fact-check: Slide 1 claims 'மருதமலை, கணபதி, கவுண்டம்பாளையம் சாலைகள் உட்பட ... வேலை நடக்கிறது' generally, which is supported, but the reel's phrase 'அவிநாசி சாலை, வெள்ளக்கிணறு சாலை உள்ளிட்ட 8 கிலோமீட்டர் சாலைகளுக்கு' lumps tender roads with the 'வேலை' roads, muddying which roads have active work.
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Kalimadai substation maintenance: power '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0506","first":"RN-532"}
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  known issue repeated_words: word said twice in a row ('விட்டு') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption copies the article word for word (15 words in a row, 25% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The reel_script says the Rs 40 crore was given for 'சாலைகளைச் சீரமைக்க' (road repair) in general and says 'மாநில நெடுஞ்சாலைத்துறை' roads; article supports this, but reel_script claims 'மொத்தம் 26 கிலோமீட்டர் சாலைகள்' and 'மேலும் 6 வேலைகளுக்கும்' - acceptable; however the reel_script says the 8 km tender includes 'அவிநாசி சாலை, வெள்ளக்கிணறு சாலை உட்பட' which is consistent, but the caption lists 'துடியலூர் – சரவணம்பட்டி சாலை (800 மீ.)' and 'மருதமலை சாலை (1.7 கி.மீ.)' which the article gives, so no issue there.
+  The reel_script states the public complained that roads sink 'சில நாட்களில்' - the article says 'இறங்கி விடுகிறது' in 2 days, not 'சில நாட்களில்'; this is a minor imprecision.
+  The reel_script says the Rs 40 crore was given to 'நெடுஞ்சாலைத்துறை' by 'மாநகராட்சி' - correct; but the slides_spec says 'குடிநீர், பாதாள சாக்கடை குழாய்க்காக தோண்டிய சாலைகளில்' and caption says 'சாலைகளில் ஒட்டு வேலை நடந்து வருகிறது' - consistent.
+  The reel_script mentions 'கிராஸ்கட் சாலையில் மின் ஒயர் இருப்பதால் வேலை செய்ய முடியவில்லை' - correct per article.
+  The caption's 'நிலை' section says 'வேலை தடைபட்டுள்ளது' attributing the halt to the power line on Crosscut road; article says work cannot be done there, so acceptable.
+  The caption's 'மக்கள் கவனத்திற்கு' statement says 'சாலை சில நாட்களில் இறங்கிவிடுவதாகப் பொதுமக்கள் புகார்' - article says roads sink within 2 days, and the 'மண் இறுக நாட்கள் ஆவதால்' is from the road department officials, not necessarily the public; attribution is slightly blurred.
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The reel_script says the Rs 40 crore was given for 'சாலைகளைச் சீரமைக்க' (road repair) in general and says 'மாநில நெடுஞ்சாலைத்துறை' roads; article supports this, but reel_script claims 'மொத்தம் 26 கிலோமீட்டர் சாலைகள்' and 'மேலும் 6 வேலைகளுக்கும்' - acceptable; however the reel_script says the 8 km tender includes 'அவிநாசி சாலை, வெள்ளக்கிணறு சாலை உட்பட' which is consistent, but the caption lists 'துடியலூர் – சரவணம்பட்டி சாலை (800 மீ.)' and 'மருதமலை சாலை (1.7 கி.மீ.)' which the article gives, so no issue there.
+  fact-check: The reel_script states the public complained that roads sink 'சில நாட்களில்' - the article says 'இறங்கி விடுகிறது' in 2 days, not 'சில நாட்களில்'; this is a minor imprecision.
+  fact-check: The reel_script says the Rs 40 crore was given to 'நெடுஞ்சாலைத்துறை' by 'மாநகராட்சி' - correct; but the slides_spec says 'குடிநீர், பாதாள சாக்கடை குழாய்க்காக தோண்டிய சாலைகளில்' and caption says 'சாலைகளில் ஒட்டு வேலை நடந்து வருகிறது' - consistent.
+  fact-check: The reel_script mentions 'கிராஸ்கட் சாலையில் மின் ஒயர் இருப்பதால் வேலை செய்ய முடியவில்லை' - correct per article.
+  fact-check: The caption's 'நிலை' section says 'வேலை தடைபட்டுள்ளது' attributing the halt to the power line on Crosscut road; article says work cannot be done there, so acceptable.
+  fact-check: The caption's 'மக்கள் கவனத்திற்கு' statement says 'சாலை சில நாட்களில் இறங்கிவிடுவதாகப் பொதுமக்கள் புகார்' - article says roads sink within 2 days, and the 'மண் இறுக நாட்கள் ஆவதால்' is from the road department officials, not necessarily the public; attribution is slightly blurred.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  known issue repeated_words: word said twice in a row ('விட்டு') - rewrite so it does not happen again
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Demand to stop holy abhishekam water fro'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0109","first":"RN-525"}
-posting job started at once
-real photo step skipped for 'Dengue has dropped in Coimbatore but fev': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 1 for 'Dengue has dropped in Coimbatore but fev'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0109","first":"RN-526"}
-real photo step skipped for 'Road sinks at Pollachi Chathiram Street ': real photos switched off
+real photo step skipped for 'Rs 40 crore patchwork road repair begins': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Road sinks at Pollachi Chathiram Street '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0110","first":"RN-527"}
+images made: 2 for 'Rs 40 crore patchwork road repair begins'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-0506","first":"RN-533"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/leakage-in-underground-sewage-pumping-line-inserts-road-leading-to-accident-risk/4392262
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/be-careful-if-you-have-a-runny-nose/4392451
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/thirumanjana-water-should-be-stopped-from-getting-into-the-drain/4392357
-candidate filter: collected=3
-to write: 3 Coimbatore district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Coimbatore; time left 79 min
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/02/power-outage-tomorrow-kallimadai
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/highways-department-launches-paste-work-at-a-cost-of-rs-40-crore/4392431
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/transport-workers-stage-protest/4392193
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/steel-drinking-water-bottles-for-government-school-students/4392224
+manual link added: https://www.dinakaran.com/news/rahul-gandhi-congress-l-murugan/amp
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/inform-about-out-of-school-children/4392450
+candidate filter: collected=6
+to write: 6 Coimbatore district candidates (max 6 stories)
+round: top 6 of 6 candidates
+candidates waiting: 6 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinakaran.com/news/rahul-gandhi-congress-l-murug
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Coimbatore district stories (target 3), reels only
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 12})
+candidate loop ended: left 0, tried={'N': 6}, done={'N': 6}, time left 77 min
+filed: 6 Coimbatore district stories (target 6), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+All News sheet: {"ok":true,"added":6,"updated":0} 
+stories: 6
