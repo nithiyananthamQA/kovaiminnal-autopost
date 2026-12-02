@@ -1,9 +1,9 @@
-05:08:31 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-05:08:40 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-05:08:49 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-05:08:53 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-05:08:59 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
-05:09:17 1 held news to fix: ['RN-501']
+09:06:00 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+09:06:08 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+09:06:17 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+09:06:20 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+09:06:25 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
+09:06:42 1 held news to fix: ['RN-511']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -23,20 +23,53 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+dead for this round: groq/qwen/qwen3.8-27b
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption copies the article word for word (17 words in a row, 34% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption copies the article word for word (18 words in a row, 36% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1697. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-05:09:45 RN-501 FIXED - posts with the corrected text: கோவை அரசுப் பள்ளிகளில் நோ பேக் டே கொண்டாட்டம்
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article says the wrong-way bus was going from Palladam toward Coimbatore, which the draft matches; however the reel_script says the bus was driven 'on Sulur Trichy Road' — this is consistent. No clear factual error found in place or numbers.
+  The reel_script states the bus was driven 'at high speed on the wrong side' — the article says 'அசுர வேகத்தில் இயக்கப்பட்டது', so this matches; but the reel_script says passengers were frightened and the video was shared, which matches.
+  Caption says the bus was 'அதிவேகமாக' which is consistent with the article's speed description.
+  The caption and reel_script state the private bus driver and conductor faced 'போக்குவரத்துத் துறை நடவடிக்கை' (transport department action); the article says the private bus was confiscated and action taken against the driver and conductor by the transport department, so this matches.
+  Reel_script says 'இதே போல் தனியார் பஸ் பறிமுதல்' in slides and 'தனியார் பஸ் பறிமுதல் செய்யப்பட்டு' in the script — consistent with the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The article says the wrong-way bus was going from Palladam toward Coimbatore, which the draft matches; however the reel_script says the bus was driven 'on Sulur Trichy Road' — this is consistent. No clear factual error found in place or numbers.
+  fact-check: The reel_script states the bus was driven 'at high speed on the wrong side' — the article says 'அசுர வேகத்தில் இயக்கப்பட்டது', so this matches; but the reel_script says passengers were frightened and the video was shared, which matches.
+  fact-check: Caption says the bus was 'அதிவேகமாக' which is consistent with the article's speed description.
+  fact-check: The caption and reel_script state the private bus driver and conductor faced 'போக்குவரத்துத் துறை நடவடிக்கை' (transport department action); the article says the private bus was confiscated and action taken against the driver and conductor by the transport department, so this matches.
+  fact-check: Reel_script says 'இதே போல் தனியார் பஸ் பறிமுதல்' in slides and 'தனியார் பஸ் பறிமுதல் செய்யப்பட்டு' in the script — consistent with the article.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 8 problems
+  The article says the bus was on the Palladam-to-Coimbatore route and came to Coimbatore, but the draft (reel_script) says it was 'சூலூரில்' the bus was running; the headline and caption say the bus was on Sulur Trichy Road — the article gives Sulur Trichy Road as the location, which is fine, but the reel_script's opening sentence describes it as 'சூலூரில் ... இயக்கப்பட்டது' while the reel says the bus was moving from Palladam, consistent; no clear error here, but the caption's 'வாகனம்: அரசு பஸ், மேட்டுப்பாளையம் டிப்போ' is fine.
+  The reel_script states the incident happened 'நேற்று முன்தினம்' while the article says 'நேற்று முன்தினம்' for the bus heading to Coimbatore; consistent.
+  The slides_spec hl2 'பேருந்து ஓட்டுநர் மீது' implies action against the driver, but the article only says police called the driver and conductor for inquiry; the headline claim is not stated as a finding in the article.
+  The slides_spec 'என்ன நடந்தது?' slide says 'பல்லடத்தில் இருந்து கோவை நோக்கி சென்ற அரசு பஸ், எதிர்' — a truncated, ungrammatical line that does not form a clear sentence in Tamil.
+  The caption says the bus was 'சூலூர் திருச்சி ரோட்டில் எதிர் திசையில் இயக்கப்பட்டது' and the reel says it was 'சூலூரில் அரசு பஸ் ஒன்று'; the reel_script's first sentence describes the event as happening in Sulur generally, which is acceptable.
+  The reel_script says 'இதில் பயணிகள் அச்சமடைந்தனர்' attributing the fear directly to the wrong-way driving, which matches the article; no problem.
+  The reel_script omits the key result that police have called the driver and conductor for inquiry in the first half, but it does include this in the final part; no omission.
+  The caption's 'நேற்று முன்தினம்' is placed as a date reference for an event; the article uses that phrase, so consistent.
+claude rewrite 3 anthropic/claude-haiku-5-5: 8 problems
+  fact-check: The article says the bus was on the Palladam-to-Coimbatore route and came to Coimbatore, but the draft (reel_script) says it was 'சூலூரில்' the bus was running; the headline and caption say the bus was on Sulur Trichy Road — the article gives Sulur Trichy Road as the location, which is fine, but the reel_script's opening sentence describes it as 'சூலூரில் ... இயக்கப்பட்டது' while the reel says the bus was moving from Palladam, consistent; no clear error here, but the caption's 'வாகனம்: அரசு பஸ், மேட்டுப்பாளையம் டிப்போ' is fine.
+  fact-check: The reel_script states the incident happened 'நேற்று முன்தினம்' while the article says 'நேற்று முன்தினம்' for the bus heading to Coimbatore; consistent.
+  fact-check: The slides_spec hl2 'பேருந்து ஓட்டுநர் மீது' implies action against the driver, but the article only says police called the driver and conductor for inquiry; the headline claim is not stated as a finding in the article.
+  fact-check: The slides_spec 'என்ன நடந்தது?' slide says 'பல்லடத்தில் இருந்து கோவை நோக்கி சென்ற அரசு பஸ், எதிர்' — a truncated, ungrammatical line that does not form a clear sentence in Tamil.
+  fact-check: The caption says the bus was 'சூலூர் திருச்சி ரோட்டில் எதிர் திசையில் இயக்கப்பட்டது' and the reel says it was 'சூலூரில் அரசு பஸ் ஒன்று'; the reel_script's first sentence describes the event as happening in Sulur generally, which is acceptable.
+  fact-check: The reel_script says 'இதில் பயணிகள் அச்சமடைந்தனர்' attributing the fear directly to the wrong-way driving, which matches the article; no problem.
+  fact-check: The reel_script omits the key result that police have called the driver and conductor for inquiry in the first half, but it does include this in the final part; no omission.
+  fact-check: The caption's 'நேற்று முன்தினம்' is placed as a date reference for an event; the article uses that phrase, so consistent.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+09:07:21 RN-511 FIXED - posts with the corrected text: சூலூர் திருச்சி சாலையில் எதிர் திசையில் அசுர வேகத்தில் சென்ற அரசு பஸ்
