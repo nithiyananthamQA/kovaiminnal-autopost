@@ -1,6 +1,14 @@
-writing [N]: கதவை திறக்க முடியாமல் தவித்த மூதாட்டி மீட்பு
+writing [N]: மின்சாரம், தண்ணீர் போல ஏஐ இனி எல்லோருக்கும் பொதுவாக மாறும்! 
+writing [N]: புதிய மெமு ரயில் இயக்க பயணியர் எதிர்பார்ப்பு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,84 +19,181 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: தனியாரிடம் மளிகை பொருட்கள் வாங்க கூடாது! முறைகேடு எதிரொலி: ப
+writing [N]: சர்ப்பதோஷ நிவர்த்தி காளப்பட்டியில் யாகம்
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
 ok groq/qwen/qwen3.8-27b (4s)
 attempt 1 groq/qwen/qwen3.8-27b: 1 problems
-  reel_script has 54 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 81 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'புதுடில்லி', e.g. 'புதுடில்லி: ...' or 'புதுடில்லி-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4, ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 4 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 8 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 2 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி')
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 54 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 52 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'சேலம்', e.g. 'சேலம்: ...' or 'சேலம்-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 52 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'சேலம்' and the news itself, e.g. 'சேலம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-free models unavailable: no free model answered: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read t
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  reel_script has 83 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'புதுடில்லி' and the news itself, e.g. 'புதுடில்லி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('ஐ.ஒ.ஏ., தலைவர் பதவியில் ககன் நரங் நான்கு ஆண்டுக்கு (2026–30)')
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'ஆப்பனூர்' and the news itself, e.g. 'ஆப்பனூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  hl1 (the first headline on screen) must name the place 'முசிறி', e.g. 'முசிறி: ...' or 'முசிறி-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article says the Kala Bhairava Jayanti festival is called Maha Kala Bhairavashtami and the yagam was held on the day of Karthigai Theipirai Ashtami, but the caption says the festival was celebrated 'நேற்று முன்தினம் (டிசம்பர் 2) மற்றும் நேற்று (டிசம்பர் 3)' - the article gives no specific dates, so these dates are invented.
+  The reel_script says the purified-water kalasams were placed in the yagam kundam 'நேற்று காலை' and the article says the yagam was held 'நேற்று காலை'; however the reel_script says the yagam was held at 'காலை 11 மணிக்கு' completion which matches, but the caption's claim that the festival was celebrated 'சேலம் சுகவனேஸ்வரர் கோவிலில்' is fine; the issue is the caption's '108 வகை மூலிகைகள்... வஸ்திரங்கள்' is fine. Main confirmed problem: the caption and reel_script describe the 108 herbs being offered as part of the same yagam, which matches the article.
+  The slides_spec line 'விழா மகா காலபைரவாஷ்டமியாக கொண்டாடப்படுகிறது' is accurate, but the first slide says 'கணபதி யாகத்துடன் தொடக்கம்' in the same location, which is consistent with the article.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article says the Kala Bhairava Jayanti festival is called Maha Kala Bhairavashtami and the yagam was held on the day of Karthigai Theipirai Ashtami, but the caption says the festival was celebrated 'நேற்று முன்தினம் (டிசம்பர் 2) மற்றும் நேற்று (டிசம்பர் 3)' - the article gives no specific dates, so these dates are invented.
+  fact-check: The reel_script says the purified-water kalasams were placed in the yagam kundam 'நேற்று காலை' and the article says the yagam was held 'நேற்று காலை'; however the reel_script says the yagam was held at 'காலை 11 மணிக்கு' completion which matches, but the caption's claim that the festival was celebrated 'சேலம் சுகவனேஸ்வரர் கோவிலில்' is fine; the issue is the caption's '108 வகை மூலிகைகள்... வஸ்திரங்கள்' is fine. Main confirmed problem: the caption and reel_script describe the 108 herbs being offered as part of the same yagam, which matches the article.
+  fact-check: The slides_spec line 'விழா மகா காலபைரவாஷ்டமியாக கொண்டாடப்படுகிறது' is accurate, but the first slide says 'கணபதி யாகத்துடன் தொடக்கம்' in the same location, which is consistent with the article.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  hl1 (the first headline on screen) must name the place 'புதுடில்லி', e.g. 'புதுடில்லி: ...' or 'புதுடில்லி-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('ஐ.ஒ.ஏ., தலைவர் பதவியில் ககன் நரங் நான்கு ஆண்டுக்கு (2026–30)'); 8 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 3 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 2 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி')
+  day word wrong: the draft says நாளை, written from the paper of 03 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  The article gives the location as Trichy district, near Musiri, but the draft headline and slides name Musiri as the place of the chain's return; the article says the chain was lost on the Musiri–Thuraiyur road, which matches, so the main issue is in the caption: it states '📍' footer is excluded, but the caption's 'நாள்: டிசம்பர் 2 (நேற்று இரவு)' and 'Musiri gold chain returned to owner, Trichy district' are fine.
+  The reel_script and slides say the women found the chain and handed it to 'முசிறி போலீசில்' while the article says the complaint was filed at Musiri police station and police returned the chain; the draft's statement that Devika went to the police 'when complaining' and police handed over the chain matches, so no error there.
+  Ages: the draft gives Pavithra as 21 and Suvetha as 22, matching the article; Devika 58 matches; no mismatch found.
+  The draft's reel_script omits that the chain was found and handed over by the two women in the same way the article describes, which is present, so no missing key fact.
+  The draft says Devika's husband is 'சண்முகம்' and Devika is 'ஓய்வு பெற்ற மத்திய அரசு ஊழியர்' — the article says the retired central government employee is Shanmugam, so the description attached to Devika in the draft is a role mismatch: the article describes Shanmugam, not Devika, as the retired employee.
+claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
+  fact-check: The article gives the location as Trichy district, near Musiri, but the draft headline and slides name Musiri as the place of the chain's return; the article says the chain was lost on the Musiri–Thuraiyur road, which matches, so the main issue is in the caption: it states '📍' footer is excluded, but the caption's 'நாள்: டிசம்பர் 2 (நேற்று இரவு)' and 'Musiri gold chain returned to owner, Trichy district' are fine.
+  fact-check: The reel_script and slides say the women found the chain and handed it to 'முசிறி போலீசில்' while the article says the complaint was filed at Musiri police station and police returned the chain; the draft's statement that Devika went to the police 'when complaining' and police handed over the chain matches, so no error there.
+  fact-check: Ages: the draft gives Pavithra as 21 and Suvetha as 22, matching the article; Devika 58 matches; no mismatch found.
+  fact-check: The draft's reel_script omits that the chain was found and handed over by the two women in the same way the article describes, which is present, so no missing key fact.
+  fact-check: The draft says Devika's husband is 'சண்முகம்' and Devika is 'ஓய்வு பெற்ற மத்திய அரசு ஊழியர்' — the article says the retired central government employee is Shanmugam, so the description attached to Devika in the draft is a role mismatch: the article describes Shanmugam, not Devika, as the retired employee.
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Gagan Narang elected unopposed as new In': real photos switched off
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  reel_script says the 'Kalapairavar Jayanthi' festival begins with Ganapathi yagam, but the article says the festival started the evening before (the day before the main day) with Ganapathi yagam - this is an acceptable paraphrase; however reel_script says 'காலை புனிதநீர் நிரப்பிய கலசங்கள் யாக குண்டத்தில் வைக்கப்பட்டன' which is fine; the main issue: reel_script and caption omit that the Ganapathi yagam was held the previous evening (நேற்று முன்தினம் மாலை), presenting it as same-day sequence
+  slides_spec and caption state the festival was 'கொண்டாடப்படுகிறது' / 'கொண்டாடப்பட்டது' inconsistently with the article's present tense, minor wording drift only
+  slides_spec 'hl2' headline claims 'பூசணி தீபம், வடைமாலை' as highlights but the article's '6 மணிக்கு மேல்' timing for vadai malai is correctly stated; no error here
+  caption states the festival was held in 'கோவை மின்னல்' page context only in closing line, which is a permitted footer; however the caption's first paragraph says 'சேலம் சுகவனேஸ்வரர் கோவிலில் கணபதி யாகத்துடன் விழா தொடங்கியது' without noting it occurred the previous day
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: reel_script says the 'Kalapairavar Jayanthi' festival begins with Ganapathi yagam, but the article says the festival started the evening before (the day before the main day) with Ganapathi yagam - this is an acceptable paraphrase; however reel_script says 'காலை புனிதநீர் நிரப்பிய கலசங்கள் யாக குண்டத்தில் வைக்கப்பட்டன' which is fine; the main issue: reel_script and caption omit that the Ganapathi yagam was held the previous evening (நேற்று முன்தினம் மாலை), presenting it as same-day sequence
+  fact-check: slides_spec and caption state the festival was 'கொண்டாடப்படுகிறது' / 'கொண்டாடப்பட்டது' inconsistently with the article's present tense, minor wording drift only
+  fact-check: slides_spec 'hl2' headline claims 'பூசணி தீபம், வடைமாலை' as highlights but the article's '6 மணிக்கு மேல்' timing for vadai malai is correctly stated; no error here
+  fact-check: caption states the festival was held in 'கோவை மின்னல்' page context only in closing line, which is a permitted footer; however the caption's first paragraph says 'சேலம் சுகவனேஸ்வரர் கோவிலில் கணபதி யாகத்துடன் விழா தொடங்கியது' without noting it occurred the previous day
+image match: False The photo shows a generic government administrative meeting and does not depict Gagan Narang or an Indian Olympic Associ
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The article gives no 'வீட்டுக்குச் சென்றுவிட்டார்' conflict? (no issue) — however, the caption states 'நாள்: டிசம்பர் 2 (நேற்று இரவு)' which is fine per footer; no real content problem found in reel_script beyond: the reel_script says 'நேற்று இரவு முசிறி–துறையூர் சாலையில்' and the article says the event happened on 'நேற்று (டிச.,2) இரவு' — consistent.
+  Caption says 'அய்யம்பாளையத்தைச் சேர்ந்த பவித்ரா (21 வயது), சுவேதா (22 வயது), ஆகியோர்' — the ages match the article but the caption adds the phrase 'ஆகியோர்' after 'சுவேதா (22 வயது),' creating an ungrammatical/awkward sentence structure with a stray comma.
+  The reel_script and caption say the chain was 'கீழே விழுந்தது' on the road, but the article says the chain 'கீழே விழுந்துள்ளது' while Devika was travelling; the draft says 'அணிந்திருந்த 8 சவரன் தங்கச் செயின் கீழே விழுந்தது' which is consistent, however the reel_script says 'புகார் அளிக்கச் போலீஸ் ஸ்டேஷனுக்குச் சென்றார்' which is ungrammatical Tamil ('அளிக்கச்' should be 'அளிக்க').
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The article gives no 'வீட்டுக்குச் சென்றுவிட்டார்' conflict? (no issue) — however, the caption states 'நாள்: டிசம்பர் 2 (நேற்று இரவு)' which is fine per footer; no real content problem found in reel_script beyond: the reel_script says 'நேற்று இரவு முசிறி–துறையூர் சாலையில்' and the article says the event happened on 'நேற்று (டிச.,2) இரவு' — consistent.
+  fact-check: Caption says 'அய்யம்பாளையத்தைச் சேர்ந்த பவித்ரா (21 வயது), சுவேதா (22 வயது), ஆகியோர்' — the ages match the article but the caption adds the phrase 'ஆகியோர்' after 'சுவேதா (22 வயது),' creating an ungrammatical/awkward sentence structure with a stray comma.
+  fact-check: The reel_script and caption say the chain was 'கீழே விழுந்தது' on the road, but the article says the chain 'கீழே விழுந்துள்ளது' while Devika was travelling; the draft says 'அணிந்திருந்த 8 சவரன் தங்கச் செயின் கீழே விழுந்தது' which is consistent, however the reel_script says 'புகார் அளிக்கச் போலீஸ் ஸ்டேஷனுக்குச் சென்றார்' which is ungrammatical Tamil ('அளிக்கச்' should be 'அளிக்க').
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Aappanur panchayat office built for Rs 5': real photos switched off
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Aappanur panchayat office built for Rs 5'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261203-2110","first":"RN-544"}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+image match: False The photo shows generic, AI-generated documents on an empty desk without any people or specific event context.
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft's reel_script, slides_spec and caption say the 108 herbs, fruits, flowers and garments were offered in the yagam, but the article is consistent with this; however the caption and script state the Karthigai Deipirai Ashtami day falls 'in' the festival naming, which matches the article, so no issue there. The actual problem: the slides_spec line 'நேற்று காலை 108 வகை மூலிகைகள், பழங்கள், மலர்கள்' omits the yagam kundam offering context and the caption adds 'வஸ்திரங்கள்' only in the caption, not the slide - minor inconsistency, not a factual error.
+  The reel_script states the purified-water kalasams were 'அலங்கரிக்கப்பட்டு யாக குண்டத்தில் வைக்கப்பட்டன' - the article says the kalasams were decorated with flowers and placed in the yagam kundam, which matches.
+  The article says the festival is called 'காலபைவரர் ஜெயந்தி' and the draft's headline and reel use 'காலபைரவர் ஜெயந்தி'; this is only a spelling variant of the same name, not a problem.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft's reel_script, slides_spec and caption say the 108 herbs, fruits, flowers and garments were offered in the yagam, but the article is consistent with this; however the caption and script state the Karthigai Deipirai Ashtami day falls 'in' the festival naming, which matches the article, so no issue there. The actual problem: the slides_spec line 'நேற்று காலை 108 வகை மூலிகைகள், பழங்கள், மலர்கள்' omits the yagam kundam offering context and the caption adds 'வஸ்திரங்கள்' only in the caption, not the slide - minor inconsistency, not a factual error.
+  fact-check: The reel_script states the purified-water kalasams were 'அலங்கரிக்கப்பட்டு யாக குண்டத்தில் வைக்கப்பட்டன' - the article says the kalasams were decorated with flowers and placed in the yagam kundam, which matches.
+  fact-check: The article says the festival is called 'காலபைவரர் ஜெயந்தி' and the draft's headline and reel use 'காலபைரவர் ஜெயந்தி'; this is only a spelling variant of the same name, not a problem.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+image match: False The photo only shows documents and a pen on a table with an Indian flag in the background, but does not depict Gagan Nar
+images made: 2 for 'Gagan Narang elected unopposed as new In'
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261204-0105","first":"RN-545"}
 posting job started at once
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/elderly-woman-rescued-after-being-unable-to-open-door/4393745
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/don-t-buy-groceries-from-private-people-bharathiar-university/4393280
-candidate filter: collected=2
-to write: 2 Coimbatore district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Coimbatore; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/yajna-at-sarpadosh-pariwar-kalapatti/4393513
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/ai-like-electricity-and-water-will-become-commonplace-for-everyone-says-expert/4393284
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/passenger-expectation-for-new-memu-train/4393683
+candidate filter: collected=3
+to write: 3 Coimbatore district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-NOT filed (N) தனியாரிடம் மளிகை பொருட்கள் வாங்க கூடாது! முறைகேடு : not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 posting job started at once
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 1}, time left 77 min
-filed: 1 Coimbatore district stories (target 2), reels only
+NOT filed (N) சர்ப்பதோஷ நிவர்த்தி காளப்பட்டியில் யாகம்: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
+NOT filed (N) மின்சாரம், தண்ணீர் போல ஏஐ இனி எல்லோருக்கும் பொதுவா: not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 78 min
+filed: 1 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
+All News sheet: {"ok":true,"added":3,"updated":0} 
 stories: 1
