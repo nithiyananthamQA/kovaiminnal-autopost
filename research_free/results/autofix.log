@@ -1,11 +1,14 @@
-01:05:35 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-01:05:45 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-01:05:59 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-01:06:25 1 held news to fix: ['RN-545']
+05:06:50 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+05:07:00 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+05:07:12 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+05:07:38 1 held news to fix: ['RN-545']
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
@@ -16,27 +19,25 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-  reel_script has 97 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4, ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 4 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 8 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 3 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 2 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி')
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 8 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 3 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 2 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி')
+  day word wrong: the draft says நாளை, written from the paper of 03 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  caption copies the article word for word (15 words in a row, 12% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'புதுடில்லி' and the news itself, e.g. 'புதுடில்லி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4, ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 4 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 8 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 3 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 2 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி')
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 30 ('ஐ.ஒ.ஏ., தலைவர் பதவியில் ககன் நரங் நான்கு ஆண்டுக்கு (2026–30)')
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  day word wrong: the draft says நாளை, written from the paper of 03 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4, ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 4 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 8 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 3 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 2 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/openai/gpt-oss-120b (4s)
-proofread rejected (3 problems)
-  reel_script has 98 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption has no "📰 முழு விவரம்:" block - put the whole story (every fact) in the caption
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 99 ('99 ஆண்டு ஐ.ஒ.ஏ., வரலாற்றில், ஒலிம்பிக்கில் பதக்கம் வென்ற ஒரு'); 4, ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 4 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 8 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 3 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி'); 2 ('பதக்கம்: காமன்வெல்த்தில் 2006ல் 4, 2010ல் 4 என 8 தங்கம், ஆசி')
-01:08:09 RN-545 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - day word wrong: the draft says நாளை, written from the paper of 03 Dec - that tomorrow is today or over - write the day as it is TODAY (இன்று / நாளை from today) 
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1407. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+05:08:28 RN-545 FIXED - posts with the corrected text: புதுடில்லி: ககன் நரங் இந்திய ஒலிம்பிக் சங்கத்தின் புதிய தலைவராக ஒருமனதாக தேர்வு
