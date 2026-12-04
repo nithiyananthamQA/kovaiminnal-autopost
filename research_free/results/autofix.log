@@ -1,6 +1,64 @@
-01:07:08 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-01:07:18 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-01:07:27 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-01:07:30 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-01:07:36 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
-01:07:58 0 held news to fix: []
+05:06:22 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+05:06:31 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+05:06:40 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+05:06:43 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+05:06:49 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
+05:07:08 1 held news to fix: ['RN-566']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slide 4 must have 2-3 lines
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஆனைமலை ('ஆனைமலை: ஆழியாறு சோதனைச்சாவடியில், வனப்பொருட்கள், போதை பொருட்')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The reel_script and slides_spec say the forest department checked passengers for 'வனப்பொருட்கள், போதைப்பொருட்கள்' and the caption says the checks were to find 'கஞ்சா' and drugs, but the article only says the check was to see whether forest products or drugs were being carried; it does not mention the result or any seizure, so the reel_script omits that no arrest or seizure is reported (not a fabrication, but the draft's framing that the check was 'இதையும் படிங்க' based on the complaint is an added causal link: the article says the checks were 'இந்நிலையில்' after the complaint, which is roughly supported).
+  The draft states the awareness was done 'சோதனையின்போது' and the slide says 'போதைப்பொருள் பாதிப்புகளை வனத்துறையினர் விளக்கினர்', which repeats the same fact in a second slide line and is not a separate claim; however the reel_script says the checks were 'இதையும் படிங்க' ... 'இதையடுத்தே இந்தச் சோதனை நடைபெற்றது' - the article connects the checks to the complaint only by 'இந்நிலையில்', so the causal phrase 'இதையடுத்தே' is an overstatement.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The reel_script and slides_spec say the forest department checked passengers for 'வனப்பொருட்கள், போதைப்பொருட்கள்' and the caption says the checks were to find 'கஞ்சா' and drugs, but the article only says the check was to see whether forest products or drugs were being carried; it does not mention the result or any seizure, so the reel_script omits that no arrest or seizure is reported (not a fabrication, but the draft's framing that the check was 'இதையும் படிங்க' based on the complaint is an added causal link: the article says the checks were 'இந்நிலையில்' after the complaint, which is roughly supported).
+  fact-check: The draft states the awareness was done 'சோதனையின்போது' and the slide says 'போதைப்பொருள் பாதிப்புகளை வனத்துறையினர் விளக்கினர்', which repeats the same fact in a second slide line and is not a separate claim; however the reel_script says the checks were 'இதையும் படிங்க' ... 'இதையடுத்தே இந்தச் சோதனை நடைபெற்றது' - the article connects the checks to the complaint only by 'இந்நிலையில்', so the causal phrase 'இதையடுத்தே' is an overstatement.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft says the Aliyar checkpost search was reported 'from Anaimalai' (ஆனைமலையில் இருந்து வந்த செய்தி) and the caption/slides locate it in Anaimalai; the article only says Aliyar checkpost is at Anaimalai dateline, which is consistent, but the slide's 'loc' and 'ஆனைமலையில் இருந்து வந்த செய்தி' phrasing is a dateline detail not a location of the checkpost itself - minor but acceptable.
+  The reel_script states that the complaint relates to Tamil migrant workers bringing 'ganja, drugs and liquor bottles' back, but the article only says there is a complaint that they carry these items; the draft presents the complaint as established without noting it is only a complaint (the article says 'புகார் எழுந்துள்ளது', which the draft does reflect as 'புகார் எழுந்துள்ளது', so this is acceptable).
+  The reel_script says 'வனப்பொருட்கள், போதைப்பொருட்கள் கொண்டு செல்லப்படுகிறதா என்பதை அறிய' and the slide says 'வனத்துறையினர் விளக்கம் அளித்தனர்' (forest officials gave an explanation), which is not in the article; the article says forest officials created awareness, not that they gave an explanation.
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft says the Aliyar checkpost search was reported 'from Anaimalai' (ஆனைமலையில் இருந்து வந்த செய்தி) and the caption/slides locate it in Anaimalai; the article only says Aliyar checkpost is at Anaimalai dateline, which is consistent, but the slide's 'loc' and 'ஆனைமலையில் இருந்து வந்த செய்தி' phrasing is a dateline detail not a location of the checkpost itself - minor but acceptable.
+  fact-check: The reel_script states that the complaint relates to Tamil migrant workers bringing 'ganja, drugs and liquor bottles' back, but the article only says there is a complaint that they carry these items; the draft presents the complaint as established without noting it is only a complaint (the article says 'புகார் எழுந்துள்ளது', which the draft does reflect as 'புகார் எழுந்துள்ளது', so this is acceptable).
+  fact-check: The reel_script says 'வனப்பொருட்கள், போதைப்பொருட்கள் கொண்டு செல்லப்படுகிறதா என்பதை அறிய' and the slide says 'வனத்துறையினர் விளக்கம் அளித்தனர்' (forest officials gave an explanation), which is not in the article; the article says forest officials created awareness, not that they gave an explanation.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+05:08:13 RN-566 NOT fixed (try 1 of 2 ): still held: held: fact-check problems - fact-check: The reel_script and slides_spec say the forest department checked passengers for 'வனப்பொருட்கள், போதைப்பொருட்கள்' and the caption says the checks we
