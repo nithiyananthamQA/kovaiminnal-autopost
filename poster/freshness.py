@@ -228,6 +228,11 @@ def different_power_cut(a, b, other_filed=None, today=None):
     place and were filed within 3 days (27 Oct: Kalappanaickenpatti's cut was skipped as a 'duplicate' of an older notice)"""
     if not (POWER.search(a or "") and POWER.search(b or "")):
         return False
+    # owner 4 Dec (Kovai RN-553, the 5 Dec cut of many areas, was skipped as 'already on Instagram' - the 3 Dec post was the 4 Dec cut):
+    # notices that PRINT different cut days are different cuts, however alike the rest of the words are
+    (da, fa), (db, fb) = cut_day(a, None), cut_day(b, None)
+    if fa and fb and da and db and da != db:
+        return True
     def places(t):
         return {w[:6] for w in re.findall(r"[\u0B80-\u0BFFa-zA-Z]{4,}", t.lower()) if not w.startswith(_POWER_COMMON)}
     pa, pb = places(a), places(b)
