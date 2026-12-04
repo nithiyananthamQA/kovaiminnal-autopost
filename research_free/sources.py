@@ -36,16 +36,31 @@ def article(url):
     def g(pat):
         m = re.search(pat, h)
         return html.unescape(m.group(1)).strip() if m else ""
-    title = g(r'"newstitle"\s*:\s*"([^"]+)"') or g(r"<title>([^<]+)</title>")
+    nid = (re.search(r"/(\d{6,})/?$", url) or re.search(r"/(\d{6,})/", url) or [None, ""])[1]
+    own = own_story(h, nid)
+    title = own.get("title") or g(r'"newstitle"\s*:\s*"([^"]+)"') or g(r"<title>([^<]+)</title>")
     pub = g(r'"publisheddate"\s*:\s*"([^"]+)"')
     # owner 31 Oct (Namakkal RN-241): the WHOLE article. Dinamalar keeps it in "newsdescription"; the old page-line reading kept only lines over
     # 60 letters, and Dinamalar breaks its text into short lines - 26-59% of many articles was lost (RN-241 lost the town, the date and the end)
-    text = max((json_field(h, k) for k in ("newsdescription", "articleBody")), key=len)
+    # owner 4 Dec (Kovai RN-544/545/547/555): since 3 Dec the story's own text is detailnews.detailpage[newsid].descriptions and
+    # "newsdescription" belongs to OTHER stories (the trending cards: Delhi, Ramanathapuram...) - they were written and posted as ours.
+    # Only text that belongs to the link's own newsid is taken.
+    text = own.get("text") or max((json_field(h, k, nid) for k in ("newsdescription", "articleBody")), key=len)
     if len(text) < 200:
         text = max(text, article_paragraphs(h), key=len)
     if len(text) < 200:
         text = max(text, long_lines(h), key=len)
+    if not own.get("text") and text and not shares_title(title, text):
+        text = ""      # 4 Dec: a text that names nothing of the headline is another story of the page - no text (the writer refuses), never a wrong news
     return {"url": url, "title": title, "published": pub, "text": text.strip()}
+
+
+def shares_title(title, text):
+    """True when the text's opening names at least two words of the headline (one when the headline has fewer than 3; word stems of
+    4 letters, Tamil or English - one shared stem alone is often chance: 'இயக்க' / 'இயக்குனர்')"""
+    stems = lambda t: {w[:4] for w in re.findall(r"[஀-௿a-zA-Z]{4,}", (t or "").lower())}
+    a = stems(title)
+    return not a or len(a & stems((text or "")[:2500])) >= (2 if len(a) >= 3 else 1)
 
 
 def clean_body(s):
@@ -57,9 +72,43 @@ def clean_body(s):
     return "\n".join(p for p in paras if p)
 
 
-def json_field(h, key):
-    """a text field of the page's own data ("newsdescription", "articleBody") as clean paragraphs, '' if missing"""
+def own_story(h, nid):
+    """Dinamalar since 3 Dec 2026: {"detailpage":[{"newsid":<id>,"newstitle":..., "descriptions":[paragraphs]}]} - the title and the
+    whole text of THIS story ({} when the page has no such block)"""
+    if not nid:
+        return {}
+    m = re.search(r'"detailpage"\s*:\s*\[\s*\{\s*"newsid"\s*:\s*"?%s\b' % re.escape(nid), h)
+    if not m:
+        return {}
+    seg = h[m.start():m.start() + 300000]
+    nxt = re.search(r'\}\s*,\s*\{\s*"newsid"\s*:', seg)      # never read into the next story of the list
+    seg = seg[:nxt.start()] if nxt else seg
+    out = {}
+    t = re.search(r'"newstitle"\s*:\s*"((?:[^"\\]|\\.)*)"', seg)
+    if t:
+        try:
+            out["title"] = html.unescape(json.loads('"' + t.group(1) + '"')).strip()
+        except ValueError:
+            pass
+    d = re.search(r'"descriptions"\s*:\s*(?=\[)', seg)
+    if d:
+        try:
+            paras, _ = json.JSONDecoder().raw_decode(seg, d.end())
+            if isinstance(paras, list):
+                out["text"] = clean_body("<br><br>".join(str(p) for p in paras))
+        except ValueError:
+            pass
+    return out
+
+
+def json_field(h, key, nid=None):
+    """a text field of the page's own data ("newsdescription", "articleBody") as clean paragraphs, '' if missing. With nid: only a field
+    whose nearest "newsid" before it is this story's (4 Dec: the trending cards' newsdescription is another story)"""
     for m in re.finditer(r'"%s"\s*:\s*"((?:[^"\\]|\\.){40,})"' % key, h):
+        if nid and key == "newsdescription":
+            ids = re.findall(r'"newsid"\s*:\s*"?(\d+)', h[max(0, m.start() - 3000):m.start()])
+            if not ids or ids[-1] != str(nid):
+                continue
         try:
             return clean_body(json.loads('"' + m.group(1) + '"'))
         except ValueError:
