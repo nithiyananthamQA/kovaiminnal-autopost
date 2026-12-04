@@ -82,6 +82,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-04 | `1a10516` | powercut: notices written |
+| 2026-12-04 | `2f7fb45` | Dinamalar: read the link's own story, never a trending card (owner 4 Dec) |
 | 2026-12-04 | `a4711de` | comments: normal comments recorded (not e-mailed) |
 | 2026-12-04 | `9e469aa` | Power cuts: notices that print different cut days are different cuts (owner 4 Dec) |
 | 2026-12-04 | `5e43e0b` | facebook RN-554 |
@@ -110,6 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-04 | `a0db65a` | powercut: notices written |
 | 2026-12-04 | `ac27a71` | facebook RN-548 |
 | 2026-12-04 | `60e85ac` | facebook RN-549 |
-| 2026-12-04 | `b07a792` | facebook RN-546 |
-| 2026-12-04 | `3088e26` | facebook RN-545 |
 <!-- recent-changes:end -->
