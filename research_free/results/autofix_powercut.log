@@ -56,3 +56,56 @@ fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Requ
 proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1409. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
 
 05:56:02 RN-587 NOT fixed (try 1 of 3 ): still held: held: fact-check problems - fact-check: Caption footer incorrectly identifies the location as 'Coimbatore' instead of 'Kovai' (Coimbatore is a different city
+06:01:18 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+06:01:26 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+06:01:33 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+06:01:36 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+06:01:41 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
+06:01:57 instagram duplicate check coimbatore: 50 recent posts read
+06:01:57 1 held news to fix: ['RN-587 (power cut)']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (9s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (1s)
+factcheck by groq/openai/gpt-oss-120b: 0 problems
+attempt 1 gemini/gemini-3-flash-preview: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/openai/gpt-oss-120b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  Place name spelled 'முத்துகுண்டன்புதூர்' in the draft, while the article gives 'முத்துக்கவுண்டன்புதூா்' (the place is misnamed)
+  reel_script says the power cut lasts '5 மணி நேர' (5 hours), which the article does not state; the article gives only the 10 am to 3 pm window
+  reel_script claims the power cut is being carried out 'மின்வாரியம் அதிகாரப்பூர்வ அறிவிப்பு' in slides and caption, i.e. an official announcement by the electricity board, which the article only describes as 'தெரிவிக்கப்பட்டுள்ளது' without naming the board
+  reel_script includes the invented advice 'மக்கள் தங்கள் செயல்களை அதற்கேற்ப திட்டமிடுங்கள்' not stated in the article
+  slides_spec third slide lists 'மின்வாரியம் அதிகாரப்பூர்வ அறிவிப்பு' as an item, an unsupported attribution
+proofread rejected (5 problems)
+  fact-check: Place name spelled 'முத்துகுண்டன்புதூர்' in the draft, while the article gives 'முத்துக்கவுண்டன்புதூா்' (the place is misnamed)
+  fact-check: reel_script says the power cut lasts '5 மணி நேர' (5 hours), which the article does not state; the article gives only the 10 am to 3 pm window
+  fact-check: reel_script claims the power cut is being carried out 'மின்வாரியம் அதிகாரப்பூர்வ அறிவிப்பு' in slides and caption, i.e. an official announcement by the electricity board, which the article only describes as 'தெரிவிக்கப்பட்டுள்ளது' without naming the board
+  fact-check: reel_script includes the invented advice 'மக்கள் தங்கள் செயல்களை அதற்கேற்ப திட்டமிடுங்கள்' not stated in the article
+  fact-check: slides_spec third slide lists 'மின்வாரியம் அதிகாரப்பூர்வ அறிவிப்பு' as an item, an unsupported attribution
+06:02:16 RN-587 FIXED - posts with the corrected text: முத்துக்கவுண்டன்புதூர் பகுதியில் நாளை (டிச. 7) மின்தடை: காலை 10 முதல் மதியம் 3 ம
