@@ -8142,3 +8142,91 @@ filed: 1 Coimbatore district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 
 stories: 1
+writing [N]: நாளைய மின்தடை: முத்துக்கவுண்டன்புதூா்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script and caption say the power cut affects 'Neelampur, Anna Nagar, Lakshmi Nagar' etc. as a whole, but the article says Kurumbapalayam and the bypass road are only partly affected; the reel_script says 'நீலாம்பூர், அண்ணா நகர், லட்சுமி நகர் பகுதிகள் தாக்கம் அடைகின்றன' which is acceptable, but the caption lumps Kurumbapalayam and bypass road as partial only in one sentence while the slide says '(ஒரு பகுதி)' only for those two - this is consistent; however the caption states 'குளத்தூர், முத்துக்கவுண்டன்புதூர் சாலை பகுதிகள் தாக்கம் அடைகின்றன' without the article's list order issue - no clear error
+  The reel_script says 'மின்சாரம் இல்லாமல் இருக்கும்' for the whole day window and 'இதனால் இந்த பகுதிகளில் மின் விநியோகம் இருக்காது' - no clear factual issue, but the draft's reel_script and caption omit the article's note that the cut is due to scheduled maintenance at a substation, which is included; no invented detail found on closer review
+  The phrase 'தாக்கம் அடைகின்றன' (are affected) is an awkward but understandable rendering; the article does not mention 'affected' wording, a minor wording deviation
+attempt 1 groq/qwen/qwen3.8-27b: 3 problems
+  fact-check: The reel_script and caption say the power cut affects 'Neelampur, Anna Nagar, Lakshmi Nagar' etc. as a whole, but the article says Kurumbapalayam and the bypass road are only partly affected; the reel_script says 'நீலாம்பூர், அண்ணா நகர், லட்சுமி நகர் பகுதிகள் தாக்கம் அடைகின்றன' which is acceptable, but the caption lumps Kurumbapalayam and bypass road as partial only in one sentence while the slide says '(ஒரு பகுதி)' only for those two - this is consistent; however the caption states 'குளத்தூர், முத்துக்கவுண்டன்புதூர் சாலை பகுதிகள் தாக்கம் அடைகின்றன' without the article's list order issue - no clear error
+  fact-check: The reel_script says 'மின்சாரம் இல்லாமல் இருக்கும்' for the whole day window and 'இதனால் இந்த பகுதிகளில் மின் விநியோகம் இருக்காது' - no clear factual issue, but the draft's reel_script and caption omit the article's note that the cut is due to scheduled maintenance at a substation, which is included; no invented detail found on closer review
+  fact-check: The phrase 'தாக்கம் அடைகின்றன' (are affected) is an awkward but understandable rendering; the article does not mention 'affected' wording, a minor wording deviation
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script must end with exactly: மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  Reel script and slides add advice (charge mobile phones, store drinking water) that the article does not contain
+  Slides advise switching off electrical appliances during the outage, which the article does not mention
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Reel script and slides add advice (charge mobile phones, store drinking water) that the article does not contain
+  fact-check: Slides advise switching off electrical appliances during the outage, which the article does not mention
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  slides must have 3 or 4 items
+  reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'முத்துக்கவுண்டன்புதூர்' and the news itself, e.g. 'முத்துக்கவுண்டன்புதூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Power cut tomorrow in Muthukoundanpudur ': real photos switched off
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Power cut tomorrow in Muthukoundanpudur '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-0554","first":"RN-587"}
+posting job started at once
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/05/power-outage-tomorrow-muthukaundanpudur
+candidate filter: collected=1
+to write: 1 Coimbatore district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Coimbatore; time left 39 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 38 min
+filed: 1 Coimbatore district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":1} 
+stories: 1
