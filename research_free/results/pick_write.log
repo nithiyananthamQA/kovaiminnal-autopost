@@ -1,8 +1,8 @@
-writing [N]: தொகுதி மறுவரையறை விவகாரத்தில் எனது கருத்தை தவறா புரிஞ்சுக்கி
-writing [N]: விஜய் மவுன அரசியல் மக்கள் நம்பிக்கையை இழக்க செய்யும்: அண்ணாம
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flashgemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: குருவாயூர், கோவை எக்ஸ்பிரஸ் ரெயில்களின் சேவையில் மாற்றம்
+writing [N]: துணைவேந்தா்கள் நியமனம் தொடா்பாக சட்ட வல்லுநா்களுடன் ஆலோசனை: 
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
@@ -18,28 +18,36 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+writing [N]: லாரி டிரைவரிடம் ரூ.1.74 லட்சம் பணம் பறித்த இரு திருநங்கையர்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: Expecting ',' delimiter: line 49 column 3 (char 1566)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: பள்ளி மாணவர் கிரிக்கெட் 5 விக்கெட் எடுத்த சஞ்சை
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok gemini/gemini-3-flash-preview (11s)
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+switching away from gemini/gemini-3.5-flash for 10 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+ok gemini/gemini-3-flash-preview (14s)
 attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption needs 5 hashtags (Instagram max), has 6
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('இதில், 6 ஆயிரம் தொழிற்சாலைகளைத் தோ்வு செய்து ஒரு கல்லூரிக்க'); 3 ('இதில், 6 ஆயிரம் தொழிற்சாலைகளைத் தோ்வு செய்து ஒரு கல்லூரிக்க')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
@@ -47,151 +55,188 @@ fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message"
 switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  caption copies the article word for word (16 words in a row, 37% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok groq/qwen/qwen3.8-27b (4s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The article says Annamalai gave the interview at Coimbatore airport, but the reel_script says he spoke in Coimbatore and also at the airport; this is acceptable, but the caption's 'நாள்: நேற்று' is fine. However, the slides_spec line 'நேற்று செய்தியாளர்களுக்கு பேட்டி அளித்தார்' adds 'to reporters', which is not stated in the article
-  The reel_script says 'Annamalai spoke harshly in Coimbatore' (காட்டமாக பேசினார) while the article states he spoke at the airport, a minor location duplication not an error
-  The slides_spec line 'அரசியல் சாதுர்யம் அல்ல, நம்பிக்கை இழப்பு' rephrases the article's point that government silence may be seen as political tactics but erodes trust; the wording 'அல்ல' asserts it is not tactics, which the article does not say
-  The slides_spec line 'உள்ளாட்சி தேர்தல் நடத்த தவெக திட்டம் தெரியவில்லை' changes the article's claim that TVK does not appear to be holding local body elections into a claim about lacking a plan, a different meaning
-  The caption line 'மக்கள் கவனத்திற்கு: உள்ளாட்சி தேர்தல் விரைவில் நடத்த வேண்டும்' is an opinion presented as a public notice, not a fact in the article
-attempt 2 groq/qwen/qwen3.8-27b: 5 problems
-  fact-check: The article says Annamalai gave the interview at Coimbatore airport, but the reel_script says he spoke in Coimbatore and also at the airport; this is acceptable, but the caption's 'நாள்: நேற்று' is fine. However, the slides_spec line 'நேற்று செய்தியாளர்களுக்கு பேட்டி அளித்தார்' adds 'to reporters', which is not stated in the article
-  fact-check: The reel_script says 'Annamalai spoke harshly in Coimbatore' (காட்டமாக பேசினார) while the article states he spoke at the airport, a minor location duplication not an error
-  fact-check: The slides_spec line 'அரசியல் சாதுர்யம் அல்ல, நம்பிக்கை இழப்பு' rephrases the article's point that government silence may be seen as political tactics but erodes trust; the wording 'அல்ல' asserts it is not tactics, which the article does not say
-  fact-check: The slides_spec line 'உள்ளாட்சி தேர்தல் நடத்த தவெக திட்டம் தெரியவில்லை' changes the article's claim that TVK does not appear to be holding local body elections into a claim about lacking a plan, a different meaning
-  fact-check: The caption line 'மக்கள் கவனத்திற்கு: உள்ளாட்சி தேர்தல் விரைவில் நடத்த வேண்டும்' is an opinion presented as a public notice, not a fact in the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  Caption contains an English sentence ("Coimbatore school cricket, Sanjai Krishna 5 wickets | Coimbatore news") that is not part of the Tamil news text; this is an unexplained extra line, though not a factual error
-  Reel script and slides say the 5-wicket bowler is 'ஒரு வீரர்' / 'சஞ்சை கிருஷ்ணா' from the opposing side without any indication of which team; the article says he was of the opposing team, consistent, so no factual error here
-  Reel script omits the article's explicit ordering that the second team won 'அடுத்து விளையாடிய' (batted next), which is minor, and the caption says 'பதிலுக்கு விளையாடிய', a slightly different framing not stated in the article
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Caption contains an English sentence ("Coimbatore school cricket, Sanjai Krishna 5 wickets | Coimbatore news") that is not part of the Tamil news text; this is an unexplained extra line, though not a factual error
-  fact-check: Reel script and slides say the 5-wicket bowler is 'ஒரு வீரர்' / 'சஞ்சை கிருஷ்ணா' from the opposing side without any indication of which team; the article says he was of the opposing team, consistent, so no factual error here
-  fact-check: Reel script omits the article's explicit ordering that the second team won 'அடுத்து விளையாடிய' (batted next), which is minor, and the caption says 'பதிலுக்கு விளையாடிய', a slightly different framing not stated in the article
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1042. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  caption copies the article word for word (16 words in a row, 44% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  source/outlet name or link appears: indian express
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'மதுரை' and the news itself, e.g. 'மதுரை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு'); 10, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு'); 13, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு'); 14, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு'); 17, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு'); 20, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு')
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'மதுரை', e.g. 'மதுரை: ...' or 'மதுரை-இல் ...' - viewers share news of their own area
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1594. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
+  hl1 (the first headline on screen) must name the place 'ஒண்டிபுதூர்', e.g. 'ஒண்டிபுதூர்: ...' or 'ஒண்டிபுதூர்-இல் ...' - viewers share news of their own area
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 7, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு'); 10, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு'); 13, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு'); 14, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு'); 17, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு'); 20, ('அதன் விபரம் பின்வருமாறு;குருவாயூர் எக்ஸ்பிரஸ்கேரள மாநிலம் கு')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Coimbatore school cricket: Sanjai Krishn': real photos switched off
+real photo step skipped for 'Route changes for Guruvayur and Coimbato': real photos switched off
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  not grounded: place word 'கோயம்புத்தூர்' is not in the article
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script says the incident happened 'near Ondipudur' on the Coimbatore–Neelambur bypass, but the article says the lorry was stopped near Ondipudur and the robbery happened near the non-functional toll gate at Trichy Road junction; location is slightly conflated.
+  reel_script says 'லாரியை ஓட்டிச் சென்று கொண்டிருந்தார். அவர் ஈரோடு மாவட்டம் குதிரைப்பள்ளத்தில் சரக்கு ஏற்றிக்கொண்டு' mixes the Erode loading detail with the driving sentence, combining two facts awkwardly.
+  reel_script says the lorry driver was 'லிப்ட் கேட்டு' (hitchhiking) in the slides; the article says the transgender persons asked to be dropped at Trichy Road junction, not that they hitched a ride in a way described as such; slide 'யார்? எப்படி?' line 'லிப்ட் கேட்டு லாரியில் ஏறி, பின்னர் மிரட்டினர்' presents a cause not stated in the article.
+  slides_spec 'பணத்தை பறித்த இருவர் தப்பியோடினர்' and 'விசாரணை தொடர்கிறது' add an investigation-continuing detail not stated in the article.
+  caption says the Rs 5,000 was 'கூடுதலாக வைத்திருந்தார்' (kept additionally) while the article says it was received for diesel filling; the reel says 'தனியாக இருந்தது' — minor meaning shift not stated in the article.
+  The Hakeem driver's age '47 வயது' is given in article as '47' (fine), but caption/reel also state the driver's full identifying details; acceptable.
+claude rewrite 2 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: reel_script says the incident happened 'near Ondipudur' on the Coimbatore–Neelambur bypass, but the article says the lorry was stopped near Ondipudur and the robbery happened near the non-functional toll gate at Trichy Road junction; location is slightly conflated.
+  fact-check: reel_script says 'லாரியை ஓட்டிச் சென்று கொண்டிருந்தார். அவர் ஈரோடு மாவட்டம் குதிரைப்பள்ளத்தில் சரக்கு ஏற்றிக்கொண்டு' mixes the Erode loading detail with the driving sentence, combining two facts awkwardly.
+  fact-check: reel_script says the lorry driver was 'லிப்ட் கேட்டு' (hitchhiking) in the slides; the article says the transgender persons asked to be dropped at Trichy Road junction, not that they hitched a ride in a way described as such; slide 'யார்? எப்படி?' line 'லிப்ட் கேட்டு லாரியில் ஏறி, பின்னர் மிரட்டினர்' presents a cause not stated in the article.
+  fact-check: slides_spec 'பணத்தை பறித்த இருவர் தப்பியோடினர்' and 'விசாரணை தொடர்கிறது' add an investigation-continuing detail not stated in the article.
+  fact-check: caption says the Rs 5,000 was 'கூடுதலாக வைத்திருந்தார்' (kept additionally) while the article says it was received for diesel filling; the reel says 'தனியாக இருந்தது' — minor meaning shift not stated in the article.
+  fact-check: The Hakeem driver's age '47 வயது' is given in article as '47' (fine), but caption/reel also state the driver's full identifying details; acceptable.
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok groq/qwen/qwen3.8-27b (1s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-images made: 2 for 'Coimbatore school cricket: Sanjai Krishn'
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-0904","first":"RN-588"}
+images made: 2 for 'Route changes for Guruvayur and Coimbato'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1305","first":"RN-591"}
 posting job started at once
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  hl1 (the first headline on screen) must name the place 'சிங்காநல்லூர்', e.g. 'சிங்காநல்லூர்: ...' or 'சிங்காநல்லூர்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1594. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 71 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
+  stray Tamil sign '்' after 'ா' in «வேந்தா் நி»
+  stray Tamil sign '்' after 'ா' in «ல்லுநா்களு»
+  stray Tamil sign '்' after 'ா' in «் தொடா்ந்த»
+  stray Tamil sign '்' after 'ா' in «வேந்தா் நி»
+  stray Tamil sign '்' after 'ா' in «ல்லுநா்களு»
+  stray Tamil sign '்' after 'ா' in «் தொடா்ந்த»
+  stray Tamil sign '்' after 'ா' in «ாக உயா் கல»
+  stray Tamil sign '்' after 'ா' in «மைச்சா் பி»
+  stray Tamil sign 'ா' after 'ா' in «வித்தாா். »
+  stray Tamil sign '்' after 'ா' in «ித்தாா். க»
+  stray Tamil sign 'ா' after 'ா' in « தனியாா் க»
+  stray Tamil sign '்' after 'ா' in «தனியாா் கல»
+  stray Tamil sign '்' after 'ா' in «ன் அவா் செ»
+  stray Tamil sign '்' after 'ா' in «தியாளா்களி»
+  stray Tamil sign 'ா' after 'ா' in «பேசினாா். »
+  stray Tamil sign '்' after 'ா' in «ேசினாா். அ»
+  stray Tamil sign '்' after 'ா' in «ல்லுநா்களு»
+  stray Tamil sign '்' after 'ா' in «மைச்சா் கூ»
+  stray Tamil sign 'ா' after 'ா' in «கூறினாா். »
+  stray Tamil sign '்' after 'ா' in «ூறினாா். த»
+  stray Tamil sign '்' after 'ா' in «வேந்தா் நி»
+  stray Tamil sign '்' after 'ா' in «் தொடா்பாக»
+  stray Tamil sign '்' after 'ா' in «து உயா் கல»
+  stray Tamil sign '்' after 'ா' in «் தொடா்கின»
+  stray Tamil sign '்' after 'ா' in «மைச்சா் நம»
+  stray Tamil sign 'ா' after 'ா' in «புகிறாா். »
+  stray Tamil sign '்' after 'ா' in «ுகிறாா். உ»
+  stray Tamil sign '்' after 'ா' in «். உயா் கல»
+  stray Tamil sign '்' after 'ா' in «ம் அவா் தெ»
+  stray Tamil sign 'ா' after 'ா' in «வித்தாா். »
+  stray Tamil sign '்' after 'ா' in «ித்தாா். ப»
+  stray Tamil sign 'ா' after 'ோ' in «செய்வோா் ம»
+  stray Tamil sign '்' after 'ா' in «ெய்வோா் மீ»
+  stray Tamil sign 'ா' after 'ா' in «் சுமாா் 4»
+  stray Tamil sign '்' after 'ா' in « சுமாா் 45»
+  stray Tamil sign '்' after 'ோ' in «கள் தோ்வு »
+  stray Tamil sign '்' after 'ா' in « மாணவா்களு»
+  stray Tamil sign '்' after 'ொ' in «லம் ஜொ்மன்»
+  stray Tamil sign '்' after 'ா' in « மாணவா்கள்»
+  stray Tamil sign '்' after 'ா' in «வேந்தா் நி»
+  stray Tamil sign '்' after 'ா' in «ல்லுநா்களு»
+  stray Tamil sign '்' after 'ா' in «் தொடா்ந்த»
+  stray Tamil sign '்' after 'ா' in «வேந்தா் நி»
+  stray Tamil sign '்' after 'ா' in «ல்லுநா்களு»
+  stray Tamil sign '்' after 'ா' in «் தொடா்ந்த»
+  stray Tamil sign '்' after 'ா' in «ாக உயா் கல»
+  stray Tamil sign '்' after 'ா' in «மைச்சா் பி»
+  stray Tamil sign 'ா' after 'ா' in «வித்தாா்.
+»
+  stray Tamil sign '்' after 'ா' in «ித்தாா்.
+க»
+  stray Tamil sign 'ா' after 'ா' in « தனியாா் க»
+  stray Tamil sign '்' after 'ா' in «தனியாா் கல»
+  stray Tamil sign '்' after 'ா' in «ன் அவா் செ»
+  stray Tamil sign '்' after 'ா' in «தியாளா்களி»
+  stray Tamil sign 'ா' after 'ா' in «பேசினாா்.
+»
+  stray Tamil sign '்' after 'ா' in «ேசினாா்.
+அ»
+  stray Tamil sign '்' after 'ா' in «ல்லுநா்களு»
+  stray Tamil sign '்' after 'ா' in «வேந்தா் நி»
+  stray Tamil sign '்' after 'ா' in «் தொடா்பாக»
+  stray Tamil sign '்' after 'ா' in «ு.
+உயா் கல»
+  stray Tamil sign '்' after 'ா' in «மைச்சா் தெ»
+  stray Tamil sign 'ா' after 'ா' in «வித்தாா்.
+»
+  stray Tamil sign '்' after 'ா' in «ித்தாா்.
+📚»
+  stray Tamil sign 'ா' after 'ோ' in «செய்வோா் ம»
+  stray Tamil sign '்' after 'ா' in «ெய்வோா் மீ»
+  stray Tamil sign 'ா' after 'ா' in «் சுமாா் 4»
+  stray Tamil sign '்' after 'ா' in « சுமாா் 45»
+  stray Tamil sign '்' after 'ோ' in «கள் தோ்வு »
+  stray Tamil sign '்' after 'ா' in « மாணவா்கள்»
+  stray Tamil sign '்' after 'ொ' in «து; ஜொ்மன்»
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Two transgender persons rob lorry driver': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Two transgender persons rob lorry driver'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 6 ('இதில், 6 ஆயிரம் தொழிற்சாலைகளைத் தோ்வு செய்து ஒரு கல்லூரிக்க'); 3 ('இதில், 6 ஆயிரம் தொழிற்சாலைகளைத் தோ்வு செய்து ஒரு கல்லூரிக்க'); 5 ('இதில், 6 ஆயிரம் தொழிற்சாலைகளைத் தோ்வு செய்து ஒரு கல்லூரிக்க')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-1305","first":"RN-592"}
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Minister Maria Wilson clarifies remarks ': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Minister Maria Wilson clarifies remarks '
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-0904","first":"RN-589"}
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Annamalai warns Vijay's silence in polit': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Annamalai warns Vijay's silence in polit'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261206-0905","first":"RN-590"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinakaran.com/news/constituency_delimitation_issue_minister/amp
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/sanjay-picked-up-a-5-wicket-haul-in-schoolboy-cricket/4395388
-manual link added: https://www.dinakaran.com/news/vijay_politics_people_trust_annamalai
+manual link added: https://www.dailythanthi.com/news/tamilnadu/changes-in-the-services-of-guruvayur-coimbatore-express-trains
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/two-transgenders-snatch-rs-174-lakh-money-from-lorry-driver/4395688
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/05/consultations-with-legal-experts-regarding-the-appointment-of-vice-chancellors-higher-education-minister-shares-update
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinakaran.com/news/vijay_politics_people_trust_a
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinakaran.com/news/constituency_delimitation_iss
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/changes-in-the-s
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Coimbatore district stories (target 3), reels only
+NOT filed (N) துணைவேந்தா்கள் நியமனம் தொடா்பாக சட்ட வல்லுநா்களுடன: duplicate after write
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+stories: 2
