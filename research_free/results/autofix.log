@@ -1,6 +1,52 @@
-21:10:22 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-21:10:31 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-21:10:40 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-21:10:43 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-21:10:49 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
-21:11:07 0 held news to fix: []
+01:08:21 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+01:08:30 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+01:08:40 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+01:08:44 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+01:08:51 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
+01:09:09 1 held news to fix: ['RN-602']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (2s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 5 problems
+  reel_script says the tractor's lights were not on, which the article does not state; the article says no lights were kept on ("எந்தவித விளக்குகளும் எரிய விடாமல்"), which is a different claim about the tractor being unlit
+  reel_script and caption describe the accident location as காரனூர் சாலை and say 'அன்னூர் அருகே' in caption; the article says Karanur road but the caption's 'அன்னூர் அருகே' (near Annur) is not stated in the article
+  slides_spec line 'டிராக்டரில் விளக்குகள் எரியவில்லை' and caption 'விளக்கு எரியாத டிராக்டர்' use a cause/condition wording that differs slightly from the article's account of no lights being left on
+  slides_spec line 'படுகாயமடைந்த முருகன் அன்னூர் அரசு மருத்துவமனைக்கு கொண்டு' is an incomplete sentence with no clear meaning (missing 'செல்லப்பட்டார்')
+  slides_spec 'hl2' and 'loc' fields and category 'சாலை விபத்து' are fine, but the reel_script's 'டிராக்டர் டிரெய்லருடன் நிறுத்தி வைக்கப்பட்டிருந்தது' is accurate; however the reel_script describes the moped as hitting the tractor 'அதில்' (in it), an invented detail not in the article
+proofread rejected (5 problems)
+  fact-check: reel_script says the tractor's lights were not on, which the article does not state; the article says no lights were kept on ("எந்தவித விளக்குகளும் எரிய விடாமல்"), which is a different claim about the tractor being unlit
+  fact-check: reel_script and caption describe the accident location as காரனூர் சாலை and say 'அன்னூர் அருகே' in caption; the article says Karanur road but the caption's 'அன்னூர் அருகே' (near Annur) is not stated in the article
+  fact-check: slides_spec line 'டிராக்டரில் விளக்குகள் எரியவில்லை' and caption 'விளக்கு எரியாத டிராக்டர்' use a cause/condition wording that differs slightly from the article's account of no lights being left on
+  fact-check: slides_spec line 'படுகாயமடைந்த முருகன் அன்னூர் அரசு மருத்துவமனைக்கு கொண்டு' is an incomplete sentence with no clear meaning (missing 'செல்லப்பட்டார்')
+  fact-check: slides_spec 'hl2' and 'loc' fields and category 'சாலை விபத்து' are fine, but the reel_script's 'டிராக்டர் டிரெய்லருடன் நிறுத்தி வைக்கப்பட்டிருந்தது' is accurate; however the reel_script describes the moped as hitting the tractor 'அதில்' (in it), an invented detail not in the article
+01:10:41 RN-602 FIXED - posts with the corrected text: அன்னூரில் மொபட் மோதி தொழிலாளி முருகன் உயிரிழப்பு
