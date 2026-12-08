@@ -1,17 +1,9 @@
-writing [N]: 9ம் தேதி மின் தடை :கோயம்புத்தூர்
-writing [N]: தனியார் கம்பெனியில் மின் சாதன பொருட்கள் திருட்டு
-writing [N]: நகைக்கடைகளில் பாதுகாப்பை பலப்படுத்த போலீஸ் அட்வைஸ்
+writing [N]: மூவரிடம் ரூ.9.58 லட்சம் மோசடி சைபர் கிரைம் போலீசார் விசாரணை
+writing [N]: கோவையில் தங்கிய வங்கதேச நபர் இருவர் கைது
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -27,231 +19,150 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
     "code": 503,
-    "message": "This model is currently experiencing 
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+    "message": "This model is currently experiencing high d
+writing [N]: 6 காகங்கள் உயிரிழப்புக்கு காரணம் பறவை காய்ச்சலா?
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (7s)
+attempt 1 groq/openai/gpt-oss-120b: 3 problems
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (16s)
+attempt 1 gemini/gemini-3-flash-preview: 4 problems
+  slide 1 line 1 longer than 60 characters
+  caption needs 5 hashtags (Instagram max), has 6
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('பொள்ளாச்சி மகாலிங்கபுரத்தை சேர்ந்த வேலுமணி, 47 என்பவரிடம் கே')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'தேவணாம்பாளையம்' and the news itself, e.g. 'தேவணாம்பாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  reel_script must tell how the story ENDED, as the article's last lines say ('6 காகங்கள் உயிரிழப்புக்கு காரணம் பறவை காய்ச்சலா?') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 286, ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 3 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 4397303 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 07 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc')
+ok groq/qwen/qwen3.8-27b (7s)
+attempt 1 groq/qwen/qwen3.8-27b: 2 problems
+  caption copies the article word for word (17 words in a row, 19% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  hl1 (the first headline on screen) must name the place 'சீரபாளையம்', e.g. 'சீரபாளையம்: ...' or 'சீரபாளையம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script copies the article word for word (15 words in a row, 36% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption copies the article word for word (16 words in a row, 26% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script must tell how the story ENDED, as the article's last lines say ('6 காகங்கள் உயிரிழப்புக்கு காரணம் பறவை காய்ச்சலா?') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 286, ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 3 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 4397303 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 07 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc')
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slide 2 line 1 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): செட்டிபாளையம் ('இதேபோல், கோவை செட்டிபாளையம் சவுந்தரராஜன், 36 என்பவரின் டெலிக')
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  numbers not found in the article: 15
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 48 ('புதுச்சேரி, கோரிமேடு பகுதியைச் சேர்ந்தவர் சீனிவாசன், 48.')
-ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  slides must have 3 or 4 items
+  slide 2 must have 2-3 lines
+  reel_script must tell how the story ENDED, as the article's last lines say ('6 காகங்கள் உயிரிழப்புக்கு காரணம் பறவை காய்ச்சலா?') - say what finally happened (complaint, action promised, released, arrested, case filed, how long it lasted); never write that details are unknown
+  reel_script copies the article word for word (20 words in a row, 29% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (19 words in a row, 48% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 286, ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 3 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 4397303 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 07 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc'); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'ராமநாதபுரம்', 'mainc')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (3s)
-factcheck by groq/qwen/qwen3.8-27b: 29 problems
-  The reel_script refers to the police officer as 'காவல் கண்காணிப்பாளர்' (Superintendent of Police), but the article identifies him as 'எஸ்.பி.' (SP - Superintendent of Police is usually SP, while 'காவல் கண்காணிப்பாளர்' is often used for SSP or a different rank, but more importantly, the article explicitly says 'எஸ்.பி., பவன்குமார்'). While SP is Superintendent of Police, the Tamil term 'காவல் கண்காணிப்பாளர்' is technically correct for SP, but let's check other details. Actually, 'காவல் கண்காணிப்பாளர்' is the standard Tamil term for SP. So this is likely fine. Let's look closer.
-  The caption footer lists the date as 'டிசம்பர் 8, 2026', but the article's metadata indicates the date is '07-12-2026' (December 7, 2026). Although the prompt says the posting date is today's date and not a claim from the article, the draft's caption explicitly states a specific date which conflicts with the article's provided date context if 'today' is assumed to be the article date. However, the prompt says 'The posting date is today's date, not a claim from the article.' This implies I should ignore the date in the footer if it's just the posting date. But wait, the article date is Dec 7. If today is Dec 8, it's fine. If the draft claims the event happened on Dec 8, that's wrong. The caption says '🗓️ நாள்: டிசம்பர் 8, 2026'. This looks like the posting date. The prompt says 'NOT problems: ... the posting-date line'. So I should ignore the date discrepancy in the footer.
-  The reel_script says 'காவல் கண்காணிப்பாளர் பவன்குமார்'. The article says 'எஸ்.பி., பவன்குமார்'. In Tamil police terminology, SP is 'காவல் கண்காணிப்பாளர்'. This is acceptable.
-  The reel_script says 'கோவையில் நகைக்கடைகளுக்கு போலீசார் பாதுகாப்பு அறிவுரை வழங்கியுள்ளனர்.' This is a summary. The article says 'நகைக்கடைகளில் பாதுகாப்பை பலப்படுத்த போலீஸ் அட்வைஸ்'. This is consistent.
-  The reel_script mentions '110 உரிமையாளர்கள்'. Article says '110 நகைக்கடை உரிமையாளர்கள்'. Consistent.
-  The reel_script mentions 'சி சி டி வி கேமராக்களை'. Article says 'சி.சி.டி.வி. கேமராக்களை'. Consistent.
-  The reel_script mentions 'கிளவுட் முறையில்'. Article says 'கிளவுட் சேமிப்பு முறையில்'. Consistent.
-  The reel_script mentions '94981-81212'. Article says '94981- 81212'. Consistent.
-  The slides_spec slide 1 says 'எஸ்பி. பவன்குமார்'. Article says 'எஸ்.பி., பவன்குமார்'. Consistent.
-  The slides_spec slide 2 says 'தரமான சி.சி.டி.வி. கேமராக்களை பொருத்துங்கள்'. Article says 'தரமான சி.சி.டி.வி. கேமராக்களைப் பொருத்தி... பாதுகாக்கவேண்டும்'. Consistent.
-  The slides_spec slide 3 says 'இரவு காவலர்கள், பணியாளர்களின் பின்னணியை சரிபாருங்கள்'. Article says 'இரவ் கவலர்கள், பணியாளர்களின் பின்னணியை சரிபார்க்க வேண்டும்'. Consistent.
-  The slides_spec slide 4 says 'தொடர்புக்கு: 94981-81212'. Article says '94981- 81212'. Consistent.
-  The caption says '🗓️ நாள்: டிசம்பர் 8, 2026'. As per instructions, the posting date line is not a problem.
-  Are there any missing facts? The article mentions 'சந்தேகத்திற்கிடமான நபர்களின் நடமாட்டத்தைக் கண்காணிக்க வேண்டும்'. The reel script includes this. The article mentions 'தீயணைப்புக் கருவிகளைப் பொருத்த வேண்டும்'. The reel script includes this.
-  Is there any invented detail? No.
-  Is there any ungrammatical sentence? No.
-  Is there any name of a minor or victim? No.
-  Is there any person's name not in the article? No.
-  Wait, let's re-read the article carefully. 'எஸ்பி., பவன்குமார்'. The draft uses 'காவல் கண்காணிப்பாளர் பவன்குமார்'. This is a correct translation of SP. However, sometimes 'காவல் கண்காணிப்பாளர்' is used for SSP (Superintendent of Police) in some contexts, but SP is the standard. Let's look at the slides. Slide 1 says 'எஸ்பி. பவன்குமார்'. This is consistent with the article.
-  Let's check the date again. Article date: 07-12-2026. Caption date: Dec 8, 2026. If the article was published on Dec 7, and the draft is posted on Dec 8, it's fine. The prompt says 'The posting date is today's date, not a claim from the article.' So I must ignore the date in the footer.
-  Let's check the phone number format. Article: 94981- 81212. Draft: 94981-81212. This is a minor formatting difference, not a factual error.
-  Let's check the location. Article: கோவை. Draft: கோவை. Consistent.
-  Let's check the number of owners. Article: 110. Draft: 110. Consistent.
-  Let's check the specific advice. Article: 'தரமான சி.சி.டி.வி. கேமராக்களைப் பொருத்தி, பதிவுகளை கிளவுட் சேமிப்பு முறையில் பாதுகாக்க வேண்டும்.' Draft: 'தரமான சி சி டி வி கேமராக்களைப் பொருத்த வேண்டும். அவற்றின் பதிவுகளை கிளவுட் முறையில் பாதுகாக்க வேண்டும்.' Consistent.
-  Article: 'பாதுகாப்பு அலாரங்கள் மற்றும் தீயணைப்புக் கருவிகளைப் பொருத்த வேண்டும்.' Draft: 'பாதுகாப்பு அலாரங்கள் மற்றும் தீயணைப்புக் கருவிகளையும் பொருத்த வேண்டும்.' Consistent.
-  Article: 'இரவு காவலர்கள், பணியாளர்களின் பின்னணியை சரிபார்க்க வேண்டும்.' Draft: 'இரவுக் காவலர்கள் மற்றும் பணியாளர்களின் பின்னணியைச் சரிபார்க்கவேண்டும்.' Consistent.
-  Article: 'கடைகளிலும், கடைகளைச் சுற்றியுள்ள பகுதிகளிலும் சந்தேகத்திற்கிடமான நபர்களின் நடமாட்டத்தைக் கண்காணிக்க வேண்டும்.' Draft: 'கடைகளிலும் அவற்றைச் சுற்றியுள்ள பகுதிகளிலும் சந்தேகத்திற்குரிய நபர்களின் நடமாட்டத்தைக் கண்காணிக்க வேண்டும்.' Consistent.
-  Article: 'சந்தேகத்திற்கிடமான நபர்கள் அல்லது செயல்பாடுகள் குறித்து உடனடியாக 94981- 81212 தகவல் தெரிவிக்குமாறு போலீசார் தெரிவித்தனர்.' Draft: 'சந்தேகத்திற்குரிய நபர்கள் அல்லது செயல்பாடுகள் குறித்து உடனடியாக 94981-81212 என்ற எண்ணில் தகவல் தெரிவிக்குமாறு போலீசார் கேட்டுக்கொண்டிருக்கின்றனர்.' Consistent.
-  It seems the draft is accurate. I will return ok: true.
-claude rewrite 2 anthropic/claude-haiku-5-5: 29 problems
-  fact-check: The reel_script refers to the police officer as 'காவல் கண்காணிப்பாளர்' (Superintendent of Police), but the article identifies him as 'எஸ்.பி.' (SP - Superintendent of Police is usually SP, while 'காவல் கண்காணிப்பாளர்' is often used for SSP or a different rank, but more importantly, the article explicitly says 'எஸ்.பி., பவன்குமார்'). While SP is Superintendent of Police, the Tamil term 'காவல் கண்காணிப்பாளர்' is technically correct for SP, but let's check other details. Actually, 'காவல் கண்காணிப்பாளர்' is the standard Tamil term for SP. So this is likely fine. Let's look closer.
-  fact-check: The caption footer lists the date as 'டிசம்பர் 8, 2026', but the article's metadata indicates the date is '07-12-2026' (December 7, 2026). Although the prompt says the posting date is today's date and not a claim from the article, the draft's caption explicitly states a specific date which conflicts with the article's provided date context if 'today' is assumed to be the article date. However, the prompt says 'The posting date is today's date, not a claim from the article.' This implies I should ignore the date in the footer if it's just the posting date. But wait, the article date is Dec 7. If today is Dec 8, it's fine. If the draft claims the event happened on Dec 8, that's wrong. The caption says '🗓️ நாள்: டிசம்பர் 8, 2026'. This looks like the posting date. The prompt says 'NOT problems: ... the posting-date line'. So I should ignore the date discrepancy in the footer.
-  fact-check: The reel_script says 'காவல் கண்காணிப்பாளர் பவன்குமார்'. The article says 'எஸ்.பி., பவன்குமார்'. In Tamil police terminology, SP is 'காவல் கண்காணிப்பாளர்'. This is acceptable.
-  fact-check: The reel_script says 'கோவையில் நகைக்கடைகளுக்கு போலீசார் பாதுகாப்பு அறிவுரை வழங்கியுள்ளனர்.' This is a summary. The article says 'நகைக்கடைகளில் பாதுகாப்பை பலப்படுத்த போலீஸ் அட்வைஸ்'. This is consistent.
-  fact-check: The reel_script mentions '110 உரிமையாளர்கள்'. Article says '110 நகைக்கடை உரிமையாளர்கள்'. Consistent.
-  fact-check: The reel_script mentions 'சி சி டி வி கேமராக்களை'. Article says 'சி.சி.டி.வி. கேமராக்களை'. Consistent.
-  fact-check: The reel_script mentions 'கிளவுட் முறையில்'. Article says 'கிளவுட் சேமிப்பு முறையில்'. Consistent.
-  fact-check: The reel_script mentions '94981-81212'. Article says '94981- 81212'. Consistent.
-  fact-check: The slides_spec slide 1 says 'எஸ்பி. பவன்குமார்'. Article says 'எஸ்.பி., பவன்குமார்'. Consistent.
-  fact-check: The slides_spec slide 2 says 'தரமான சி.சி.டி.வி. கேமராக்களை பொருத்துங்கள்'. Article says 'தரமான சி.சி.டி.வி. கேமராக்களைப் பொருத்தி... பாதுகாக்கவேண்டும்'. Consistent.
-  fact-check: The slides_spec slide 3 says 'இரவு காவலர்கள், பணியாளர்களின் பின்னணியை சரிபாருங்கள்'. Article says 'இரவ் கவலர்கள், பணியாளர்களின் பின்னணியை சரிபார்க்க வேண்டும்'. Consistent.
-  fact-check: The slides_spec slide 4 says 'தொடர்புக்கு: 94981-81212'. Article says '94981- 81212'. Consistent.
-  fact-check: The caption says '🗓️ நாள்: டிசம்பர் 8, 2026'. As per instructions, the posting date line is not a problem.
-  fact-check: Are there any missing facts? The article mentions 'சந்தேகத்திற்கிடமான நபர்களின் நடமாட்டத்தைக் கண்காணிக்க வேண்டும்'. The reel script includes this. The article mentions 'தீயணைப்புக் கருவிகளைப் பொருத்த வேண்டும்'. The reel script includes this.
-  fact-check: Is there any invented detail? No.
-  fact-check: Is there any ungrammatical sentence? No.
-  fact-check: Is there any name of a minor or victim? No.
-  fact-check: Is there any person's name not in the article? No.
-  fact-check: Wait, let's re-read the article carefully. 'எஸ்பி., பவன்குமார்'. The draft uses 'காவல் கண்காணிப்பாளர் பவன்குமார்'. This is a correct translation of SP. However, sometimes 'காவல் கண்காணிப்பாளர்' is used for SSP (Superintendent of Police) in some contexts, but SP is the standard. Let's look at the slides. Slide 1 says 'எஸ்பி. பவன்குமார்'. This is consistent with the article.
-  fact-check: Let's check the date again. Article date: 07-12-2026. Caption date: Dec 8, 2026. If the article was published on Dec 7, and the draft is posted on Dec 8, it's fine. The prompt says 'The posting date is today's date, not a claim from the article.' So I must ignore the date in the footer.
-  fact-check: Let's check the phone number format. Article: 94981- 81212. Draft: 94981-81212. This is a minor formatting difference, not a factual error.
-  fact-check: Let's check the location. Article: கோவை. Draft: கோவை. Consistent.
-  fact-check: Let's check the number of owners. Article: 110. Draft: 110. Consistent.
-  fact-check: Let's check the specific advice. Article: 'தரமான சி.சி.டி.வி. கேமராக்களைப் பொருத்தி, பதிவுகளை கிளவுட் சேமிப்பு முறையில் பாதுகாக்க வேண்டும்.' Draft: 'தரமான சி சி டி வி கேமராக்களைப் பொருத்த வேண்டும். அவற்றின் பதிவுகளை கிளவுட் முறையில் பாதுகாக்க வேண்டும்.' Consistent.
-  fact-check: Article: 'பாதுகாப்பு அலாரங்கள் மற்றும் தீயணைப்புக் கருவிகளைப் பொருத்த வேண்டும்.' Draft: 'பாதுகாப்பு அலாரங்கள் மற்றும் தீயணைப்புக் கருவிகளையும் பொருத்த வேண்டும்.' Consistent.
-  fact-check: Article: 'இரவு காவலர்கள், பணியாளர்களின் பின்னணியை சரிபார்க்க வேண்டும்.' Draft: 'இரவுக் காவலர்கள் மற்றும் பணியாளர்களின் பின்னணியைச் சரிபார்க்கவேண்டும்.' Consistent.
-  fact-check: Article: 'கடைகளிலும், கடைகளைச் சுற்றியுள்ள பகுதிகளிலும் சந்தேகத்திற்கிடமான நபர்களின் நடமாட்டத்தைக் கண்காணிக்க வேண்டும்.' Draft: 'கடைகளிலும் அவற்றைச் சுற்றியுள்ள பகுதிகளிலும் சந்தேகத்திற்குரிய நபர்களின் நடமாட்டத்தைக் கண்காணிக்க வேண்டும்.' Consistent.
-  fact-check: Article: 'சந்தேகத்திற்கிடமான நபர்கள் அல்லது செயல்பாடுகள் குறித்து உடனடியாக 94981- 81212 தகவல் தெரிவிக்குமாறு போலீசார் தெரிவித்தனர்.' Draft: 'சந்தேகத்திற்குரிய நபர்கள் அல்லது செயல்பாடுகள் குறித்து உடனடியாக 94981-81212 என்ற எண்ணில் தகவல் தெரிவிக்குமாறு போலீசார் கேட்டுக்கொண்டிருக்கின்றனர்.' Consistent.
-  fact-check: It seems the draft is accurate. I will return ok: true.
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): மேட்டுப்பாளையம் ('மில்கோவில்பாளையம், காளியண்ணன்புதூர், சந்தேகவுண்டன்பாளையம், க'); செட்டிபாளையம் ('மில்கோவில்பாளையம், காளியண்ணன்புதூர், சந்தேகவுண்டன்பாளையம், க')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The article says Srinivasan is from Puducherry (Korimedu) and that he ran a metal products company; the reel_script says he ran the company, which matches, but the article does not state his age context issue—however the article gives age 48, so this is fine. Main issue: the article says the company was in Mettupalayam industrial estate, consistent with draft.
-  The article does not say the company was 'தனியார் கம்பெனி' in the reel beyond the headline; fine. Reel_script and slides_spec describe the owner as 'கம்பெனி உரிமையாளர்' (owner) while the article only says he ran (நடத்தி வந்தனர்) the company — a role inference not stated in the article.
-  The caption says 'மின் சாதன பொருட்கள் திருடப்பட்டன' and the reel says 'மின் கம்பிகள் மற்றும் மின் சாதன பொருட்களை' — consistent; no issue.
-  The reel_script says 'மேட்டுப்பாளையம் தொழிற்பேட்டையில்' as the location, matching the article's 'மேட்டுப்பாளையம் தொழிற்பேட்டை'; no issue.
-  The slides_spec line 'மர்ம நபர்கள் போலீசாரின் விசாரணையில்' is ungrammatical and has no clear meaning in Tamil, mixing incomplete phrasing.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The article says Srinivasan is from Puducherry (Korimedu) and that he ran a metal products company; the reel_script says he ran the company, which matches, but the article does not state his age context issue—however the article gives age 48, so this is fine. Main issue: the article says the company was in Mettupalayam industrial estate, consistent with draft.
-  fact-check: The article does not say the company was 'தனியார் கம்பெனி' in the reel beyond the headline; fine. Reel_script and slides_spec describe the owner as 'கம்பெனி உரிமையாளர்' (owner) while the article only says he ran (நடத்தி வந்தனர்) the company — a role inference not stated in the article.
-  fact-check: The caption says 'மின் சாதன பொருட்கள் திருடப்பட்டன' and the reel says 'மின் கம்பிகள் மற்றும் மின் சாதன பொருட்களை' — consistent; no issue.
-  fact-check: The reel_script says 'மேட்டுப்பாளையம் தொழிற்பேட்டையில்' as the location, matching the article's 'மேட்டுப்பாளையம் தொழிற்பேட்டை'; no issue.
-  fact-check: The slides_spec line 'மர்ம நபர்கள் போலீசாரின் விசாரணையில்' is ungrammatical and has no clear meaning in Tamil, mixing incomplete phrasing.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1988. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-ok groq/qwen/qwen3.8-27b (4s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  reel_script says the meeting was held in the 'கோவை காவல் கண்காணிப்பாளர் அலுவலகம்' (Coimbatore Superintendent of Police office); the article says the SP's office, which is consistent, but the draft also calls it the 'காவல் கண்காணிப்பாளர்' (SP) office while the article names the officer as 'எஸ்.பி., பவன்குமார்' — this is consistent, so no issue there.
-  slides_spec line 'கோவை எஸ்.பி. அலுவலகத்தில் கூட்டம் நடந்தது' and reel_script are consistent with the article; however the draft invents the claim in the caption and slides that police 'வலியுறுத்தியுள்ளனர்' is unsupported only partially — the article says 'அறிவுறுத்தப்பட்டது' for the surveillance advice, which is fine.
-  The article's 'சந்தேகத்திற்கிடமான' is rendered as 'சந்தேகத்திற்குரிய' and the reel_script adds 'என்ற எண்ணில்' phrasing; no factual change.
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: reel_script says the meeting was held in the 'கோவை காவல் கண்காணிப்பாளர் அலுவலகம்' (Coimbatore Superintendent of Police office); the article says the SP's office, which is consistent, but the draft also calls it the 'காவல் கண்காணிப்பாளர்' (SP) office while the article names the officer as 'எஸ்.பி., பவன்குமார்' — this is consistent, so no issue there.
-  fact-check: slides_spec line 'கோவை எஸ்.பி. அலுவலகத்தில் கூட்டம் நடந்தது' and reel_script are consistent with the article; however the draft invents the claim in the caption and slides that police 'வலியுறுத்தியுள்ளனர்' is unsupported only partially — the article says 'அறிவுறுத்தப்பட்டது' for the surveillance advice, which is fine.
-  fact-check: The article's 'சந்தேகத்திற்கிடமான' is rendered as 'சந்தேகத்திற்குரிய' and the reel_script adds 'என்ற எண்ணில்' phrasing; no factual change.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): செட்டிபாளையம் ('இதேபோல், கோவை செட்டிபாளையம் சவுந்தரராஜன், 36 என்பவரின் டெலிக')
+ok groq/qwen/qwen3.8-27b (3s)
+proofread by groq/qwen/qwen3.8-27b: 2 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Six crows found dead in Karamadai; bird ': real photos switched off
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script copies the article word for word (17 words in a row, 20% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  slide 1 line 1 longer than 60 characters
+  slide 2 line 1 longer than 60 characters
+  slide 3 line 1 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): செட்டிபாளையம் ('இதேபோல், கோவை செட்டிபாளையம் சவுந்தரராஜன், 36 என்பவரின் டெலிக')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Six crows found dead in Karamadai; bird '
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-0106","first":"RN-643"}
+posting job started at once
+real photo step skipped for 'Online fraud in Coimbatore district: thr': real photos switched off
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
 ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Electrical goods worth Rs 1 lakh stolen ': real photos switched off
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-image match: False The image appears to be a generic or AI-generated illustration of a break-in rather than authentic visual evidence from 
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Online fraud in Coimbatore district: thr'
 ok anthropic/claude-haiku-5-5
-images made: 2 for 'Electrical goods worth Rs 1 lakh stolen '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-2109","first":"RN-640"}
-posting job started at once
-real photo step skipped for 'Coimbatore police advise jewellery shops': real photos switched off
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-0106","first":"RN-644"}
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Two Bangladeshi nationals arrested for i': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Coimbatore police advise jewellery shops'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-2109","first":"RN-641"}
-real photo step skipped for 'Power cut on 9 Dec in Devanampalayam and': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Power cut on 9 Dec in Devanampalayam and'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261208-2109","first":"RN-642"}
+images made: 2 for 'Two Bangladeshi nationals arrested for i'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261209-0107","first":"RN-645"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/power-outage-today-9th/4397871
-manual link added: https://www.dinamalar.com/news/puducherry/electrical-appliances-stolen-from-private-company/4397910
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/police-advice-to-strengthen-security-at-jewellery-shops/4397704
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/two-bangladeshi-men-staying-in-coimbatore-arrested/4398231
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/cybercrime-police-investigate-rs-958-lakh-fraud-on-three/4398204
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/6-is-bird-flu-the-cause-of-crows-deaths/4397923
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/puducherry/electrical-applian
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
 candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
 filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
