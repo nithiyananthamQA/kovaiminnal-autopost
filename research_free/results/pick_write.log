@@ -1,4 +1,4 @@
-writing [N]: வால்பாறை எஸ்டேட் பகுதிகளில் முகாமிட்ட காட்டு யானைகள்: அச்சத்
+writing [N]: சூலூர் சிறுமி பாலியல் வன்கொடுமை, கொலை! முக்கிய குற்றவாளிக்கு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
@@ -11,152 +11,253 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: உயர்கல்வி வழிகாட்டி மதிப்பீட்டுத் தேர்வு
-writing [N]: சர்வீஸ் ரோட்டில் ‘பார்க்கிங்’ போக்குவரத்து பாதிப்பு
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+writing [N]: அடுத்தடுத்து 3 மூதாட்டிகளிடம் பைக்கில் சென்று செயின் பறிப்பு
+writing [N]: கோவை சிறுமி கொலை வழக்கில் குற்றவாளிக்கு தூக்கு: முதல்வர் விஜ
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (7s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
-  missing key: reel_script
-  missing key: caption
-  missing key: scenes
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
-  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  numbers not found in the article: 1000
-  reel_script copies the article word for word (19 words in a row, 20% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption copies the article word for word (19 words in a row, 33% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4397464 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 07 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 23 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 56 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
-ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  numbers not found in the article: 1000
-  reel_script copies the article word for word (18 words in a row, 16% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  hl1 (the first headline on screen) must name the place 'காரமடை', e.g. 'காரமடை: ...' or 'காரமடை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4397464 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 07 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 23 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 56 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
-ok groq/qwen/qwen3.8-27b (9s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  reel_script copies the article word for word (19 words in a row, 18% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption copies the article word for word (24 words in a row, 46% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4397464 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 07 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 23 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 56 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
-poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/qwen/qwen3.8-27b (3s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-proofread by groq/qwen/qwen3.8-27b: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1484. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-ok groq/qwen/qwen3.8-27b (2s)
-real photo step skipped for 'Vehicles parked on Kinathukadavu service': real photos switched off
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script copies the article word for word (16 words in a row, 25% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption copies the article word for word (16 words in a row, 27% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Vehicles parked on Kinathukadavu service'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-1304","first":"RN-673"}
-posting job started at once
-real photo step skipped for 'Assessment test for higher education gui': real photos switched off
+  caption copies the article word for word (20 words in a row, 25% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 2 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4399404 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
+ok groq/qwen/qwen3.8-27b (5s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  Reel script and caption use the full names 'Karthik' and 'Mohanraj' for the accused, whereas the article primarily refers to them as 'Karthi' and 'Mohan' in the context of the verdict; while the article mentions the full names in the arrest section, the draft's consistent use of the full names in the verdict context is a minor inconsistency, but more importantly, the draft fails to mention that the second accused was also sentenced to 7 years of rigorous imprisonment in the headline and slides, only mentioning life imprisonment, which is an incomplete representation of the sentence details provided in the article.
+  The draft mentions the victim's age as 10, which is correct, but the article states the incident happened on May 21. The draft says 'May 21' which is correct. However, the draft says 'Karthik' and 'Mohanraj' were arrested. The article says 'Karthik' (from Nagapattinam) and 'Mohanraj'. This is consistent. Let's re-evaluate. The main issue is the name usage. The article uses 'Karthi' for the first accused in the verdict section and 'Karthik' in the arrest section. The draft uses 'Karthik' throughout. This is acceptable. Let's look for other errors. The article says 'Mohan' in the verdict section and 'Mohanraj' in the arrest section. The draft uses 'Mohan' in the headline and 'Mohanraj' in the script/caption. This is consistent with the article's mixed usage. Is there a factual error? The article says '7 years rigorous imprisonment AND life imprisonment' for Mohan. The draft says '7 years rigorous imprisonment and life imprisonment'. This is correct. The article says the verdict was pronounced on Dec 10. The draft says Dec 10. Correct. The article says the trial started on June 24. The draft says June 24. Correct. The article says the charge sheet was 819 pages in 21 days. The draft says 819 pages in 21 days. Correct. The article says the body was found near Kannampalayam Kulam in a coconut grove. The draft says the same. Correct. The article says the girl was playing in front of her house. The draft says the same. Correct. The article says the judge is K. Haritharan. The draft says K. Haritharan. Correct. The article says the first accused is Karthi. The draft says Karthik. The article says the second accused is Mohan. The draft says Mohan/Mohanraj. The article says the first accused is a construction worker from Nagapattinam. The draft says 'Construction worker Karthik'. This is correct. The article says the second accused is his friend. The draft says 'his friend Mohanraj'. This is correct. Wait, the article says 'Karthik' in the arrest section but 'Karthi' in the verdict section. The draft uses 'Karthik' in the headline and 'Karthik' in the script. This is fine. Let's look at the 'problems' criteria again. 'A place, person role, number, amount, date, time or cause that is NOT in the article or differs from it'. Everything seems to match. 'An invented detail'. None found. 'A sentence that is ungrammatical'. The Tamil sentences seem grammatically correct. 'Two different facts mixed into one sentence'. None found. 'An important fact... missing from the reel_script'. The reel script mentions the death penalty for Karthik and life for Mohan. It mentions the 7 years rigorous imprisonment for Mohan. It mentions the judge, date, location, age, date of incident, place of body, arrest, charge sheet details, CCTV, trial start date, verdict date. It seems complete. 'The NAME of a minor...'. The victim is referred to as 'Sulur girl' or '10-year-old girl'. Her name is not given in the article, so it is not in the draft. The accused are adults. So no name violation. Is there any subtle error? The article says 'Karthi' (கார்த்தி) in the headline and verdict section. The draft uses 'Karthik' (கார்த்திக்). The article says 'Mohan' (மோகன்) in the headline and verdict section. The draft uses 'Mohan' (மோகன்) in the headline and 'Mohanraj' (மோகன்ராஜ்) in the script/caption. The article uses 'Mohanraj' in the arrest section. So the draft is consistent with the article's usage. Let's check the date of the verdict. Article: 'Today (Dec 10)'. Draft: 'Today Dec 10'. Correct. Let's check the charge sheet. Article: '819 pages'. Draft: '819 pages'. Correct. Let's check the trial start. Article: 'June 24'. Draft: 'June 24'. Correct. Let's check the verdict date for guilt. Article: 'Nov 27'. Draft: 'Nov 27'. Correct. Let's check the place of body. Article: 'Kannampalayam Kulam nearby coconut grove'. Draft: 'Kannampalayam Kulam nearby coconut grove'. Correct. Let's check the victim's location. Article: 'Front of her house'. Draft: 'Front of her house'. Correct. Let's check the accused's role. Article: 'Construction worker'. Draft: 'Construction worker'. Correct. Let's check the second accused's relation. Article: 'His friend'. Draft: 'His friend'. Correct. It seems the draft is accurate. Why would it be false? Let's re-read carefully. 'Karthi' vs 'Karthik'. The article headline says 'Karthi'. The body says 'Karthik' in the arrest paragraph. The verdict paragraph says 'Karthi'. The draft headline says 'Karthik'. The draft script says 'Karthik'. This is a minor spelling variation, not a factual error. 'Mohan' vs 'Mohanraj'. Article headline: 'Mohan'. Body arrest: 'Mohanraj'. Verdict: 'Mohan'. Draft headline: 'Mohan'. Script: 'Mohanraj'. This is consistent. Is there any other detail? The article says '7 years rigorous imprisonment AND life imprisonment'. The draft says '7 years rigorous imprisonment and life imprisonment'. This is correct. The article says 'Death penalty (hanging)'. The draft says 'Death penalty'. This is correct. The article says 'Judge K. Haritharan'. The draft says 'Judge K. Haritharan'. This is correct. The article says 'Coimbatore POCSO Special Court'. The draft says 'Coimbatore POCSO Special Court'. This is correct. The article says 'Sulur'. The draft says 'Sulur'. This is correct. The article says '10 year old'. The draft says '10 year old'. This is correct. The article says 'May 21'. The draft says 'May 21'. This is correct. The article says '21 days'. The draft says '21 days'. This is correct. The article says '819 pages'. The draft says '819 pages'. This is correct. The article says 'CCTV'. The draft says 'CCTV'. This is correct. The article says 'June 24'. The draft says 'June 24'. This is correct. The article says 'Nov 27'. The draft says 'Nov 27'. This is correct. The article says 'Dec 10'. The draft says 'Dec 10'. This is correct. It seems there are no problems. However, I must be strict. Let's look at the 'reel_script' again. 'Karthik' is used. The article uses 'Karthi' in the main verdict context. Is 'Karthik' a different person? No, it's the same person, just a spelling variation. The article itself uses both. So it's not an error. Let's look at the 'slides_spec'. 'hl1': 'Sulur girl murder: Karthik to death'. 'hl2': 'Mohan to life sentence'. This is correct. 'lines': 'First accused Karthik...'. 'Second accused Mohan...'. This is correct. 'lines': 'Sulur nearby 10 year old girl May 21...'. 'Body found...'. 'lines': 'Police 21 days 819 pages...'. 'CCTV...'. 'Nov 27...'. This is correct. 'caption': 'Sulur girl murder case: First accused Karthik to death penalty'. 'Full details: ...'. 'Judge K. Haritharan...'. 'First accused Karthik...'. 'Second accused Mohan...'. 'Police 21 days...'. 'Trial June 24...'. 'Verdict Nov 27...'. This is correct. I cannot find any factual error. The draft is accurate. Therefore, ok should be true and problems empty.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Reel script and caption use the full names 'Karthik' and 'Mohanraj' for the accused, whereas the article primarily refers to them as 'Karthi' and 'Mohan' in the context of the verdict; while the article mentions the full names in the arrest section, the draft's consistent use of the full names in the verdict context is a minor inconsistency, but more importantly, the draft fails to mention that the second accused was also sentenced to 7 years of rigorous imprisonment in the headline and slides, only mentioning life imprisonment, which is an incomplete representation of the sentence details provided in the article.
+  fact-check: The draft mentions the victim's age as 10, which is correct, but the article states the incident happened on May 21. The draft says 'May 21' which is correct. However, the draft says 'Karthik' and 'Mohanraj' were arrested. The article says 'Karthik' (from Nagapattinam) and 'Mohanraj'. This is consistent. Let's re-evaluate. The main issue is the name usage. The article uses 'Karthi' for the first accused in the verdict section and 'Karthik' in the arrest section. The draft uses 'Karthik' throughout. This is acceptable. Let's look for other errors. The article says 'Mohan' in the verdict section and 'Mohanraj' in the arrest section. The draft uses 'Mohan' in the headline and 'Mohanraj' in the script/caption. This is consistent with the article's mixed usage. Is there a factual error? The article says '7 years rigorous imprisonment AND life imprisonment' for Mohan. The draft says '7 years rigorous imprisonment and life imprisonment'. This is correct. The article says the verdict was pronounced on Dec 10. The draft says Dec 10. Correct. The article says the trial started on June 24. The draft says June 24. Correct. The article says the charge sheet was 819 pages in 21 days. The draft says 819 pages in 21 days. Correct. The article says the body was found near Kannampalayam Kulam in a coconut grove. The draft says the same. Correct. The article says the girl was playing in front of her house. The draft says the same. Correct. The article says the judge is K. Haritharan. The draft says K. Haritharan. Correct. The article says the first accused is Karthi. The draft says Karthik. The article says the second accused is Mohan. The draft says Mohan/Mohanraj. The article says the first accused is a construction worker from Nagapattinam. The draft says 'Construction worker Karthik'. This is correct. The article says the second accused is his friend. The draft says 'his friend Mohanraj'. This is correct. Wait, the article says 'Karthik' in the arrest section but 'Karthi' in the verdict section. The draft uses 'Karthik' in the headline and 'Karthik' in the script. This is fine. Let's look at the 'problems' criteria again. 'A place, person role, number, amount, date, time or cause that is NOT in the article or differs from it'. Everything seems to match. 'An invented detail'. None found. 'A sentence that is ungrammatical'. The Tamil sentences seem grammatically correct. 'Two different facts mixed into one sentence'. None found. 'An important fact... missing from the reel_script'. The reel script mentions the death penalty for Karthik and life for Mohan. It mentions the 7 years rigorous imprisonment for Mohan. It mentions the judge, date, location, age, date of incident, place of body, arrest, charge sheet details, CCTV, trial start date, verdict date. It seems complete. 'The NAME of a minor...'. The victim is referred to as 'Sulur girl' or '10-year-old girl'. Her name is not given in the article, so it is not in the draft. The accused are adults. So no name violation. Is there any subtle error? The article says 'Karthi' (கார்த்தி) in the headline and verdict section. The draft uses 'Karthik' (கார்த்திக்). The article says 'Mohan' (மோகன்) in the headline and verdict section. The draft uses 'Mohan' (மோகன்) in the headline and 'Mohanraj' (மோகன்ராஜ்) in the script/caption. The article uses 'Mohanraj' in the arrest section. So the draft is consistent with the article's usage. Let's check the date of the verdict. Article: 'Today (Dec 10)'. Draft: 'Today Dec 10'. Correct. Let's check the charge sheet. Article: '819 pages'. Draft: '819 pages'. Correct. Let's check the trial start. Article: 'June 24'. Draft: 'June 24'. Correct. Let's check the verdict date for guilt. Article: 'Nov 27'. Draft: 'Nov 27'. Correct. Let's check the place of body. Article: 'Kannampalayam Kulam nearby coconut grove'. Draft: 'Kannampalayam Kulam nearby coconut grove'. Correct. Let's check the victim's location. Article: 'Front of her house'. Draft: 'Front of her house'. Correct. Let's check the accused's role. Article: 'Construction worker'. Draft: 'Construction worker'. Correct. Let's check the second accused's relation. Article: 'His friend'. Draft: 'His friend'. Correct. It seems the draft is accurate. Why would it be false? Let's re-read carefully. 'Karthi' vs 'Karthik'. The article headline says 'Karthi'. The body says 'Karthik' in the arrest paragraph. The verdict paragraph says 'Karthi'. The draft headline says 'Karthik'. The draft script says 'Karthik'. This is a minor spelling variation, not a factual error. 'Mohan' vs 'Mohanraj'. Article headline: 'Mohan'. Body arrest: 'Mohanraj'. Verdict: 'Mohan'. Draft headline: 'Mohan'. Script: 'Mohanraj'. This is consistent. Is there any other detail? The article says '7 years rigorous imprisonment AND life imprisonment'. The draft says '7 years rigorous imprisonment and life imprisonment'. This is correct. The article says 'Death penalty (hanging)'. The draft says 'Death penalty'. This is correct. The article says 'Judge K. Haritharan'. The draft says 'Judge K. Haritharan'. This is correct. The article says 'Coimbatore POCSO Special Court'. The draft says 'Coimbatore POCSO Special Court'. This is correct. The article says 'Sulur'. The draft says 'Sulur'. This is correct. The article says '10 year old'. The draft says '10 year old'. This is correct. The article says 'May 21'. The draft says 'May 21'. This is correct. The article says '21 days'. The draft says '21 days'. This is correct. The article says '819 pages'. The draft says '819 pages'. This is correct. The article says 'CCTV'. The draft says 'CCTV'. This is correct. The article says 'June 24'. The draft says 'June 24'. This is correct. The article says 'Nov 27'. The draft says 'Nov 27'. This is correct. The article says 'Dec 10'. The draft says 'Dec 10'. This is correct. It seems there are no problems. However, I must be strict. Let's look at the 'reel_script' again. 'Karthik' is used. The article uses 'Karthi' in the main verdict context. Is 'Karthik' a different person? No, it's the same person, just a spelling variation. The article itself uses both. So it's not an error. Let's look at the 'slides_spec'. 'hl1': 'Sulur girl murder: Karthik to death'. 'hl2': 'Mohan to life sentence'. This is correct. 'lines': 'First accused Karthik...'. 'Second accused Mohan...'. This is correct. 'lines': 'Sulur nearby 10 year old girl May 21...'. 'Body found...'. 'lines': 'Police 21 days 819 pages...'. 'CCTV...'. 'Nov 27...'. This is correct. 'caption': 'Sulur girl murder case: First accused Karthik to death penalty'. 'Full details: ...'. 'Judge K. Haritharan...'. 'First accused Karthik...'. 'Second accused Mohan...'. 'Police 21 days...'. 'Trial June 24...'. 'Verdict Nov 27...'. This is correct. I cannot find any factual error. The draft is accurate. Therefore, ok should be true and problems empty.
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing 
+switching away from gemini/gemini-3-flash-preview for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 2 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4399404 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  source/outlet name or link appears: ஆதாரம்
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  caption copies the article word for word (22 words in a row, 40% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4399404 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 52 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Assessment test for higher education gui'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-1305","first":"RN-674"}
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok groq/qwen/qwen3.8-27b (3s)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-proofread by groq/qwen/qwen3.8-27b: 0 problems
+proofread rejected (2 problems)
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 2 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4399404 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Wild elephant herds camp in Valparai est': real photos switched off
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  source/outlet name or link appears: ஆதாரம்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Coimbatore Sulur girl murder case: first': real photos switched off
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  slide 1 line 1 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 268, ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 4398908 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 09 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 21 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 02 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 268, ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 4398908 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 09 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 21 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 02 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  slide 1 line 1 longer than 60 characters
+  slide 2 line 1 longer than 60 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 268, ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 4398908 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 09 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 21 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc'); 02 ('{'title': 'இதையும் படிங்க', 'maincat': 'விழுப்புரம்', 'mainc')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout
+images made: 2 for 'Coimbatore Sulur girl murder case: first'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-2111","first":"RN-677"}
+posting job started at once
+real photo step skipped for 'Sulur girl rape-murder case: first accus': real photos switched off
+writing [N]: கோவை பீளமேடு அருகே விளையாட்டு உபகரணங்கள் கடையில் பயங்கர தீ வ
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script copies the article word for word (23 words in a row, 63% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (14 words in a row, 42% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The caption adds a traffic advisory ('அவினாசி சாலையில் பயணிப்போர் மாற்றுப் பாதையைப் பயன்படுத்துங்கள்' - use an alternate route) that is not in the article.
+  The caption's 'ℹ️ மக்கள் கவனத்திற்கு' advisory is an invented detail not supported by the article.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The caption adds a traffic advisory ('அவினாசி சாலையில் பயணிப்போர் மாற்றுப் பாதையைப் பயன்படுத்துங்கள்' - use an alternate route) that is not in the article.
+  fact-check: The caption's 'ℹ️ மக்கள் கவனத்திற்கு' advisory is an invented detail not supported by the article.
+image match: False The image is an AI-generated stock illustration of a courtroom scene, not an authentic news photograph from the actual S
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  reel_script copies the article word for word (35 words in a row, 56% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (34 words in a row, 80% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  known issue meta_article: cards talks about the article instead of the news ('விவரங்களும் வெளியாகவில்லை') - rewrite so it does not happen again
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+images made: 2 for 'Sulur girl rape-murder case: first accus'
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-2111","first":"RN-678"}
+real photo step skipped for 'Three elderly women robbed of gold chain': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Wild elephant herds camp in Valparai est'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-1305","first":"RN-675"}
+images made: 2 for 'Three elderly women robbed of gold chain'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-2111","first":"RN-679"}
+real photo step skipped for 'Massive fire breaks out at sports equipm': real photos switched off
+writing [N]: சூலூர் சிறுமி கொலை வழக்கு: கொலையாளிக்கு மரண தண்டனை - Dinakar
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free models unavailable: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Massive fire breaks out at sports equipm'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261210-2112","first":"RN-680"}
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The victim is a minor (10-year-old girl) and the draft is fine not naming her; however the draft names the accused Karthi's age and details are fine, but the caption states the victim was raped (பாலியல் வன்கொடுமை) and the article's cause of death is only described as murder; the caption adds 'பாலியல் வன்கொடுமை' which is consistent with the article, so no issue there.
+  The caption says 'சிறுமி காணாமல் போன பின் பெற்றோருடன் சேர்ந்து தேடுவதுபோல் நாடகமாடியுள்ளார்' and the reel_script says 'சிறுமியைத் தேடுவதுபோல் பெற்றோருடன் சேர்ந்து கார்த்தி நாடகமாடியுள்ளார்' - consistent with the article.
+  The slides_spec 'தொடர்ந்து' slide line 'இன்று தண்டனை விவரம் வெளியானது' is consistent with the article.
+  The reel_script says Karthi was 'சிறுமியின் பக்கத்து வீட்டில் வசித்த' - consistent with the article.
+  The reel_script omits that Karthi was arrested together with Mohan in a sentence that is clear, but the article's key facts are covered; no missing key fact identified beyond what is present.
+  The slides_spec line 'மோகன் (31 வயது), தஞ்சாவூர், கார்த்திக்கின் நண்பர்' - the article says Mohan was Karthi's friend ('அவரது நண்பர்') and a helper ('உடந்தையாக இருந்த'), consistent.
+claude rewrite 1 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The victim is a minor (10-year-old girl) and the draft is fine not naming her; however the draft names the accused Karthi's age and details are fine, but the caption states the victim was raped (பாலியல் வன்கொடுமை) and the article's cause of death is only described as murder; the caption adds 'பாலியல் வன்கொடுமை' which is consistent with the article, so no issue there.
+  fact-check: The caption says 'சிறுமி காணாமல் போன பின் பெற்றோருடன் சேர்ந்து தேடுவதுபோல் நாடகமாடியுள்ளார்' and the reel_script says 'சிறுமியைத் தேடுவதுபோல் பெற்றோருடன் சேர்ந்து கார்த்தி நாடகமாடியுள்ளார்' - consistent with the article.
+  fact-check: The slides_spec 'தொடர்ந்து' slide line 'இன்று தண்டனை விவரம் வெளியானது' is consistent with the article.
+  fact-check: The reel_script says Karthi was 'சிறுமியின் பக்கத்து வீட்டில் வசித்த' - consistent with the article.
+  fact-check: The reel_script omits that Karthi was arrested together with Mohan in a sentence that is clear, but the article's key facts are covered; no missing key fact identified beyond what is present.
+  fact-check: The slides_spec line 'மோகன் (31 வயது), தஞ்சாவூர், கார்த்திக்கின் நண்பர்' - the article says Mohan was Karthi's friend ('அவரது நண்பர்') and a helper ('உடந்தையாக இருந்த'), consistent.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The draft's reel_script says the arrested men were both arrested, which the article supports, but the article does not state the victim's age as 10 in the same explicit sentence; however the article does say 10 years old, so this is fine. Real problem: the draft's caption and slides describe the victim's death as 'பாலியல் வன்கொடுமை செய்து கொல்லப்பட்டதாக வழக்கு' and the 'மோகனுக்கு வாழ்நாள் முழுவதும் சிறை தண்டனை' is correct, but the reel_script states 'கோவை போக்சோ சிறப்பு நீதிமன்றம் இன்று தண்டனை விவரத்தை வெளியிட்டது', while the article only says the verdict was announced today, which is acceptable.
+  The caption's 'Sulur girl murder case, Karthi sentenced to death | Coimbatore news' English line is an extra English tail not in the article, though it is part of the footer-like text and not a factual claim.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The draft's reel_script says the arrested men were both arrested, which the article supports, but the article does not state the victim's age as 10 in the same explicit sentence; however the article does say 10 years old, so this is fine. Real problem: the draft's caption and slides describe the victim's death as 'பாலியல் வன்கொடுமை செய்து கொல்லப்பட்டதாக வழக்கு' and the 'மோகனுக்கு வாழ்நாள் முழுவதும் சிறை தண்டனை' is correct, but the reel_script states 'கோவை போக்சோ சிறப்பு நீதிமன்றம் இன்று தண்டனை விவரத்தை வெளியிட்டது', while the article only says the verdict was announced today, which is acceptable.
+  fact-check: The caption's 'Sulur girl murder case, Karthi sentenced to death | Coimbatore news' English line is an extra English tail not in the article, though it is part of the footer-like text and not a factual claim.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free fact-check unavailable, using Claude: no free model answered: None
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The reel_script says Karthi 'staged a drama' by searching for the missing girl alongside her parents; the article says he pretended to search with the parents, which is consistent, but the draft's reel_script omits that the victim was a girl whose identity should not be exposed; no name is given for the victim, so this is fine.
+  The reel_script states 'சிறுமியை பாலியல் வன்கொடுமை செய்து கொன்ற' as the basis of the verdict, but the article's sentence is about the rape-and-murder conviction; no discrepancy.
+  The draft omits the fact that Karthi and Mohan were 'convicted' (குற்றவாளிகள் என ஏற்கனவே அறிவிக்கப்பட்ட) - it does mention this; no problem.
+  The slides_spec and caption describe Mohan's sentence as 'ஆயுள் தண்டனை' while the article says 'வாழ்நாள் முழுவதும் சிறை தண்டனை' (life imprisonment), which matches; no problem.
+  The slides_spec and caption say Karthi was arrested as 'பக்கத்து வீட்டில் வசித்த' neighbour, consistent with the article; no problem.
+  The reel_script says 'சடலமாக மீட்கப்பட்டார்' on May 22 near Kannampalayam pond in a coconut grove; the article supports this; no problem.
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The reel_script says Karthi 'staged a drama' by searching for the missing girl alongside her parents; the article says he pretended to search with the parents, which is consistent, but the draft's reel_script omits that the victim was a girl whose identity should not be exposed; no name is given for the victim, so this is fine.
+  fact-check: The reel_script states 'சிறுமியை பாலியல் வன்கொடுமை செய்து கொன்ற' as the basis of the verdict, but the article's sentence is about the rape-and-murder conviction; no discrepancy.
+  fact-check: The draft omits the fact that Karthi and Mohan were 'convicted' (குற்றவாளிகள் என ஏற்கனவே அறிவிக்கப்பட்ட) - it does mention this; no problem.
+  fact-check: The slides_spec and caption describe Mohan's sentence as 'ஆயுள் தண்டனை' while the article says 'வாழ்நாள் முழுவதும் சிறை தண்டனை' (life imprisonment), which matches; no problem.
+  fact-check: The slides_spec and caption say Karthi was arrested as 'பக்கத்து வீட்டில் வசித்த' neighbour, consistent with the article; no problem.
+  fact-check: The reel_script says 'சடலமாக மீட்கப்பட்டார்' on May 22 near Kannampalayam pond in a coconut grove; the article supports this; no problem.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinakaran.com/news/valparai-estate-forest-elephants-workers-general-public/amp
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/higher-education-mentor-assessment-test/4398711
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/parking-traffic-affected-on-service-road/4398575
-candidate filter: collected=3
-to write: 3 Coimbatore district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Coimbatore; time left 79 min
+manual link added: https://www.dinakaran.com/news/showinpage/sulur-girl-murder-case-death-sentence-pocso-special-court
+manual link added: https://www.dinakaran.com/news/coimbatore-peelamedu-sports-equipment-fire-accident-avinashi-road-traffic/amp
+manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/10/sexual-assault-murder-girl-in-sulur-death-sentence-prime-accused
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/convict-in-coimbatore-girls-murder-case-to-be-hanged-cm-vijay/4399826
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/bike-snatches-chain-from-3-women-in-a-row/4399909
+candidate filter: collected=5
+to write: 5 Coimbatore district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinakaran.com/news/valparai-estate-forest-elepha
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/convict-in-co
+try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/10/sexual-assaul
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 77 min
-filed: 3 Coimbatore district stories (target 3), reels only
+try (N) manual=True: https://www.dinakaran.com/news/coimbatore-peelamedu-sports-e
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 7})
+try (N) manual=True: https://www.dinakaran.com/news/showinpage/sulur-girl-murder-
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 9})
+NOT filed (N) சூலூர் சிறுமி கொலை வழக்கு: கொலையாளிக்கு மரண தண்டனை: duplicate after write
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 4}, time left 76 min
+filed: 4 Coimbatore district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+All News sheet: {"ok":true,"added":5,"updated":0} 
+stories: 4
