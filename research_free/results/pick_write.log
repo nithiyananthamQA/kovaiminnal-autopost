@@ -1,9 +1,14 @@
-writing [N]: வெற்றி வீடு திட்டம்: 41 பயனாளிகளுக்கு அனுமதி ஆணை: அமைச்சா் வ
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: உணவு தேடி ஊருக்குள் புகுந்த யானை! வாழை மரங்களை உரித்து தண்டை
+writing [N]: ரேஷன் அரிசி குடோனுக்குள் புகுந்து மூட்டைகளை சேதப்படுத்திய கா
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flashgemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-writing [N]: ஆசிரியரல்லாத பணியிடங்களை ‘அவுட்சோர்ஸிங்’ முறையில் நியமிக்க த
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -14,189 +19,134 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-writing [N]: கோவை சாலையில் ஆக்கிரமிப்பு அகற்றம்
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok gemini/gemini-3.6-flash (11s)
+writing [N]: கோவை சாலையில் கரூர் எஸ்.பி., ஆய்வு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/openai/gpt-oss-120b (6s)
-factcheck by groq/openai/gpt-oss-120b: 3 problems
-  Caption gives a specific date (11 December 2026) that is not stated in the article
-  Slides state the minister "provided" the 105 works, but the article says he laid the foundation (அடிக்கல் நாட்டினார்)
-  Caption mentions Pollachi ("Pollachi Vetri Veedu") which is not referenced in the article
-attempt 1 gemini/gemini-3.6-flash: 3 problems
-  fact-check: Caption gives a specific date (11 December 2026) that is not stated in the article
-  fact-check: Slides state the minister "provided" the 105 works, but the article says he laid the foundation (அடிக்கல் நாட்டினார்)
-  fact-check: Caption mentions Pollachi ("Pollachi Vetri Veedu") which is not referenced in the article
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  reel_script has 87 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (25); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோயம்புத்தூர்' and the news itself, e.g. 'கோயம்புத்தூர்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('15 முதல் 20 சதவீதம் லாபம் எடுத்​துக்​கொள்​ளாமல், 2 முதல் 3 ச'); 20 ('15 முதல் 20 சதவீதம் லாபம் எடுத்​துக்​கொள்​ளாமல், 2 முதல் 3 ச')
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4400190 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 440019020261211003445 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 11 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 34 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 98 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (25); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4400190 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 440019020261211003445 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 34 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பேரூர் ('பேரூர், கோவையை அடுத்த மதுக்கரையில், வனப்பகுதியில் இருந்து ஒர')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'நரசிம்மநாயக்கன்பாளையம்', e.g. 'நரசிம்மநாயக்கன்பாளையம்: ...' or 'நரசிம்மநாயக்கன்பாளையம்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4400190 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 440019020261211003445 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 34 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The caption says the removal happened 'நேற்று (டிசம்பர் 11)', but the article only says 'நேற்று' (yesterday) with the article dated 10-12-2026, so the removal date should be 10 December, not 11 December; the reel_script's 'டிசம்பர் 10ஆம் தேதி' is consistent with the article date but the caption contradicts it.
-  The reel_script states the removal was 'டிசம்பர் 10ஆம் தேதி' and the caption states 'டிசம்பர் 11' for the same event, which are two different dates for one fact.
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The caption says the removal happened 'நேற்று (டிசம்பர் 11)', but the article only says 'நேற்று' (yesterday) with the article dated 10-12-2026, so the removal date should be 10 December, not 11 December; the reel_script's 'டிசம்பர் 10ஆம் தேதி' is consistent with the article date but the caption contradicts it.
-  fact-check: The reel_script states the removal was 'டிசம்பர் 10ஆம் தேதி' and the caption states 'டிசம்பர் 11' for the same event, which are two different dates for one fact.
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  reel_script has 97 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script has numbers without their meaning (25); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('15 முதல் 20 சதவீதம் லாபம் எடுத்​துக்​கொள்​ளாமல், 2 முதல் 3 ச'); 20 ('15 முதல் 20 சதவீதம் லாபம் எடுத்​துக்​கொள்​ளாமல், 2 முதல் 3 ச')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script says the 41 house-permission orders were given with the Rs 2.05 crore value; the article says this, so OK — however the reel_script states the minister gave the orders 'வெள்ளிக்கிழமை', which the article says. Checking remaining claims: the reel_script states the 105 works include 'அங்கன்வாடி மையக் கட்டடம், பள்ளிச் சுற்றுச்சுவர்' which is in the article, and the 10,778 saplings and 54 works match.
-  The reel_script omits the article's mention that the 105 works include a சிறுபாலம், மீள் நிரப்பும் குழி, and உணவு தானிய சேமிப்புக் கிடங்கு — this is a minor omission and not an important fact, so it is not flagged.
-  The caption says the Rs 2.05 crore scheme was 'வழங்கினார்' by the minister, but the article says the minister gave permission orders for 41 beneficiaries worth Rs 2.05 crore; the caption wording 'இந்தத் திட்டத்தை ... வழங்கினார்' presents the scheme itself as being handed over, which is a slight mismatch in meaning.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script says the 41 house-permission orders were given with the Rs 2.05 crore value; the article says this, so OK — however the reel_script states the minister gave the orders 'வெள்ளிக்கிழமை', which the article says. Checking remaining claims: the reel_script states the 105 works include 'அங்கன்வாடி மையக் கட்டடம், பள்ளிச் சுற்றுச்சுவர்' which is in the article, and the 10,778 saplings and 54 works match.
-  fact-check: The reel_script omits the article's mention that the 105 works include a சிறுபாலம், மீள் நிரப்பும் குழி, and உணவு தானிய சேமிப்புக் கிடங்கு — this is a minor omission and not an important fact, so it is not flagged.
-  fact-check: The caption says the Rs 2.05 crore scheme was 'வழங்கினார்' by the minister, but the article says the minister gave permission orders for 41 beneficiaries worth Rs 2.05 crore; the caption wording 'இந்தத் திட்டத்தை ... வழங்கினார்' presents the scheme itself as being handed over, which is a slight mismatch in meaning.
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Minister Viswanathan says non-teaching p': real photos switched offok anthropic/claude-haiku-5-5
-
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script copies the article word for word (16 words in a row, 31% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption copies the article word for word (13 words in a row, 40% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
-images made: 2 for 'Minister Viswanathan says non-teaching p'
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Karur SP inspects Coimbatore road traffi': real photos switched off
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The caption says the 41 house permission orders and the 105 foundation-stone works were in the same event as the tree-planting works, but the article only says the tree-planting works were launched in several panchayats; this is a minor blending, not a clear error.
-  The reel_script says the ceremony was held at the Kolarpatti panchayat office complex with the minister presenting orders on Friday, which matches the article; however the reel_script says 'பொள்ளாச்சி தெற்கு ஊராட்சி ஒன்றியம்' and the article's 'Kolarpatti' is consistent, so no issue there.
-  The reel_script states the 105 works and 10,778 saplings were in 'ஆனைமலை, பொள்ளாச்சி தெற்கு, பொள்ளாச்சி வடக்கு' but the reel_script omits that the minister was the former minister Udumalai K. Radhakrishnan's presence - this is an omitted detail rather than an error.
+  The reel_script and caption say the elephant entered the godown through a 'door' being broken as a sequence after walking on the road; this matches the article, so no issue there. However, slides_spec says 'மதுக்கரை அறிவொளி நகரில்' (Madukkarai's Arivoli Nagar) while the article says the elephant entered Arivoli Nagar, which is consistent; no problem there either.
+  The reel_script omits that the elephant was driven out by the forest department after about 3 hours is present; however the reel_script says 'வனப்பகுதியில் இருந்து வெளியேறிய காட்டுயானை அறிவொளி நகருக்குள் புகுந்தது' which matches the article. No definite omission found.
+  The caption's 'பேரூர், கோவையை அடுத்த மதுக்கரையில்' is accurate, but the draft's slides_spec 'loc' value 'மதுக்கரை, பேரூர்' lists Perur as a location while the article gives Perur as the dateline for Madukkarai, which is a minor place-attribution mismatch.
 claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The caption says the 41 house permission orders and the 105 foundation-stone works were in the same event as the tree-planting works, but the article only says the tree-planting works were launched in several panchayats; this is a minor blending, not a clear error.
-  fact-check: The reel_script says the ceremony was held at the Kolarpatti panchayat office complex with the minister presenting orders on Friday, which matches the article; however the reel_script says 'பொள்ளாச்சி தெற்கு ஊராட்சி ஒன்றியம்' and the article's 'Kolarpatti' is consistent, so no issue there.
-  fact-check: The reel_script states the 105 works and 10,778 saplings were in 'ஆனைமலை, பொள்ளாச்சி தெற்கு, பொள்ளாச்சி வடக்கு' but the reel_script omits that the minister was the former minister Udumalai K. Radhakrishnan's presence - this is an omitted detail rather than an error.
+  fact-check: The reel_script and caption say the elephant entered the godown through a 'door' being broken as a sequence after walking on the road; this matches the article, so no issue there. However, slides_spec says 'மதுக்கரை அறிவொளி நகரில்' (Madukkarai's Arivoli Nagar) while the article says the elephant entered Arivoli Nagar, which is consistent; no problem there either.
+  fact-check: The reel_script omits that the elephant was driven out by the forest department after about 3 hours is present; however the reel_script says 'வனப்பகுதியில் இருந்து வெளியேறிய காட்டுயானை அறிவொளி நகருக்குள் புகுந்தது' which matches the article. No definite omission found.
+  fact-check: The caption's 'பேரூர், கோவையை அடுத்த மதுக்கரையில்' is accurate, but the draft's slides_spec 'loc' value 'மதுக்கரை, பேரூர்' lists Perur as a location while the article gives Perur as the dateline for Madukkarai, which is a minor place-attribution mismatch.
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 free fact-check unavailable, using Claude: no free model answered: None
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0906","first":"RN-705"}
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 0 problems
+claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+images made: 2 for 'Karur SP inspects Coimbatore road traffi'
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பேரூர் ('பேரூர், கோவையை அடுத்த மதுக்கரையில், வனப்பகுதியில் இருந்து ஒர')
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-1305","first":"RN-708"}
 posting job started at once
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  Caption claims 'அதிகாரிகள் வலியுறுத்துகின்றனர்' (officials urge people not to encroach on footpaths), which is not stated in the article.
-  Caption states the posting date as 'நேற்று (டிசம்பர் 10, 2026)', but the article only says the removal happened 'நேற்று' (yesterday) with no explicit date tied to the event; the date is inferred from the article metadata.
-  Reel script and slides say the removal took place 'நேற்று காலை' (yesterday morning); the article says only 'நேற்று' without specifying morning, so 'காலை' is an added detail.
-  Caption and reel script claim the drive was done to make footpaths free for pedestrians, and the reel says the order was 'சமீபத்தில்' (recent), which the article does state; however the caption's stated purpose 'பொதுமக்கள் நடந்து செல்வதற்காக' is only loosely supported by the article's wording, which is acceptable but slightly embellished.
-  Reel script names the Madurai bench as the source of the order and says the action followed it; the article supports this, so no issue there, but the caption's English headline 'Karur-Coimbatore road encroachment removed | Coimbatore news' describes it as Coimbatore news while the article location is Karur, an inconsistent location label.
-claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: Caption claims 'அதிகாரிகள் வலியுறுத்துகின்றனர்' (officials urge people not to encroach on footpaths), which is not stated in the article.
-  fact-check: Caption states the posting date as 'நேற்று (டிசம்பர் 10, 2026)', but the article only says the removal happened 'நேற்று' (yesterday) with no explicit date tied to the event; the date is inferred from the article metadata.
-  fact-check: Reel script and slides say the removal took place 'நேற்று காலை' (yesterday morning); the article says only 'நேற்று' without specifying morning, so 'காலை' is an added detail.
-  fact-check: Caption and reel script claim the drive was done to make footpaths free for pedestrians, and the reel says the order was 'சமீபத்தில்' (recent), which the article does state; however the caption's stated purpose 'பொதுமக்கள் நடந்து செல்வதற்காக' is only loosely supported by the article's wording, which is acceptable but slightly embellished.
-  fact-check: Reel script names the Madurai bench as the source of the order and says the action followed it; the article supports this, so no issue there, but the caption's English headline 'Karur-Coimbatore road encroachment removed | Coimbatore news' describes it as Coimbatore news while the article location is Karur, an inconsistent location label.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Encroachments removed from Karur-Coimbat': real photos switched off
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 7 problems
-  The reel_script says the 41 beneficiaries are for 'வீடு கட்டுவதற்கான அனுமதி' which is fine, but the reel_script adds 'மாவட்ட ஆட்சியர் ... முன்னிலை வகித்தனர்' as a fact, which is in the article (acceptable). However, the reel_script names the district collector as 'பவன்குமார் க.கிரியப்பனவர்' with the wrong structure is not an issue, so no problem there.
-  The reel_script omits the 'முன்னாள் அமைச்சர் உடுமலை கே.ராதாகிருஷ்ணன்' and other attendees, which is minor and not required.
-  The reel_script says 'ஆனைமலை, பொள்ளாச்சி தெற்கு, பொள்ளாச்சி வடக்கு ஊராட்சி ஒன்றியங்களில் இந்தப் பணிகள் நடைபெறும்' - the article states the 105 works are in ஆனைமலை, பொள்ளாச்சி தெற்கு and பொள்ளாச்சி வடக்கு, so this is consistent.
-  The caption lists 'நாள்: வெள்ளிக்கிழமை' and the caption's description of the 105 works includes 'உணவு தானிய சேமிப்புக் கிடங்கு', which is in the article, so fine.
-  The reel_script states the 41 permissions are 'கோலார்பட்டியில்' while the article says the event was at கோலார்பட்டி ஊராட்சி மன்ற அலுவலக வளாகம், which is consistent; the headline says 'பொள்ளாச்சி அருகே', which matches the article.
-  The slides_spec 'எங்கே நடந்தது?' lists 'பொள்ளாச்சி (தெற்கு) ஊராட்சி ஒன்றியம்' and 'கோலார்பட்டி ஊராட்சி மன்ற அலுவலக வளாகம்', consistent with the article.
-  The reel_script's first sentence 'பொள்ளாச்சி அருகே கோலார்பட்டியில் 41 பயனாளிகளுக்கு வெற்றி வீடு திட்ட அனுமதி ஆணைகள் வழங்கப்பட்டன' is consistent with the article.
-claude rewrite 3 anthropic/claude-haiku-5-5: 7 problems
-  fact-check: The reel_script says the 41 beneficiaries are for 'வீடு கட்டுவதற்கான அனுமதி' which is fine, but the reel_script adds 'மாவட்ட ஆட்சியர் ... முன்னிலை வகித்தனர்' as a fact, which is in the article (acceptable). However, the reel_script names the district collector as 'பவன்குமார் க.கிரியப்பனவர்' with the wrong structure is not an issue, so no problem there.
-  fact-check: The reel_script omits the 'முன்னாள் அமைச்சர் உடுமலை கே.ராதாகிருஷ்ணன்' and other attendees, which is minor and not required.
-  fact-check: The reel_script says 'ஆனைமலை, பொள்ளாச்சி தெற்கு, பொள்ளாச்சி வடக்கு ஊராட்சி ஒன்றியங்களில் இந்தப் பணிகள் நடைபெறும்' - the article states the 105 works are in ஆனைமலை, பொள்ளாச்சி தெற்கு and பொள்ளாச்சி வடக்கு, so this is consistent.
-  fact-check: The caption lists 'நாள்: வெள்ளிக்கிழமை' and the caption's description of the 105 works includes 'உணவு தானிய சேமிப்புக் கிடங்கு', which is in the article, so fine.
-  fact-check: The reel_script states the 41 permissions are 'கோலார்பட்டியில்' while the article says the event was at கோலார்பட்டி ஊராட்சி மன்ற அலுவலக வளாகம், which is consistent; the headline says 'பொள்ளாச்சி அருகே', which matches the article.
-  fact-check: The slides_spec 'எங்கே நடந்தது?' lists 'பொள்ளாச்சி (தெற்கு) ஊராட்சி ஒன்றியம்' and 'கோலார்பட்டி ஊராட்சி மன்ற அலுவலக வளாகம்', consistent with the article.
-  fact-check: The reel_script's first sentence 'பொள்ளாச்சி அருகே கோலார்பட்டியில் 41 பயனாளிகளுக்கு வெற்றி வீடு திட்ட அனுமதி ஆணைகள் வழங்கப்பட்டன' is consistent with the article.
+real photo step skipped for 'Elephant enters village near Narasimhana': real photos switched off
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Encroachments removed from Karur-Coimbat'
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0906","first":"RN-706"}
-real photo step skipped for '41 beneficiaries get house-building perm': real photos switched off
-image match: True The photo shows beneficiaries receiving house-building permission orders across a table, with ceremonial shovels in the 
-images made: 1 for '41 beneficiaries get house-building perm'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-0906","first":"RN-707"}
+images made: 2 for 'Elephant enters village near Narasimhana'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-1305","first":"RN-709"}
+real photo step skipped for 'Wild elephant enters ration rice godown ': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Wild elephant enters ration rice godown '
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261212-1305","first":"RN-710"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/11/vetri-veedu-successful-home-scheme-minister-v-sampathkumar-hands-over-approval-orders-to-41-beneficiaries
-manual link added: https://www.hindutamil.in/amp/story/news/tamilnadu/plan-to-fill-non-teaching-posts-through-outsourcing-minister-viswanathan
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/removal-of-encroachment-on-coimbatore-road/4401327
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-karur/karur--survey-on-coimbatore-road/4401344
+manual link added: https://www.dailythanthi.com/news/tamilnadu/wild-elephant-enters-ration-rice-warehouse-and-damages-bags
+manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/12/an-elephant-entered-a-village-in-search-of-food-a-video-shows-it-stripping-banana-trees-and-skillfully-eating
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/12/an-elephant-e
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/wild-elephant-en
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-karu
-try (N) manual=True: https://www.hindutamil.in/amp/story/news/tamilnadu/plan-to-f
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
 candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
 filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
