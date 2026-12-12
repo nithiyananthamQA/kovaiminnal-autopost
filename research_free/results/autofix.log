@@ -1,6 +1,93 @@
-05:06:17 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-05:06:26 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-05:06:36 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-05:06:38 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-05:06:44 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
-05:07:04 0 held news to fix: []
+09:06:58 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+09:07:07 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+09:07:15 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+09:07:18 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+09:07:24 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
+09:07:42 1 held news to fix: ['RN-707']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 44 problems
+  stray Tamil sign 'ா' after 'ா' in «ே கோலாா்பட»
+  stray Tamil sign '்' after 'ா' in « கோலாா்பட்»
+  stray Tamil sign 'ா' after 'ோ' in «்பட்டோா் ந»
+  stray Tamil sign '்' after 'ா' in «பட்டோா் நல»
+  stray Tamil sign '்' after 'ா' in «மைச்சா் வே»
+  stray Tamil sign 'ா' after 'ா' in «த்குமாா் வ»
+  stray Tamil sign '்' after 'ா' in «்குமாா் வெ»
+  stray Tamil sign 'ா' after 'ா' in «ங்கினாா். »
+  stray Tamil sign '்' after 'ா' in «்கினாா். க»
+  stray Tamil sign 'ா' after 'ா' in «. கோலாா்பட»
+  stray Tamil sign '்' after 'ா' in « கோலாா்பட்»
+  stray Tamil sign '்' after 'ா' in «ட்சியா் பவ»
+  stray Tamil sign 'ா' after 'ா' in «ன்குமாா் க»
+  stray Tamil sign '்' after 'ா' in «்குமாா் க.»
+  stray Tamil sign '்' after 'ா' in «ப்பனவா் மற»
+  stray Tamil sign 'ா' after 'ா' in «்சி சாா் ஆ»
+  stray Tamil sign '்' after 'ா' in «சி சாா் ஆட»
+  stray Tamil sign '்' after 'ா' in «ட்சியா் இர»
+  stray Tamil sign '்' after 'ா' in «ித்தனா். அ»
+  stray Tamil sign '்' after 'ா' in «ச்சுவா் ஆக»
+  stray Tamil sign 'ா' after 'ா' in «ே கோலாா்பட»
+  stray Tamil sign '்' after 'ா' in « கோலாா்பட்»
+  stray Tamil sign 'ா' after 'ோ' in «்பட்டோா் ந»
+  stray Tamil sign '்' after 'ா' in «பட்டோா் நல»
+  stray Tamil sign '்' after 'ா' in «மைச்சா் வே»
+  stray Tamil sign 'ா' after 'ா' in «த்குமாா் வ»
+  stray Tamil sign '்' after 'ா' in «்குமாா் வெ»
+  stray Tamil sign 'ா' after 'ா' in «ங்கினாா்.
+»
+  stray Tamil sign '்' after 'ா' in «்கினாா்.
+📍»
+  stray Tamil sign 'ா' after 'ா' in «: கோலாா்பட»
+  stray Tamil sign '்' after 'ா' in « கோலாா்பட்»
+  stray Tamil sign '்' after 'ா' in «ட்சியா் பவ»
+  stray Tamil sign 'ா' after 'ா' in «ன்குமாா் க»
+  stray Tamil sign '்' after 'ா' in «்குமாா் க.»
+  stray Tamil sign '்' after 'ா' in «ப்பனவா், ப»
+  stray Tamil sign 'ா' after 'ா' in «்சி சாா் ஆ»
+  stray Tamil sign '்' after 'ா' in «சி சாா் ஆட»
+  stray Tamil sign '்' after 'ா' in «ட்சியா் இர»
+  stray Tamil sign 'ா' after 'ோ' in « ஆகியோா் ம»
+  stray Tamil sign '்' after 'ா' in «ஆகியோா் மு»
+  stray Tamil sign '்' after 'ா' in «ித்தனா்.
+
+»
+  stray Tamil sign 'ா' after 'ா' in «📍 கோலாா்பட»
+  stray Tamil sign '்' after 'ா' in « கோலாா்பட்»
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): ஆனைமலை ('கோவை மாவட்டம், பொள்ளாச்சி அருகே கோலாா்பட்டியில் வெற்றி வீடு '); ஆனைமலை ('மேலும், ஆனைமலை, பொள்ளாச்சி தெற்கு மற்றும் பொள்ளாச்சி வடக்கு ')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  stray Tamil sign '்' after 'ொ' in «டனி பொ்ணாண»
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (3s)
+proofread rejected (1 problems)
+  sentence 1 (one-line story) has 18 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+09:08:17 RN-707 FIXED - posts with the corrected text: பொள்ளாச்சி அருகே வெற்றி வீடு திட்டத்தில் 41 பேருக்கு அனுமதி ஆணை
