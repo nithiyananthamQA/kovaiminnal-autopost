@@ -1,6 +1,6 @@
-writing [N]: சென்னையை தொடர்ந்து கோவையிலும் குடிநீர் விநியோகத்தை குறைக்க ம
+writing [N]: கோயில் யானைகளுக்கான நலவாழ்வு முகாம் இன்று (டிச. 14) தொடக்கம்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -11,211 +11,141 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-writing [N]: பொள்ளாச்சி ரயில்வே ஸ்டேஷனில் போதை தடுப்பு பிரிவினர் ஆய்வு
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: யு.ஜி.டி. பணிகள் லேட் மாநகராட்சி புது ‘அப்டேட்’
+writing [N]: உதயநிதி உருவபொம்மையை தொங்க விட்டு போராட்டம்; மர்ம நபர்களை தே
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+writing [N]: பள்ளி மாணவர்கள் சிற்றுண்டியில் ஊழல்: கோவை மாநகராட்சி தணிக்கை
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok gemini/gemini-3-flash-preview (9s)
-attempt 1 gemini/gemini-3-flash-preview: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): வடவள்ளி ('இதையடுத்து சென்னை பாணியில் கோவையிலும் குடிநீர் விநியோகத்தில்'); கவுண்டம்பாளையம் ('இதையடுத்து சென்னை பாணியில் கோவையிலும் குடிநீர் விநியோகத்தில்'); 55 ('தினமும் சராசரியாக சிறுவாணியில் 55 எம்.எல்.டி., பில்லூர்-1 தி'); 1 ('தினமும் சராசரியாக சிறுவாணியில் 55 எம்.எல்.டி., பில்லூர்-1 தி'); 125 ('தினமும் சராசரியாக சிறுவாணியில் 55 எம்.எல்.டி., பில்லூர்-1 தி'); 2 ('தினமும் சராசரியாக சிறுவாணியில் 55 எம்.எல்.டி., பில்லூர்-1 தி')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
+  reel_script talks about the article instead of the news (குறிப்பிடப்படவில்லை) - if the article has no real news, return an empty reel_script
+  caption talks about the article instead of the news (குறிப்பிடப்படவில்லை) - if the article has no real news, return an empty reel_script
+  caption copies the article word for word (16 words in a row, 30% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): அன்னூர் ('கோவை மாவட்டம், மேட்டுப்பாளையத்தில் கோயில் யானைகளுக்கான நல வா')
+  known issue meta_article: script talks about the article instead of the news ('குறிப்பிடப்படவில்லை') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  caption copies the article word for word (18 words in a row, 31% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 278, ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 4401902 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 440190220261213015917 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 01 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati')
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+  reel_script has 73 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): கோவை ('சில தினங்களுக்கு முன், கோவை மாவட்டம், பொள்ளாச்சியில், காங்.,'); பொள்ளாச்சி ('சில தினங்களுக்கு முன், கோவை மாவட்டம், பொள்ளாச்சியில், காங்.,'); 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4402778 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 440277820261213210240 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 278, ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 4401902 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 440190220261213015917 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 01 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati')
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  reel_script talks about the article instead of the news (குறிப்பிடப்படவில்லை) - if the article has no real news, return an empty reel_script
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): அன்னூர் ('கோவை மாவட்டம், மேட்டுப்பாளையத்தில் கோயில் யானைகளுக்கான நல வா')
+  known issue meta_article: script talks about the article instead of the news ('குறிப்பிடப்படவில்லை') - rewrite so it does not happen again
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'வடவள்ளி' and the news itself, e.g. 'வடவள்ளி-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script has numbers without their meaning (10, 11); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  hl1 (the first headline on screen) must name the place 'கோவை மாநகராட்சி', e.g. 'கோவை மாநகராட்சி: ...' or 'கோவை மாநகராட்சி-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2,300 ('இதில், 2,300 கோடி ரூபாய் இழப்பு ஏற்பட்டதாக சுட்டிக்காட்டினர்')
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 278, ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 4401902 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 440190220261213015917 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati'); 01 ('{'title': 'இதையும் படிங்க', 'maincat': 'தர்மபுரி', 'maincati')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 89 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4402778 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 440277820261213210240 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script copies the article word for word (20 words in a row, 16% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-ok groq/qwen/qwen3.8-27b (2s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('12 வார்டுகளில் முழுமையாகவும், 5 வார்டுகளிலும் சில பகுதிகளிலு'); 5 ('12 வார்டுகளில் முழுமையாகவும், 5 வார்டுகளிலும் சில பகுதிகளிலு'); 17,196 ('17,196 ‘மேன் ஹோல்கள்’ அமைக்கப்பட்டுள்ளன.'); 318 ('சின்னவேடம்பட்டி, சரவணம்பட்டியில் ரூ.318 கோடியில் பாதாள சாக்க'); சரவணம்பட்டி ('சின்னவேடம்பட்டி, சரவணம்பட்டியில் ரூ.318 கோடியில் பாதாள சாக்க'); 202 ('‘202 கி.மீ., க்கு குழாய் பதித்து, 16,090 வீடுகளுக்கு இணைப்பு')
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  reel_script talks about the article instead of the news (குறிப்பிடப்படவில்லை) - if the article has no real news, return an empty reel_script
+  caption talks about the article instead of the news (குறிப்பிடப்படவில்லை) - if the article has no real news, return an empty reel_script
+  caption copies the article word for word (20 words in a row, 25% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): அன்னூர் ('கோவை மாவட்டம், மேட்டுப்பாளையத்தில் கோயில் யானைகளுக்கான நல வா')
+  known issue meta_article: script talks about the article instead of the news ('குறிப்பிடப்படவில்லை') - rewrite so it does not happen again
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 100 ('இதையடுத்து சென்னை பாணியில் கோவையிலும் குடிநீர் விநியோகத்தில்'); வடவள்ளி ('இதையடுத்து சென்னை பாணியில் கோவையிலும் குடிநீர் விநியோகத்தில்'); கவுண்டம்பாளையம் ('இதையடுத்து சென்னை பாணியில் கோவையிலும் குடிநீர் விநியோகத்தில்'); ஆழியாறு ('இதையடுத்து சென்னை பாணியில் கோவையிலும் குடிநீர் விநியோகத்தில்'); 55 ('தினமும் சராசரியாக சிறுவாணியில் 55 எம்.எல்.டி., பில்லூர்-1 தி'); 1 ('தினமும் சராசரியாக சிறுவாணியில் 55 எம்.எல்.டி., பில்லூர்-1 தி')
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has numbers without their meaning (10, 11); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  numbers not found in the article: 3382593
 ok anthropic/claude-haiku-5-5
 claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script writes ages as newspaper shorthand (பதித்து, 67,); say it as a news reader: '12 வயது மகன் ராஜா', 'கவுசிக் (14 வயது)' -> '14 வயதான கவுசிக்'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 287, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 40 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 24 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 1,345 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 1345 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 4401583 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4402778 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 440277820261213210240 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  reel_script has 98 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'கோவை மாநகராட்சி', e.g. 'கோவை மாநகராட்சி: ...' or 'கோவை மாநகராட்சி-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2,300 ('இதில், 2,300 கோடி ரூபாய் இழப்பு ஏற்பட்டதாக சுட்டிக்காட்டினர்')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 3 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
-ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7374, Requested 2461. Please try again in 13.7625s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Anti-drug squad checks Pollachi railway ': real photos switched off
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 177 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  reel_script copies the article word for word (17 words in a row, 15% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  caption copies the article word for word (23 words in a row, 26% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6772, Requested 2979. Please try again in 13.132499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-media storage failed - Cloudinary is used: media storage: HTTP 500
-image NOT made for 'Anti-drug squad checks Pollachi railway ': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261214-0507","first":"RN-738"}
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Coimbatore Corporation: Rs 33.82 lakh ir': real photos switched off
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+ok anthropic/claude-haiku-5-5
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image NOT made for 'Coimbatore Corporation: Rs 33.82 lakh ir': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261214-0905","first":"RN-743"}
 posting job started at once
-real photo step skipped for 'Underground drainage work delayed in Vad': real photos switched off
-writing [N]: படியிலிருந்து தவறி விழுந்த பெயிண்டா் பலி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free models unavailable: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  slide 1 line 1 longer than 60 characters
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The caption's 'Coimbatore painter dies after stair fall' English line and similar are fine, but the slide 'எப்படி?' line 'குடும்பத்தினர் மீட்டு அரசு மருத்துவக் கல்லூரி' drops the destination of the 'மருத்துவமனை' and is an incomplete, unclear sentence fragment in Tamil
-  The slide line 'விபத்துகளைத் தவிர்க்க படிகளில் கவனமாக இருங்கள்' is an invented safety advice not present in the article
-  The slide and caption describe the incident as 'விபத்து' (accident) and the category as 'விபத்து', while the article reports a fall after heavy drinking; the framing adds a claim not stated in the article
-  The reel_script states 'வீட்டுக்கு வந்ததாகக் கூறப்படுகிறது' and the fall cause is given, but the reel_script omits the detail that the fall happened while climbing stairs after the painter's work was finished, which is present; minor, but the 'எப்படி?' slide line 'இரவு மதுபோதையில் இருந்ததாகக் கூறப்படுகிறது' is attached to the wrong date sentence, mixing the 6th-date fact with the drinking claim in one line
-claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The caption's 'Coimbatore painter dies after stair fall' English line and similar are fine, but the slide 'எப்படி?' line 'குடும்பத்தினர் மீட்டு அரசு மருத்துவக் கல்லூரி' drops the destination of the 'மருத்துவமனை' and is an incomplete, unclear sentence fragment in Tamil
-  fact-check: The slide line 'விபத்துகளைத் தவிர்க்க படிகளில் கவனமாக இருங்கள்' is an invented safety advice not present in the article
-  fact-check: The slide and caption describe the incident as 'விபத்து' (accident) and the category as 'விபத்து', while the article reports a fall after heavy drinking; the framing adds a claim not stated in the article
-  fact-check: The reel_script states 'வீட்டுக்கு வந்ததாகக் கூறப்படுகிறது' and the fall cause is given, but the reel_script omits the detail that the fall happened while climbing stairs after the painter's work was finished, which is present; minor, but the 'எப்படி?' slide line 'இரவு மதுபோதையில் இருந்ததாகக் கூறப்படுகிறது' is attached to the wrong date sentence, mixing the 6th-date fact with the drinking claim in one line
-media storage failed - Cloudinary is used: media storage: HTTP 500
-image NOT made for 'Underground drainage work delayed in Vad': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261214-0507","first":"RN-739"}
-real photo step skipped for 'Coimbatore corporation plans to cut drin': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The article gives the victim's age as 57, which the draft includes correctly; no issue there, but the caption says 'நாள்: கடந்த 6ஆம் தேதி இரவு' which is fine. However, the reel_script and slides say the victim 'லாரன்ஸ்' was from Ammankulam area, consistent with article.
-  The caption and slides name the Ramanathapuram police correctly, but the caption's '📍' footer line is excluded from checks.
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The article gives the victim's age as 57, which the draft includes correctly; no issue there, but the caption says 'நாள்: கடந்த 6ஆம் தேதி இரவு' which is fine. However, the reel_script and slides say the victim 'லாரன்ஸ்' was from Ammankulam area, consistent with article.
-  fact-check: The caption and slides name the Ramanathapuram police correctly, but the caption's '📍' footer line is excluded from checks.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-media storage failed - Cloudinary is used: media storage: HTTP 500
-image NOT made for 'Coimbatore corporation plans to cut drin': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261214-0507","first":"RN-740"}
-real photo step skipped for 'Painter dies after falling from staircas': real photos switched off
-writing [N]: ஆன்லைன் மூலம் 3 பேரிடம் ரூ.8.08 லட்சம் மோசடி
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free models unavailable: no free model answered: None
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  numbers not found in the article: 149985, 239622, 418758
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('யாருக்கும் அந்த எண்களை அவா் தெரிவிக்காத நிலையிலும், மா்ம நபா'); 49 ('யாருக்கும் அந்த எண்களை அவா் தெரிவிக்காத நிலையிலும், மா்ம நபா'); 985 ('யாருக்கும் அந்த எண்களை அவா் தெரிவிக்காத நிலையிலும், மா்ம நபா')
-media storage failed - Cloudinary is used: media storage: HTTP 500
-image NOT made for 'Painter dies after falling from staircas': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261214-0508","first":"RN-741"}
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'மேட்டுப்பாளையம்' and the news itself, e.g. 'மேட்டுப்பாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
-  numbers not found in the article: 149985, 239622, 418758
-  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 1 ('யாருக்கும் அந்த எண்களை அவா் தெரிவிக்காத நிலையிலும், மா்ம நபா'); 49 ('யாருக்கும் அந்த எண்களை அவா் தெரிவிக்காத நிலையிலும், மா்ம நபா'); 985 ('யாருக்கும் அந்த எண்களை அவா் தெரிவிக்காத நிலையிலும், மா்ம நபா'); 2 ('2 லட்சத்து 39 ஆயிரத்து 622 எடுக்கப்பட்டதாம்.'); 39 ('2 லட்சத்து 39 ஆயிரத்து 622 எடுக்கப்பட்டதாம்.'); 622 ('2 லட்சத்து 39 ஆயிரத்து 622 எடுக்கப்பட்டதாம்.')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Online fraud in Mettupalayam, Pollachi a': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-media storage failed - Cloudinary is used: media storage: HTTP 500
-image NOT made for 'Online fraud in Mettupalayam, Pollachi a': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261214-0508","first":"RN-742"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261214-0905","first":"RN-744"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/13/ஆன்லைன்-மூலம்-3-பேரிடம்-ரூ808-லட்சம்-மோசடி
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/13/படியிலிருந்து-தவறி-விழுந்த-பெயிண்டா்-பலி
-manual link added: https://www.dailythanthi.com/news/tamilnadu/following-chennai-the-corporation-is-planning-to-reduce-the-supply-of-drinking-water-in-coimbatore-too
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/anti-drug-squad-conducts-inspection-at-pollachi-railway-station/4402570
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/ugt-works-late-corporation-new-update/4402693
-candidate filter: collected=5
-to write: 5 Coimbatore district candidates (max 5 stories)
-round: top 5 of 5 candidates
-candidates waiting: 5 Coimbatore; time left 79 min
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/protest-by-hanging-udhayanidhis-effigy-police-on-the-lookout-for-mysterious-persons/4402991
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/school-students-snack-scam--bagir-in-coimbatore-civic-body-s-audit/4402766
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/13/welfare-camp-for-temple-elephants-begins-today-dec-14
+candidate filter: collected=3
+to write: 3 Coimbatore district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/following-chenna
-auto image failed for 'Anti-drug squad checks Pollachi railway ': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload -> posting job retries
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 1})
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/protest-by-ha
+NOT filed (N) உதயநிதி உருவபொம்மையை தொங்க விட்டு போராட்டம்; மர்ம : not Coimbatore district news (the story's first lines name another place and no Coimbatore place)
+auto image failed for 'Coimbatore Corporation: Rs 33.82 lakh ir': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> posting job retries
+auto images: 0 of 1 stories ({})
 posting job started at once
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-auto image failed for 'Underground drainage work delayed in Vad': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload -> posting job retries
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
-auto image failed for 'Coimbatore corporation plans to cut drin': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload -> posting job retries
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 3})
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
-auto image failed for 'Painter dies after falling from staircas': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload -> posting job retries
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto image failed for 'Online fraud in Mettupalayam, Pollachi a': 401 Client Error: Unauthorized for url: https://api.cloudinary.com/v1_1/p8uobuz8/image/upload -> posting job retries
-auto images: 0 of 1 stories ({'black-forest-labs/flux-1-schnell': 5})
-candidate loop ended: left 0, tried={'N': 5}, done={'N': 5}, time left 76 min
-filed: 5 Coimbatore district stories (target 5), reels only
+auto images: 0 of 1 stories ({})
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":5,"updated":0} 
-stories: 5
+All News sheet: {"ok":true,"added":3,"updated":0} 
+stories: 2
