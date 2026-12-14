@@ -14,42 +14,100 @@
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
   "NOT filed (N) போதை பொருள் தடுப்பு மன்றம் இணைய தள செயலி துவக்கம்: all free models failed: no usable answer from the models",
-  "NOT filed (N) உருவபொம்மைகளை தொங்க விடுவோர் மீது நடவடிக்கை: போலீஸ: all free models failed: no usable answer from the models",
   "NOT filed (N) கர்ப்பிணி இறப்பு விகிதம் குறைப்பு கோவை மாநகராட்சி : all free models failed: no usable answer from the models",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 0}, time left 79 min",
-  "filed: 0 Coimbatore district stories (target 3), reels only",
+  "auto image failed for 'DMK files complaint with Coimbatore Poli': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {\"type\":\"about:blank\",\"title\":\"Gone\" -> posting job retries",
+  "auto images: 0 of 1 stories ({})",
+  "posting job started at once",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 1}, time left 78 min",
+  "filed: 1 Coimbatore district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
-  "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
+  "All News sheet: {\"ok\":true,\"added\":0,\"updated\":3}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.6-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
+  "dead for this round: gemini/gemini-3.5-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok gemini/gemini-3-flash-preview (24s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6"
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b"
  ],
- "stories": []
+ "stories": [
+  {
+   "tamil_headline": "கோவையில் உருவபொம்மை விவகாரம்: கமிஷனரிடம் தி.மு.க. புகார் மனு",
+   "english_headline": "DMK files complaint with Coimbatore Police Commissioner over effigies hung on Gandhipuram flyover",
+   "category": "Crime & Safety",
+   "location": "Gandhipuram flyover, Coimbatore city, Coimbatore district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Kovai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசியல் பரபரப்பு",
+    "loc": "காந்திபுரம், கோவை",
+    "hl1": "கோவையில் உருவபொம்மை விவகாரம்",
+    "hl2": "கமிஷனரிடம் தி.மு.க. புகார்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "காந்திபுரம் மேம்பாலத்தில் <b>ஸ்டாலின்</b> உருவபொம்மை",
+       "நேற்று அதிகாலை இளைஞர் காங்கிரஸ் பிரிவினர் இதனைச் செய்தனர்",
+       "உருவபொம்மையில் கண்டன வாசகங்களும் ஒட்டப்பட்டிருந்தன"
+      ]
+     },
+     {
+      "title": "புகார் மனு",
+      "lines": [
+       "தி.மு.க. மாநகர பொறுப்பாளர் <b>துரை செந்தமிழ்செல்வன்</b> புகார்",
+       "மாநகர காவல் ஆணையர் அலுவலகத்தில் மனு அளிக்கப்பட்டது",
+       "சம்பந்தப்பட்டவர்கள் மீது நடவடிக்கை எடுக்க வலியுறுத்தல்"
+      ]
+     },
+     {
+      "title": "பின்னணி என்ன?",
+      "lines": [
+       "காங்கிரஸ் அலுவலக முற்றுகைக்காக <b>12 தி.மு.க.வினர்</b> மீது வழக்கு",
+       "தி.மு.க. - காங்கிரஸ் இடையே மோதல் போக்கு",
+       "போலீசார் உரிய விசாரணை நடத்த தி.மு.க. கோரிக்கை"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கோவையில் உருவபொம்மைகளைத் தொங்கவிட்டவர்கள் மீது நடவடிக்கை எடுக்கக் கோரி தி மு க வினர் புகார் அளித்துள்ளனர். கோவை காந்திபுரம் மேம்பாலத்தில் நேற்று அதிகாலை தி மு க தலைவர் ஸ்டாலினின் உருவபொம்மை தொங்கவிடப்பட்டது. அதில் முதலமைச்சர் ஸ்டாலின் மற்றும் அமைச்சர் உதயநிதி ஆகியோரின் படங்கள் ஒட்டப்பட்டிருந்தன. மேலும் தி மு க சோல்டு அவுட் மற்றும் சங்கி தி மு க எட்டப்பர்கள் போன்ற வாசகங்களும் எழுதப்பட்டிருந்தன. இந்தச் செயலால் அந்தப் பகுதியில் பெரும் பரபரப்பு ஏற்பட்டது. இது தொடர்பாக தி மு க மாநகர மாவட்ட பொறுப்பாளர் துரை செந்தமிழ்செல்வன் மாநகர காவல் ஆணையர் அலுவலகத்தில் புகார் மனு அளித்தார். இரவில் இத்தகைய செயல்களில் ஈடுபடுபவர்கள் யார் என்பதைப் போலீசார் கண்டறிய வேண்டும் என்று அவர் வலியுறுத்தினார். முன்னதாக கோவை மாவட்ட காங்கிரஸ் அலுவலகத்தை முற்றுகையிட்டதற்காக தி மு க வினர் 12 பேர் மீது போலீசார் வழக்குப்பதிவு செய்துள்ளனர். அரசியல் மோதல் போக்கைத் தடுக்க உரிய நடவடிக்கை எடுக்க வேண்டும் என்று மனுவில் கோரப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தைப் பின்தொடருங்கள்.",
+   "caption": "🚨 கோவையில் உருவபொம்மை விவகாரம்: கமிஷனரிடம் தி.மு.க. புகார் மனு\n\n📰 முழு விவரம்:\nகோவையில் தி.மு.க. மற்றும் காங்கிரஸ் கட்சியினர் இடையே மோதல் போக்கு ஏற்பட்டுள்ளது. நேற்று அதிகாலை கோவை காந்திபுரம் மேம்பாலத்தில் தி.மு.க. தலைவர் ஸ்டாலினின் உருவபொம்மையை இளைஞர் காங்கிரஸ் பிரிவினர் தொங்கவிட்டனர். அதில் முதலமைச்சர் ஸ்டாலின் மற்றும் அமைச்சர் உதயநிதி ஆகியோரைத் தலைகீழாகப் பிடித்துள்ளது போன்ற படங்கள் ஒட்டப்பட்டிருந்தன. மேலும் சில கண்டன வாசகங்களும் எழுதப்பட்டிருந்தன. இது தொடர்பாக தி.மு.க. மாநகர மாவட்ட பொறுப்பாளர் துரை செந்தமிழ்செல்வன் மாநகர காவல் ஆணையரிடம் புகார் அளித்துள்ளார். இரவில் இத்தகைய செயல்களில் ஈடுபடுபவர்கள் யார் என்பதைப் போலீசார் கண்டறிய வேண்டும் என்று அவர் வலியுறுத்தினார். முன்னதாக காங்கிரஸ் அலுவலகத்தை முற்றுகையிட்ட தி.மு.க.வினர் 12 பேர் மீது வழக்குப்பதிவு செய்யப்பட்டுள்ளது குறிப்பிடத்தக்கது.\n\n📍 இடம்: காந்திபுரம் மேம்பாலம், கோவை\n🗓️ நாள்: 14 டிசம்பர் 2026\n👮 நடவடிக்கை: மாநகர காவல் ஆணையரிடம் புகார் மனு அளிப்பு\n\nDMK files complaint with Coimbatore Police Commissioner over effigies | Coimbatore news\n📍 Gandhipuram, Coimbatore | 15 December 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Gandhipuram #DMK #CoimbatoreNews",
+   "prompts": "A wide shot of the Gandhipuram flyover in Coimbatore city during the early morning hours, street lights still glowing, a few two-wheelers passing by, a symbolic representation of a police patrol vehicle with blue and red lights parked nearby, the urban architecture of Coimbatore with commercial buildings in the background, hazy morning atmosphere, realistic Tamil Nadu city setting. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA medium shot of the Coimbatore City Police Commissioner's office entrance, a group of people in white shirts standing near the gate, one person holding a paper folder representing a complaint petition, a police officer in khaki uniform standing at the entrance, morning sunlight filtering through trees, professional and realistic news style. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/action-against-those-who-hang-effigies-dmk-petition-to-police-commissioner/4403682",
+   "published": "2026-12-14T20:52:28+05:30",
+   "verification": "DRAFT (gemini/gemini-3-flash-preview) - NOT CLEAN, held from posting - problems: reel_script must end with exactly: மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.; sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
+   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 2 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "auto_images": true
+  }
+ ]
 }
