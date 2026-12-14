@@ -10317,3 +10317,122 @@ filed: 0 Coimbatore district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":0,"updated":1} 
 stories: 0
+writing [N]: கோவையில் நாளை 15.12.26 இங்கெல்லாம் மின்தடை ஏற்படும் - The Co
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (13s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ'); 26 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (17s)
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (14s)
+attempt 3 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ'); 26 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (13s)
+attempt 4 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (12s)
+attempt 5 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ'); 26 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (14s)
+attempt 6 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 26 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ'); 26 ('கோவையில் நாளை 15.12.26 இங்கெல்லாம் மின்தடை ஏற்படும் - The Co')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ'); 26 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ'); 12 ('கோவையில் நாளை 15.12.26 இங்கெல்லாம் மின்தடை ஏற்படும் - The Co'); 26 ('கோவையில் நாளை 15.12.26 இங்கெல்லாம் மின்தடை ஏற்படும் - The Co')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/openai/gpt-oss-120b (4s)
+factcheck by groq/openai/gpt-oss-120b: 4 problems
+  Reel script omits many areas of Pappanayakkanpalyam substation listed in article (e.g., Ganesh Nagar, Kamadhenu Nagar, Nav India Road, etc.)
+  Reel script omits several areas of Kuppepalyam substation listed in article (e.g., Chennai Veerambalam, Pugalur (part), Kadhavukarai, Mondikali Pudhur, Rangappakavundan Pudhur)
+  Reel script omits the Koṇavāykkālpālyam area of Bothanur substation that is mentioned in the article
+  Slides_spec third slide lists only a few localities, missing many locations detailed in the article for each substation
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Reel script omits many areas of Pappanayakkanpalyam substation listed in article (e.g., Ganesh Nagar, Kamadhenu Nagar, Nav India Road, etc.)
+  fact-check: Reel script omits several areas of Kuppepalyam substation listed in article (e.g., Chennai Veerambalam, Pugalur (part), Kadhavukarai, Mondikali Pudhur, Rangappakavundan Pudhur)
+  fact-check: Reel script omits the Koṇavāykkālpālyam area of Bothanur substation that is mentioned in the article
+  fact-check: Slides_spec third slide lists only a few localities, missing many locations detailed in the article for each substation
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+ok groq/qwen/qwen3.8-27b (6s)
+proofread rejected (2 problems)
+  slide 3 title longer than 18 characters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ'); 26 ('மாதாந்திர பராமரிப்பு பணிகளுக்காக நாளை (15.12.26/செவ்வாய்) கோ'); 12 ('கோவையில் நாளை 15.12.26 இங்கெல்லாம் மின்தடை ஏற்படும் - The Co'); 26 ('கோவையில் நாளை 15.12.26 இங்கெல்லாம் மின்தடை ஏற்படும் - The Co')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Power cut tomorrow (15 Dec) in three Coi': real photos switched off
+imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
+
+image NOT made for 'Power cut tomorrow (15 Dec) in three Coi': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
+bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261214-1556","first":"RN-749"}
+posting job started at once
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://covaimail.com/power-shutdown-scheduled-to-take-place-in-coimbatore-on-15th-of-december-2026
+candidate filter: collected=1
+to write: 1 Coimbatore district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Coimbatore; time left 39 min
+try (N) manual=True: https://covaimail.com/power-shutdown-scheduled-to-take-place
+auto image failed for 'Power cut tomorrow (15 Dec) in three Coi': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> posting job retries
+auto images: 0 of 1 stories ({})
+posting job started at once
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 1}, time left 36 min
+filed: 1 Coimbatore district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":1} 
+stories: 1
