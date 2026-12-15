@@ -1,6 +1,14 @@
-writing [N]: வானிலை முன்னறிவிப்பு: வட உள் தமிழகத்தில் நாளை பனிமூட்டம் நில
+writing [N]: மேம்பாலச் சுவரில் அவதூறு வாசகம்: காங்கிரஸ் நிா்வாகிகள் 3 போ
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: கல்வி வளா்ச்சிக்காக 5 அம்ச ஒத்துழைப்பு செயல் திட்டம்: அரசுக்
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -16,15 +24,11 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-writing [N]: மயங்கி கிடந்த பெண் போலீசார் விசாரணை
-writing [N]: மேட்டுப்பாளையம்  - பர்லியார் சாலையில் போக்குவரத்து கட்டுப்பா
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+writing [N]: மாற்றுத்திறன் மாணவர்களுக்கு இன்று மருத்துவ மதிப்பீட்டு முகாம
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (6s)
+ok groq/openai/gpt-oss-120b (7s)
 attempt 1 groq/openai/gpt-oss-120b: 3 problems
   missing key: reel_script
   missing key: caption
@@ -32,127 +36,253 @@ attempt 1 groq/openai/gpt-oss-120b: 3 problems
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok gemini/gemini-3.5-flash (11s)
+attempt 1 gemini/gemini-3.5-flash: 2 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): பெரியநாயக்கன்பாளையம் ('இதுகுறித்து கோவை ராமலிங்கம் காலனியைச் சோ்ந்த சிவக்குமாா் (5')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  reel_script has 87 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  slides_spec.loc 'கோயம்புத்தூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15 ('இதன்காரணமாக, திருநெல்வேலி மாவட்டத்தில் ஓரிரு இடங்களில் செவ்வ'); 6 ('.“ஆர்ஆர்ஆர் படத்தைவிட 6 மடங்கு பிரம்மாண்டம்” - ‘வாரணாசி’ பற்')
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4403561 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 14 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 12 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 19 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 46 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 600 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu')
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+ok groq/qwen/qwen3.8-27b (4s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
 ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 37 problems
+  caption copies the article word for word (29 words in a row, 33% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  hl1 (the first headline on screen) must name the place 'தமிழ்நாடு', e.g. 'தமிழ்நாடு: ...' or 'தமிழ்நாடு-இல் ...' - viewers share news of their own area
+  stray Tamil sign '்' after 'ா' in «வி வளா்ச்ச»
+  stray Tamil sign '்' after 'ா' in «வியாளா் இ.»
+  stray Tamil sign '்' after 'ா' in «வி வளா்ச்ச»
+  stray Tamil sign '்' after 'ா' in «வியாளா் இ.»
+  stray Tamil sign 'ா' after 'ா' in «துள்ளாா். »
+  stray Tamil sign '்' after 'ா' in «ுள்ளாா். ம»
+  stray Tamil sign '்' after 'ா' in «ி தொடா்பாக»
+  stray Tamil sign '்' after 'ா' in «க தொடா்ந்த»
+  stray Tamil sign '்' after 'ா' in « மாணவா்கள்»
+  stray Tamil sign '்' after 'ா' in «று அவா் கவ»
+  stray Tamil sign 'ா' after 'ா' in «துள்ளாா். »
+  stray Tamil sign '்' after 'ா' in «ுள்ளாா். த»
+  stray Tamil sign '்' after 'ா' in «, ஜவஹா் நவ»
+  stray Tamil sign '்' after 'ா' in «வி வளா்ச்ச»
+  stray Tamil sign '்' after 'ா' in «று அவா் கு»
+  stray Tamil sign 'ா' after 'ா' in «டுள்ளாா். »
+  stray Tamil sign '்' after 'ா' in «ுள்ளாா். ப»
+  stray Tamil sign '்' after 'ா' in «வி வளா்ச்ச»
+  stray Tamil sign '்' after 'ா' in «வி வளா்ச்ச»
+  stray Tamil sign '்' after 'ா' in «வியாளா் இ.»
+  stray Tamil sign 'ா' after 'ா' in «துள்ளாா்.
+»
+  stray Tamil sign '்' after 'ா' in «ுள்ளாா்.
+ம»
+  stray Tamil sign '்' after 'ா' in «ி தொடா்பாக»
+  stray Tamil sign '்' after 'ா' in «க தொடா்ந்த»
+  stray Tamil sign '்' after 'ா' in « மாணவா்கள்»
+  stray Tamil sign '்' after 'ா' in «று அவா் கவ»
+  stray Tamil sign 'ா' after 'ா' in «துள்ளாா்.
+»
+  stray Tamil sign '்' after 'ா' in «ுள்ளாா்.
+த»
+  stray Tamil sign '்' after 'ா' in «, ஜவஹா் நவ»
+  stray Tamil sign '்' after 'ா' in «வி வளா்ச்ச»
+  stray Tamil sign '்' after 'ா' in «ம் அவா் கு»
+  stray Tamil sign 'ா' after 'ா' in «டுள்ளாா்.
+»
+  stray Tamil sign '்' after 'ா' in «ுள்ளாா்.
+
+»
+  stray Tamil sign '்' after 'ா' in «், உயா் கல»
+  stray Tamil sign '்' after 'ா' in «வி வளா்ச்ச»
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4403561 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 14 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 12 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 19 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 46 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 600 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 4403561 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 14 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 12 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 19 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 46 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu'); 600 ('16 ல் மருத்து மதிப்பீட்டு முகாம்', 'slug': '/news/tamil-nadu')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+attempt 2 groq/qwen/qwen3.8-27b: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'தமிழ்நாடு', e.g. 'தமிழ்நாடு: ...' or 'தமிழ்நாடு-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5923, Requested 2188. Please try again in 832.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Medical assessment camp for children wit': real photos switched off
+ok groq/qwen/qwen3.8-27b (3s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 2 problems
-  The article says the landslide was on 23 Oct (அக். 23) but the draft's reel_script and slides_spec say 'அக்டோபர் 23ஆம் தேதி' / 'அக். 23' — month is consistent, so no issue there; however the slide 'அக். 23 நிலச்சரிவுக்குப் பின் 60 நாட்கள்' is a fine paraphrase.
-  Slides_spec line 'குன்னூர்-மேட்டுப்பாளையம் சாலையில் கட்டுப்பாடுகள் <b>16' is an unclosed/garbled line that does not form a clear Tamil sentence (the date '16' is cut off and has no month, missing the 'டிச.' reference).
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  fact-check: The article says the landslide was on 23 Oct (அக். 23) but the draft's reel_script and slides_spec say 'அக்டோபர் 23ஆம் தேதி' / 'அக். 23' — month is consistent, so no issue there; however the slide 'அக். 23 நிலச்சரிவுக்குப் பின் 60 நாட்கள்' is a fine paraphrase.
-  fact-check: Slides_spec line 'குன்னூர்-மேட்டுப்பாளையம் சாலையில் கட்டுப்பாடுகள் <b>16' is an unclosed/garbled line that does not form a clear Tamil sentence (the date '16' is cut off and has no month, missing the 'டிச.' reference).
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  reel_script and caption say 'ராமலிங்கம் காலனி மக்கள் சிவக்குமார்' – the article says he is from Ramalingam Colony, but 'மக்கள்' (people) is an added/awkward phrasing; minor wording issue but the article describes him as 'சோ்ந்த சிவக்குமாா்', so the phrase is not faithful
+  The reel_script and caption say the three were 'Congress executives' (காங்கிரஸ் நிர்வாகிகள்) for all three; the article says Sudhanraj and Gautham are of Periyanaickenpalayam Youth Congress and Vincent is an executive of Pulliyakulam – the reel and caption attribute the Youth Congress affiliation to all three names in a merged way, which is a mixing of facts
+  The reel_script and slides say 'பெரியநாயக்கன்பாளையம் இளைஞர் காங்கிரஸ் நிர்வாகிகள் சுதன்ராஜ், கௌதம் மற்றும் புலியகுளத்தைச் சேர்ந்த வின்சென்ட்' – the place affiliation of Vincent (Pulliyakulam) is grouped under the Periyanaickenpalayam Youth Congress phrase, conflating two different facts into one sentence
+  The reel_script states the complaint was filed by Sivakumar but omits that the complainant's age/detail is fine; however the 'வடகோவை மேம்பாலத்தில் அவதூறு எழுத்து' headline and slides say the case covers 'Congress executives' while the article only says 'இளைஞா் காங்கிரஸ் நிா்வாகிகள்' – acceptable
+  The slide text 'சிவப்பு வண்ண பெயிண்ட் பயன்படுத்தி வாசகங்கள்' is an unclear fragment, lacking a verb, making the sentence hard to understand in Tamil
+  The caption's 'ℹ️ மக்கள் கவனத்திற்கு: பொதுச் சொத்தை சேதப்படுத்தாதீர்கள்' is an added public-advice claim not in the article
+proofread rejected (6 problems)
+  fact-check: reel_script and caption say 'ராமலிங்கம் காலனி மக்கள் சிவக்குமார்' – the article says he is from Ramalingam Colony, but 'மக்கள்' (people) is an added/awkward phrasing; minor wording issue but the article describes him as 'சோ்ந்த சிவக்குமாா்', so the phrase is not faithful
+  fact-check: The reel_script and caption say the three were 'Congress executives' (காங்கிரஸ் நிர்வாகிகள்) for all three; the article says Sudhanraj and Gautham are of Periyanaickenpalayam Youth Congress and Vincent is an executive of Pulliyakulam – the reel and caption attribute the Youth Congress affiliation to all three names in a merged way, which is a mixing of facts
+  fact-check: The reel_script and slides say 'பெரியநாயக்கன்பாளையம் இளைஞர் காங்கிரஸ் நிர்வாகிகள் சுதன்ராஜ், கௌதம் மற்றும் புலியகுளத்தைச் சேர்ந்த வின்சென்ட்' – the place affiliation of Vincent (Pulliyakulam) is grouped under the Periyanaickenpalayam Youth Congress phrase, conflating two different facts into one sentence
+  fact-check: The reel_script states the complaint was filed by Sivakumar but omits that the complainant's age/detail is fine; however the 'வடகோவை மேம்பாலத்தில் அவதூறு எழுத்து' headline and slides say the case covers 'Congress executives' while the article only says 'இளைஞா் காங்கிரஸ் நிா்வாகிகள்' – acceptable
+  fact-check: The slide text 'சிவப்பு வண்ண பெயிண்ட் பயன்படுத்தி வாசகங்கள்' is an unclear fragment, lacking a verb, making the sentence hard to understand in Tamil
+  fact-check: The caption's 'ℹ️ மக்கள் கவனத்திற்கு: பொதுச் சொத்தை சேதப்படுத்தாதீர்கள்' is an added public-advice claim not in the article
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7494, Requested 2039. Please try again in 11.497499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Medical assessment camp for children wit'
 ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 77 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  slides_spec.loc 'கோயம்புத்தூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 14 ('திங்கள்கிழமை (டிச.14) பூமத்திய ரேகையை ஒட்டிய மேற்கு இந்தியப்'); 15,16 ('சென்னை மற்றும் புறநகர் பகுதிகளில் செவ்வாய்க்கிழமை, புதன்கிழம'); 6 ('.“ஆர்ஆர்ஆர் படத்தைவிட 6 மடங்கு பிரம்மாண்டம்” - ‘வாரணாசி’ பற்')
+ok anthropic/claude-haiku-5-5
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-0504","first":"RN-770"}
+posting job started at once
+real photo step skipped for '5-point cooperation plan for education d': real photos switched off
+writing [N]: குன்னூா் - மேட்டுப்பாளையம் தேசிய நெடுஞ்சாலையில் ஒற்றை யானை ந
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for '5-point cooperation plan for education d'
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
   sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-0504","first":"RN-771"}
+real photo step skipped for 'Defamatory writing on Vadakova flyover w': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 ok anthropic/claude-haiku-5-5
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  hl1 (the first headline on screen) must name the place 'மேட்டுப்பாளையம்', e.g. 'மேட்டுப்பாளையம்: ...' or 'மேட்டுப்பாளையம்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  reel_script has 87 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption copies the article word for word (16 words in a row, 20% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-  slides_spec.loc 'கோயம்புத்தூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 15,16 ('சென்னை மற்றும் புறநகர் பகுதிகளில் செவ்வாய்க்கிழமை, புதன்கிழம'); 6 ('.“ஆர்ஆர்ஆர் படத்தைவிட 6 மடங்கு பிரம்மாண்டம்” - ‘வாரணாசி’ பற்')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Defamatory writing on Vadakova flyover w'
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 4 problems
-  The victim is identified by her area of residence (Palladam Kalivelampatti) and exact age (38) in the reel_script, slides_spec and caption; the article does give these, but since the case involves a possible sexual assault (பாலியல் பலாத்காரம்) the victim's identifying details such as age and locality should not be published, and under the rules only the role (பாதிக்கப்பட்டவர்) may be used.
-  The caption contains an invented date '(டிசம்பர் 15)' in the 🗓️ நாள் line; the article gives no date, only 'நேற்று காலை', and the posting-date rule covers only the footer line, not this claim.
-  The caption contains an English line 'Palladam woman found unconscious with injuries, police probe | Coimbatore news' which is not part of the Tamil text and is not a permitted footer element.
-  The caption's 🗓️ நாள் line is also the only place giving the date claim, and the 'நடவடிக்கை' line claims police action ('போலீசார் தீவிர விசாரணை') as the main action, which is consistent with the article, so only the date and English line are issues.
+  slides_spec line 'அதிக வெயிலால் உணவு, தண்ணீர் தேடி யானைகள் சாலையோர' is an incomplete/ungrammatical sentence with no clear meaning (cut off mid-thought)
+  slides_spec line 'இதற்காக வனத் துறையினர் நடவடிக்கை எடுக்க வேண்டும் என' is an incomplete sentence (cut off, no clear meaning)
+  slides_spec line 'கூட்டத்தில் இருந்து பிரிந்த ஒற்றை யானை இது' is placed under 'ஏன் யானை வந்தது?' (why the elephant came), mixing the cause with a separate fact about the elephant being separated from its herd
+  reel_script and caption say the elephant walked on the road near Nandagopal bridge, which the article supports, but the slides_spec 'loc' and slide-1 line merge place and event in a way that mixes facts; more importantly the article says the herd-separated elephant reason and the food/water search reason are separate causes, while the draft presents them as one combined cause
 claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
-  fact-check: The victim is identified by her area of residence (Palladam Kalivelampatti) and exact age (38) in the reel_script, slides_spec and caption; the article does give these, but since the case involves a possible sexual assault (பாலியல் பலாத்காரம்) the victim's identifying details such as age and locality should not be published, and under the rules only the role (பாதிக்கப்பட்டவர்) may be used.
-  fact-check: The caption contains an invented date '(டிசம்பர் 15)' in the 🗓️ நாள் line; the article gives no date, only 'நேற்று காலை', and the posting-date rule covers only the footer line, not this claim.
-  fact-check: The caption contains an English line 'Palladam woman found unconscious with injuries, police probe | Coimbatore news' which is not part of the Tamil text and is not a permitted footer element.
-  fact-check: The caption's 🗓️ நாள் line is also the only place giving the date claim, and the 'நடவடிக்கை' line claims police action ('போலீசார் தீவிர விசாரணை') as the main action, which is consistent with the article, so only the date and English line are issues.
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Light fog expected in the early morning ': real photos switched off
-imagegen: cloudflare black-forest-labs/flux-1-schnell 429: {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like 
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 38 ('விசாரணையில் பல்லடம் காளிவேலம்பட்டியை சேர்ந்த 38 வயது பெண் என')
+  fact-check: slides_spec line 'அதிக வெயிலால் உணவு, தண்ணீர் தேடி யானைகள் சாலையோர' is an incomplete/ungrammatical sentence with no clear meaning (cut off mid-thought)
+  fact-check: slides_spec line 'இதற்காக வனத் துறையினர் நடவடிக்கை எடுக்க வேண்டும் என' is an incomplete sentence (cut off, no clear meaning)
+  fact-check: slides_spec line 'கூட்டத்தில் இருந்து பிரிந்த ஒற்றை யானை இது' is placed under 'ஏன் யானை வந்தது?' (why the elephant came), mixing the cause with a separate fact about the elephant being separated from its herd
+  fact-check: reel_script and caption say the elephant walked on the road near Nandagopal bridge, which the article supports, but the slides_spec 'loc' and slide-1 line merge place and event in a way that mixes facts; more importantly the article says the herd-separated elephant reason and the food/water search reason are separate causes, while the draft presents them as one combined cause
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-0504","first":"RN-772"}
+writing [N]: உயா்கல்வி பயிலும், சேரும் மாணவா்களுக்கு 18, 22-ஆம் தேதிகளில்
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-imagegen: black-forest-labs/flux.1-schnell 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+free models unavailable: no free model answered: None
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  reel_script copies the article word for word (15 words in a row, 15% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+claude rewrite 3 anthropic/claude-haiku-5-5: 14 problems
+  stray Tamil sign 'ா' after 'ூ' in «குன்னூா்-ம»
+  stray Tamil sign '்' after 'ா' in «ுன்னூா்-மே»
+  stray Tamil sign 'ா' after 'ூ' in «குன்னூா்-ம»
+  stray Tamil sign '்' after 'ா' in «ுன்னூா்-மே»
+  stray Tamil sign 'ா' after 'ூ' in «குன்னூா் ம»
+  stray Tamil sign '்' after 'ா' in «ுன்னூா் மல»
+  stray Tamil sign 'ா' after 'ூ' in «குன்னூா்-ம»
+  stray Tamil sign '்' after 'ா' in «ுன்னூா்-மே»
+  stray Tamil sign 'ா' after 'ூ' in «குன்னூா்-ம»
+  stray Tamil sign '்' after 'ா' in «ுன்னூா்-மே»
+  stray Tamil sign 'ா' after 'ூ' in «குன்னூா் ம»
+  stray Tamil sign '்' after 'ா' in «ுன்னூா் மல»
+  stray Tamil sign 'ா' after 'ூ' in «குன்னூா்-ம»
+  stray Tamil sign '்' after 'ா' in «ுன்னூா்-மே»
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 proofread skipped: no free model answered: None
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
 ok anthropic/claude-haiku-5-5
-imagegen: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T00:00:00Z and is no longer available."}
-
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script copies the article word for word (19 words in a row, 23% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
 ok anthropic/claude-haiku-5-5
-image NOT made for 'Light fog expected in the early morning ': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone","status":410,"detail":"This endpoint has reached its end of life on 2026-12-06T
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261216-0105","first":"RN-767"}
-posting job started at once
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261216-0105","first":"RN-768"}
-bridge: 200 {"ok":true,"added":1,"auto_queued":0,"emailed":0,"reoffered":0,"batch":"B20261216-0105","first":"RN-769"}
+real photo step skipped for 'Lone wild elephant on Coonoor-Mettupalay': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Lone wild elephant on Coonoor-Mettupalay'
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-0505","first":"RN-773"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'கொங்குநாடு கல்லூரி', e.g. 'கொங்குநாடு கல்லூரி: ...' or 'கொங்குநாடு கல்லூரி-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Education loan camps for higher-study st': real photos switched off
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Education loan camps for higher-study st'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-0505","first":"RN-774"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/woman-detained-by-police-for-questioning/4404669
-manual link added: https://www.dinamalar.com/news/tamil-nadu-news/traffic-restrictions-relaxed-on-mettupalayam-parliyar-road/4404693
-manual link added: https://www.hindutamil.in/news/tamilnadu/weather-update-for-tamilnadu-29
-candidate filter: collected=3
-to write: 3 Coimbatore district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Coimbatore; time left 79 min
-try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/weather-update-for-
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/traffic-restr
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/15/education-loan-camps-for-students-pursuing-or-enrolling-in-higher-education-to-be-held-on-the-18th-and-22nd
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/nilgiris/2026/Dec/15/movement-of-a-solitary-elephant-on-the-coonoormettupalayam-national-highway
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/15/a-5-point-collaborative-action-plan-for-educational-development-educationist-e-balagurusamy-submits-proposal-to-the-government
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/15/defamatory-remarks-on-flyover-wall-case-filed-against-3-congress-functionaries
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/medical-assessment-camp-for-students-with-disabilities-today/4404799
+candidate filter: collected=5
+to write: 5 Coimbatore district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-auto image failed for 'Light fog expected in the early morning ': all image models failed: all image models failed: black-forest-labs/flux.1-dev 410: {"type":"about:blank","title":"Gone" -> posting job retries
-auto images: 0 of 1 stories ({})
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
-auto images: 0 of 1 stories ({})
-auto images: 0 of 1 stories ({})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Coimbatore district stories (target 3), reels only
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/nil
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 5}, time left 77 min
+filed: 5 Coimbatore district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+All News sheet: {"ok":true,"added":5,"updated":0} 
+stories: 5
