@@ -1,148 +1,267 @@
-writing [N]: பராமரிப்பு பணிக்காக ரயில்வே கேட்கள் மூடல்
+writing [N]: அமெரிக்கா உடனான வர்த்தக ஒப்பந்தம்: இந்திய ஜவுளி ஏற்றுமதிக்கு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: வடகோவை மேம்பாலத்தில் இறங்கும்போது திருப்பத்தில் அச்சுறுத்துக
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+writing [N]: சுல்தான்பேட்டை அரசு பள்ளியில் நாளை இலவச மருத்துவ முகாம்
+writing [N]: திடக்கழிவு மேலாண்மை பள்ளியில் விழிப்புணர்வு
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-writing [N]: சிங்காநல்லூர் பாலத்துக்கு நிலம் எடுக்க ஆவணங்கள் சரிபார்ப்பு
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (33s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  sentence 1 (one-line story) has 19 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.6-flash (40s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('கடந்த 11ம் தேதி தொடங்கிய இம்முகாம், நாளை(டிச.17) சுல்தான்பேட'); 287, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 4404799 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 02 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 413 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (39s)
+attempt 2 gemini/gemini-3.6-flash: 2 problems
+  reel_script has 96 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (40s)
+attempt 2 gemini/gemini-3.6-flash: 4 problems
+  caption has letters of another script (필요한) - write only Tamil (and English names)
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  letters of another script inside Tamil words: 요 필 한 - write every word only in Tamil letters
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 287, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 4404799 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 02 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 413 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 31, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.5-flash (41s)
+attempt 3 gemini/gemini-3.5-flash: 2 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.5-flash for 10 min
+ok gemini/gemini-3-flash-preview (11s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4404067 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 15 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 32 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (13s)
+attempt 2 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4404067 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 32 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (14s)
+attempt 3 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4404067 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 413 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (11s)
+attempt 3 gemini/gemini-3-flash-preview: 2 problems
+  hl1 (the first headline on screen) must name the place 'சுல்தான்பேட்டை', e.g. 'சுல்தான்பேட்டை: ...' or 'சுல்தான்பேட்டை-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('கடந்த 11ம் தேதி தொடங்கிய இம்முகாம், நாளை(டிச.17) சுல்தான்பேட'); 287, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 4404799 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 16 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 02 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.5-flash (58s)
+attempt 4 gemini/gemini-3.5-flash: 2 problems
+  reel_script has 89 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3-flash-preview (19s)
+attempt 4 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4404067 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 32 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (26s)
+attempt 4 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 413 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 31, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (19s)
+attempt 5 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4404067 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 32 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3-flash-preview (11s)
+attempt 5 gemini/gemini-3-flash-preview: 1 problems
+  caption needs 5 hashtags (Instagram max), has 6
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (9s)
+attempt 5 gemini/gemini-3-flash-preview: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('கடந்த 11ம் தேதி தொடங்கிய இம்முகாம், நாளை(டிச.17) சுல்தான்பேட'); 287, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 4404799 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 02 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 413 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+switching away from gemini/gemini-3-flash-preview for 10 min
+ok gemini/gemini-3-flash-preview (17s)
+attempt 6 gemini/gemini-3-flash-preview: 2 problems
+  hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 36 ('இந்த ஒப்பந்தம் தமிழகத்தின் முக்கிய ஏற்றுமதி மையங்களான திருப்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+switching away from gemini/gemini-3-flash-preview for 10 min
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  hl1 (the first headline on screen) must name the place 'வெள்ளாளபாளையம்', e.g. 'வெள்ளாளபாளையம்: ...' or 'வெள்ளாளபாளையம்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4404067 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 15 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 32 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 292, ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 4402353 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 440235320261213170227 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
-  slide 2 must have 2-3 lines
-  slide 4 must have 2-3 lines
-  reel_script has numbers without their meaning (14); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 273, ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 4402906 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 440290620261214000229 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 05 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid'')
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 0 problems
-claude rewrite 1 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 292, ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 4402353 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 440235320261213170227 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca')
-ok groq/qwen/qwen3.8-27b (5s)
-proofread rejected (2 problems)
-  hl1 longer than 40 characters
-  hl2 longer than 28 characters
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
 claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has numbers without their meaning (14); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 273, ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 4402906 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 440290620261214000229 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 05 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid'')
+  caption copies the article word for word (16 words in a row, 34% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4404067 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 15 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 32 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 292, ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 4402353 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 440235320261213170227 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 13 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'விருதுநகர்', 'mainca')
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  caption copies the article word for word (23 words in a row, 34% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 287, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 4404799 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 02 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 413 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 31, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4404067 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 15 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 32 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (4s)
+proofread rejected (2 problems)
+  sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 288, ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 4404067 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 32 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 22 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': '); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'தேனி', 'maincatid': ')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has numbers without their meaning (14); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 273, ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 4402906 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 440290620261214000229 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid''); 05 ('{'title': 'இதையும் படிங்க', 'maincat': 'கடலூர்', 'maincatid'')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (3s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  caption copies the article word for word (22 words in a row, 30% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 11 ('கடந்த 11ம் தேதி தொடங்கிய இம்முகாம், நாளை(டிச.17) சுல்தான்பேட'); 287, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 4404799 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 02 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 413 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The reel_script omits the 2030 target's link to the sector's needs and the RSS of the article's key claim that the deal will attract investment and long-term purchase opportunities (minor omission of an important point).
+  The reel_script says the benefits must reach the whole textile sector, but the article lists also knitting, bleaching/processing and garment manufacturing firms; the draft's list is incomplete ("பருத்தி உற்பத்தியாளர்கள்" is mentioned, but "பின்னல், பதப்படுத்துதல், ஆயத்த ஆடை உற்பத்தி" are dropped).
+  The caption says the 36 to 100 billion dollar export target is stated as the goal, but the article attributes it to the sector growth as an aim by the textile sector mention; the caption's "இலக்கு" framing is acceptable, however the reel_script states 'Coimbatore textile industry' as the subject while the article attributes the welcome to Coimbatore textile industry people, which is consistent.
+claude rewrite 2 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The reel_script omits the 2030 target's link to the sector's needs and the RSS of the article's key claim that the deal will attract investment and long-term purchase opportunities (minor omission of an important point).
+  fact-check: The reel_script says the benefits must reach the whole textile sector, but the article lists also knitting, bleaching/processing and garment manufacturing firms; the draft's list is incomplete ("பருத்தி உற்பத்தியாளர்கள்" is mentioned, but "பின்னல், பதப்படுத்துதல், ஆயத்த ஆடை உற்பத்தி" are dropped).
+  fact-check: The caption says the 36 to 100 billion dollar export target is stated as the goal, but the article attributes it to the sector growth as an aim by the textile sector mention; the caption's "இலக்கு" framing is acceptable, however the reel_script states 'Coimbatore textile industry' as the subject while the article attributes the welcome to Coimbatore textile industry people, which is consistent.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 287, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 4404799 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 02 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 413 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 31, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1757. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok groq/qwen/qwen3.8-27b (1s)
+real photo step skipped for 'Solid waste management awareness program': real photos switched off
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1757. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
 switching away from groq/qwen/qwen3.8-27b for 10 min
 ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Two railway gates in Pollachi closed for': real photos switched off
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1703. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 ok anthropic/claude-haiku-5-5
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Two railway gates in Pollachi closed for'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1304","first":"RN-779"}
+image match: True The photo shows a solid waste management awareness session with green and blue segregation bins, a teacher/instructor de
+image match: True The image depicts a solid waste management activity with students in uniform disposing of plastic bottles into dedicated
+images made: 2 for 'Solid waste management awareness program'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1710","first":"RN-782"}
 posting job started at once
-real photo step skipped for 'Man-hole raised at the turn while descen': real photos switched off
+real photo step skipped for 'Free medical camp for children with disa': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Man-hole raised at the turn while descen'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1304","first":"RN-780"}
-real photo step skipped for 'Documents of 88 landowners verified for ': real photos switched off
+images made: 2 for 'Free medical camp for children with disa'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1710","first":"RN-783"}
+real photo step skipped for 'India-US trade deal gives new boost to I': real photos switched off
+image match: True The photo depicts an Indian textile manufacturing mill with workers and yarn spools, matching the context of the news st
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Documents of 88 landowners verified for '
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1304","first":"RN-781"}
+images made: 2 for 'India-US trade deal gives new boost to I'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261216-1710","first":"RN-784"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/documents-verification-for-land-acquisition-for-singanallur-bridge/4404197
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/closure-of-railway-gates-for-maintenance-work/4404449
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/manhole-threatens-north-goa-in-turn-as-it-lands-on-the-flyover/4404201
+manual link added: https://www.hindutamil.in/news/business/trade-agreement-with-the-us
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/free-medical-camp-at-sultanpet-government-school-today/4404999
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/awareness-at-school-of-solid-waste-management/4404990
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+try (N) manual=True: https://www.hindutamil.in/news/business/trade-agreement-with
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 73 min
 filed: 3 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
