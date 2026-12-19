@@ -3,265 +3,298 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/god-is-within-us-in-college/4407528",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/2-new-paddy-varieties-in-pongal-final-list/4407568",
-  "manual link added: https://www.dailythanthi.com/news/tamilnadu/special-trains-announced-for-the-christmas-and-new-year-holidays",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/ration-shoppers-urges-state-president-of-ushar-sangh/4407826",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/if-it-s-running-it-s-a-drain-let-s-exercise/4407827",
+  "manual link added: https://www.polimernews.com/districtnews/will-there-be-a-change-of-government-in-2027-dmks-dream-wont-come-true-durai-vaiko-12928050",
   "candidate filter: collected=3",
   "to write: 3 Coimbatore district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Coimbatore; time left 79 min",
-  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/special-trains-a",
+  "try (N) manual=True: https://www.polimernews.com/districtnews/will-there-be-a-cha",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 74 min",
   "filed: 3 Coimbatore district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
+  "switching away from gemini/gemini-3.5-flash for 10 min",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
-  "dead for this round: gemini/gemini-3-flash-preview",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok gemini/gemini-3-flash-preview (13s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "ok gemini/gemini-3-flash-preview (10s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (12s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "ok gemini/gemini-3-flash-preview (17s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "switching away from gemini/gemini-3-flash-preview for 10 min",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "switching away from gemini/gemini-3-flash-preview for 10 min",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok anthropic/claude-haiku-5-5",
+  "fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3-flash-preview",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "ok groq/openai/gpt-oss-120b (2s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok groq/openai/gpt-oss-120b (3s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "switching away from groq/openai/gpt-oss-120b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "ok groq/qwen/qwen3.8-27b (0s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "பி.எஸ்.ஜி. கல்லூரியில் பழ. கருப்பையா பேச்சு: கடவுள் நமக்குள்ளேயே இருக்கிறார்",
-   "english_headline": "Pazha Karuppiah speaks at PSG Tech college in Coimbatore: God lives within us",
-   "category": "Temples & Events",
-   "location": "PSG Technology College, Coimbatore city, Coimbatore district",
-   "importance": "Low",
-   "scope": "local",
-   "post_to": "Kovai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "ஆன்மிகச் சொற்பொழிவு",
-    "loc": "கோவை",
-    "hl1": "கோவையில் பழ. கருப்பையா ஆன்மிகப் பேச்சு",
-    "hl2": "வானவில் 100வது நிகழ்ச்சி",
-    "slides": [
-     {
-      "title": "எங்கே, எப்போது?",
-      "lines": [
-       "பி.எஸ்.ஜி. தொழில்நுட்பக் கல்லூரியில் நிகழ்ச்சி",
-       "நேற்று மாலை நடந்தது",
-       "பி.எஸ்.ஜி. அறநிலையம் சார்பில் <b>100வது</b> சொற்பொழிவு"
-      ]
-     },
-     {
-      "title": "என்ன பேசினார்?",
-      "lines": [
-       "தலைப்பு: கடவுள் எனும் கங்காணி",
-       "திருமூலர் கடவுளை கங்காணி என்கிறார்",
-       "கடவுள் கண்காணிப்பில் மனிதர்கள் வாழ வேண்டும்"
-      ]
-     },
-     {
-      "title": "முக்கிய கருத்து",
-      "lines": [
-       "மனிதர்களுக்கு மட்டும் அறிவு உள்ளது",
-       "அறநெறியுடன் வாழ வேண்டும் என்பதே இந்து மதம்",
-       "இறைவன் உனக்குள், உன் மனதுக்குள் இருக்கிறார்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கடவுள் நமக்குள்ளேயே இருக்கிறார் என்று பழ. கருப்பையா பேசினார். கோவை பி.எஸ்.ஜி. தொழில்நுட்பக் கல்லூரியில் நேற்று மாலை வானவில் 100வது ஆன்மிகச் சொற்பொழிவு நடைபெற்றது. பி.எஸ்.ஜி. அறநிலையம் சார்பில் நடத்தப்படும் இந்நிகழ்ச்சியில் சிறப்பு விருந்தினராக அவர் பங்கேற்றார். 'கடவுள் எனும் கங்காணி' என்ற தலைப்பில் அவர் பேசினார். திருமூலர் கடவுளைக் கங்காணி என்று குறிப்பிடுகிறார். அதாவது மனிதர்கள் கடவுளின் மேற்பார்வையில் வாழ்கிறார்கள். கடவுளின் கண்காணிப்பில் வாழும் மனிதர்கள் தவறு செய்யக்கூடாது. உலகின் அனைத்து நிகழ்வுகளும் கடவுளின் கவனத்துக்கு வந்து செல்கின்றன. அறம் தவறாமல், வாழ்க்கை நெறி மாறாமல் வாழ வேண்டும் என்று திருமந்திரம் உணர்த்துகிறது. ஓர் அறிவு முதல் ஆறறிவு வரை அனைத்து உயிர்களையும் கடவுள் படைத்தார். விலங்குகள் இயல்புக்கு மாறாக வாழாது; ஆனால் மனிதர்கள் அப்படி அல்ல. அதனால் கடவுள் மனிதனைக் கண்காணிக்கிறார் என்று அவர் கூறினார். அறநெறியுடன் வாழ உருவாக்கப்பட்ட சமூக கட்டமைப்புதான் இந்து மதம் என்றார். இறைவன் எங்கே இருக்கிறார் என்று தேடுகிறார்கள்; ஆனால் அவர் உன் மனதுக்குள்தான் மறைந்திருக்கிறார் என்று பேசினார். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🙏 கோவையில் பழ. கருப்பையா ஆன்மிகப் பேச்சு: கடவுள் நமக்குள்ளேயே இருக்கிறார்\n\n📰 முழு விவரம்:\nகோவை பி.எஸ்.ஜி. அறநிலையம் சார்பில் நடத்தப்படும் வானவில் 100வது ஆன்மிகச் சொற்பொழிவு நிகழ்ச்சி, நேற்று மாலை பி.எஸ்.ஜி. தொழில்நுட்பக் கல்லூரியில் நடைபெற்றது.\nசிறப்பு விருந்தினராகப் பங்கேற்ற பேச்சாளர் பழ. கருப்பையா, 'கடவுள் எனும் கங்காணி' என்ற தலைப்பில் பேசினார்.\nதிருமூலர் கடவுளைக் கங்காணி என்று குறிப்பிடுகிறார்; மனிதர்கள் கடவுளின் கண்காணிப்பில் வாழ்வதால் தவறு செய்யக்கூடாது என்றார்.\nகடவுள் ஓர் அறிவு முதல் ஆறறிவு வரை அனைத்து உயிர்களையும் படைத்தார்; விலங்குகள் இயல்புக்கு மாறாக வாழாது, மனிதர்கள் அப்படியல்ல என்றார்.\nஇறைவன் உன் மனதுக்குள்தான் மறைந்திருக்கிறார்; பக்குவமாக வாழ வேண்டும் என்று பேசினார்.\n📍 இடம்: பி.எஸ்.ஜி. தொழில்நுட்பக் கல்லூரி, கோவை\n🗓️ நாள்: நேற்று மாலை\n🎙️ சிறப்புப் பேச்சாளர்: பழ. கருப்பையா\n\nKovai spiritual talk by Pazha Karuppiah at PSG Tech | Coimbatore news\n📍 கோவை, கோயம்புத்தூர் மாவட்டம் | 19 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #PSGTech #கோவை #CoimbatoreNews",
-   "prompts": "A speaker stands at a lectern on a stage in the auditorium of PSG Technology College, Coimbatore, addressing a seated audience in an evening spiritual lecture event. The hall is a modern college seminar hall with rows of cushioned chairs filling the floor, a wide stage with a dais and a microphone stand, and warm evening stage lighting. The speaker is a middle-aged man in a white shirt and veshti, seen from far at the back of the hall, gesturing with one hand as he speaks. In the foreground, the audience is seen from behind: men in shirts and veshtis, women in sarees and salwar, and students in plain clothes sitting in rows. A large banner area behind the stage is left blank with no text. Shot at eye level from the back rows, 35 mm, wide enough to show the full hall and stage, indoor evening light with a slight warm glow. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a traditional brass oil lamp (kuthuvilakku) lit on a small wooden table placed beside a microphone and a stack of open books at the edge of a stage in a college auditorium in Coimbatore. The lamp flame is steady, with soft warm light falling on the polished brass and the open pages. Behind it, slightly out of focus, are the silhouettes of seated audience members from behind and the blurred outline of a speaker on stage. Shot at table height, 35 mm, shallow depth of field, warm indoor evening light. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/god-is-within-us-in-college/4407528",
-   "published": "2026-12-18T21:59:02+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area",
-   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/fb3309529a34dac9.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/294a709c9ce6b7c8.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "கிறிஸ்துமஸ், புத்தாண்டு சிறப்பு ரெயில்கள் அறிவிப்பு: சென்னை, கன்னியாகுமரி, கோவை, தென்காசி வழித்தடங்களில்",
-   "english_headline": "Special trains announced for Christmas and New Year on Chennai, Kanyakumari, Velankanni, Coimbatore and Tenkasi routes",
-   "category": "Roads & Transport",
-   "location": "Chennai, Kanyakumari, Velankanni, Coimbatore (Podanur), Tenkasi routes, Coimbatore district",
-   "importance": "High",
-   "scope": "district",
-   "post_to": "Kovai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "ரெயில் அறிவிப்பு",
-    "loc": "கோவை மாவட்டம்",
-    "hl1": "கிறிஸ்துமஸ், புத்தாண்டுக்கு சிறப்பு",
-    "hl2": "முன்பதிவு டிசம்பர் 20 முதல்",
-    "slides": [
-     {
-      "title": "எந்த வழித்தடங்கள்?",
-      "lines": [
-       "சென்னை, கன்னியாகுமரி, வேளாங்கண்ணி, கோவை, தென்காசி",
-       "தெற்கு ரெயில்வே அறிவிப்பு",
-       "பயணிகள் கூட்ட நெரிசலைத் தவிர்க்க இயக்கம்"
-      ]
-     },
-     {
-      "title": "போத்தனூர் ரெயில்",
-      "lines": [
-       "போத்தனூர் - சென்னை சென்ட்ரல் சிறப்பு ரெயில்",
-       "டிசம்பர் 23, 24, 25, 27, 28 ஆகிய தேதிகளில் இயக்கம்",
-       "போத்தனூரில் காலை <b>7.40</b> மணிக்கு புறப்பாடு"
-      ]
-     },
-     {
-      "title": "முன்பதிவு நாள்",
-      "lines": [
-       "சிறப்பு ரெயில்களுக்கான முன்பதிவு <b>டிசம்பர் 20</b> காலை 8",
-       "நாகர்கோவில் - பெங்களூரு ரெயில் முன்பதிவு டிசம்பர் 19 காலை 8",
-       "தேவையானவர்கள் முன்கூட்டியே பதிவு செய்யுங்கள்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கிறிஸ்துமஸ், புத்தாண்டு பண்டிகைக்குச் சென்னை, கன்னியாகுமரி, வேளாங்கண்ணி, கோவை, தென்காசி வழித்தடங்களில் சிறப்பு ரெயில்கள் இயக்கப்படுகின்றன. பயணிகள் கூட்ட நெரிசலைத் தவிர்க்க தெற்கு ரெயில்வே இந்த அறிவிப்பை வெளியிட்டுள்ளது. போத்தனூர் - சென்னை சென்ட்ரல் சிறப்பு ரெயில் டிசம்பர் 23, 24, 25, 27, 28 ஆகிய தேதிகளில் காலை 7.40 மணிக்குப் போத்தனூரில் இருந்து புறப்படும். அதே நாள் மாலை 4.45 மணிக்குச் சென்னை சென்ட்ரலைச் சென்றடையும். சென்னை எழும்பூர் - கன்னியாகுமரி அதிவிரைவு சிறப்பு ரெயில் டிசம்பர் 24, 31 ஆகிய தேதிகளில் மாலை 5 மணிக்குப் புறப்படும். தாம்பரம் - தென்காசி சிறப்பு ரெயில் டிசம்பர் 24, 31 ஆகிய தேதிகளில் இரவு 10.30 மணிக்குப் புறப்படும். எர்ணாகுளம் - வேளாங்கண்ணி சிறப்பு ரெயில் டிசம்பர் 25 அன்று மதியம் 1 மணிக்குப் புறப்படும். நாகர்கோவில் - பெங்களூரு கண்டோன்மென்ட் சிறப்பு ரெயில் டிசம்பர் 21 அன்று மதியம் 12 மணிக்குப் புறப்படும். இதற்கான முன்பதிவு டிசம்பர் 19 காலை 8 மணிக்குத் தொடங்குகிறது. மற்ற சிறப்பு ரெயில்களுக்கான முன்பதிவு டிசம்பர் 20 காலை 8 மணிக்குத் தொடங்குகிறது. மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚆 கிறிஸ்துமஸ், புத்தாண்டுக்கு சிறப்பு ரெயில்கள் அறிவிப்பு: முன்பதிவு டிசம்பர் 20 முதல்\n\n📰 முழு விவரம்:\nகிறிஸ்துமஸ், புத்தாண்டு பண்டிகையையொட்டி பயணிகள் கூட்ட நெரிசலைத் தவிர்க்க சென்னை, கன்னியாகுமரி, வேளாங்கண்ணி, கோவை, தென்காசி வழித்தடங்களில் சிறப்பு ரெயில்கள் இயக்கப்படுகின்றன. தெற்கு ரெயில்வே இதை அறிவித்துள்ளது.\n🚆 சென்னை எழும்பூர் - கன்னியாகுமரி சிறப்பு ரெயில் (எண் 06001): டிசம்பர் 24, 31 ஆகிய வியாழக்கிழமைகளில் மாலை 5 மணிக்குப் புறப்பட்டு மறுநாள் காலை 6.15 மணிக்குக் கன்னியாகுமரியைச் சென்றடையும்.\n🚆 கன்னியாகுமரி - சென்னை எழும்பூர் சிறப்பு ரெயில் (எண் 06002): டிசம்பர் 27, ஜனவரி 3 ஞாயிற்றுக்கிழமைகளில் மாலை 4.35 மணிக்குக் கன்னியாகுமரியில் இருந்து புறப்பட்டு மறுநாள் அதிகாலை 5 மணிக்குச் சென்னை எழும்பூரை வந்தடையும்.\n🚆 எர்ணாகுளம் - வேளாங்கண்ணி சிறப்பு ரெயில் (எண் 06003): டிசம்பர் 25 வெள்ளிக்கிழமை மதியம் 1 மணிக்கு எர்ணாகுளத்தில் இருந்து புறப்பட்டு மறுநாள் காலை 5.50 மணிக்கு வேளாங்கண்ணியைச் சென்றடையும்.\n🚆 வேளாங்கண்ணி - எர்ணாகுளம் சிறப்பு ரெயில் (எண் 06004): டிசம்பர் 26 சனிக்கிழமை மாலை 6.40 மணிக்கு வேளாங்கண்ணியில் இருந்து புறப்பட்டு மறுநாள் காலை 11.50 மணிக்கு எர்ணாகுளத்தைச் சென்றடையும்.\n🚆 போத்தனூர் - சென்னை சென்ட்ரல் சிறப்பு ரெயில் (எண் 06028): டிசம்பர் 23, 24, 25, 27, 28 ஆகிய தேதிகளில் காலை 7.40 மணிக்குப் போத்தனூரில் இருந்து புறப்பட்டு அதே நாள் மாலை 4.45 மணிக்குச் சென்னை சென்ட்ரலைச் சென்றடையும்.\n🚆 சென்னை சென்ட்ரல் - போத்தனூர் சிறப்பு ரெயில் (எண் 06027): இதே தேதிகளில் மாலை 5.45 மணிக்குச் சென்னை சென்ட்ரலில் இருந்து புறப்பட்டு மறுநாள் அதிகாலை 3 மணிக்குப் போத்தனூரைச் சென்றடையும்.\n🚆 திருவனந்தபுரம் வடக்கு - தாம்பரம் சிறப்பு ரெயில் (எண் 06007): டிசம்பர் 22 செவ்வாய்க்கிழமை இரவு 9 மணிக்குப் புறப்பட்டு மறுநாள் காலை 10.45 மணிக்குத் தாம்பரத்தை வந்தடையும்.\n🚆 தாம்பரம் - திருவனந்தபுரம் வடக்கு சிறப்பு ரெயில் (எண் 06008): டிசம்பர் 23 புதன்கிழமை மதியம் 2 மணிக்குத் தாம்பரத்தில் இருந்து புறப்பட்டு மறுநாள் அதிகாலை 4 மணிக்குத் திருவனந்தபுரம் வடக்கைச் சென்றடையும்.\n🚆 தாம்பரம் - தென்காசி சிறப்பு ரெயில் (எண் 06009): டிசம்பர் 24, 31 வியாழக்கிழமைகளில் இரவு 10.30 மணிக்குத் தாம்பரத்தில் இருந்து புறப்பட்டு மறுநாள் மதியம் 12.30 மணிக்குத் தென்காசியைச் சென்றடையும்.\n🚆 செங்கோட்டை - தாம்பரம் சிறப்பு ரெயில் (எண் 06010): டிசம்பர் 27, ஜனவரி 3 ஞாயிற்றுக்கிழமைகளில் மாலை 5.30 மணிக்குச் செங்கோட்டையில் இருந்து புறப்பட்டு மறுநாள் காலை 8.30 மணிக்குத் தாம்பரத்தை வந்தடையும்.\n🚆 நாகர்கோவில் - பெங்களூரு கண்டோன்மென்ட் சிறப்பு ரெயில் (எண் 06011): டிசம்பர் 21 திங்கட்கிழமை மதியம் 12 மணிக்கு நாகர்கோவில் சந்திப்பில் இருந்து புறப்பட்டு மறுநாள் காலை 8.30 மணிக்குப் பெங்களூரு கண்டோன்மென்ட்டைச் சென்றடையும்.\n🚆 பெங்களூரு கண்டோன்மென்ட் - நாகர்கோவில் சிறப்பு ரெயில் (எண் 06012): டிசம்பர் 22 செவ்வாய்க்கிழமை மாலை 5.20 மணிக்குப் புறப்பட்டு மறுநாள் மதியம் 1 மணிக்கு நாகர்கோவிலை வந்தடையும்.\n🚆 நாகர்கோவில் - பெங்களூரு கண்டோன்மென்ட் சிறப்பு ரெயில் (எண் 06017): டிசம்பர் 27, ஜனவரி 3 ஞாயிற்றுக்கிழமைகளில் மதியம் 3 மணிக்கு நாகர்கோவிலில் இருந்து புறப்பட்டு மறுநாள் காலை 9.30 மணிக்குப் பெங்களூரு கண்டோன்மென்ட்டைச் சென்றடையும்.\n🚆 பெங்களூரு கண்டோன்மென்ட் - நாகர்கோவில் சிறப்பு ரெயில் (எண் 06018): டிசம்பர் 28, ஜனவரி 4 திங்கட்கிழமைகளில் மாலை 5.20 மணிக்குப் புறப்பட்டு மறுநாள் மதியம் 1 மணிக்கு நாகர்கோவிலை வந்தடையும்.\n🎫 முன்பதிவு: நாகர்கோவில் - பெங்களூரு ரெயிலுக்கு டிசம்பர் 19 சனிக்கிழமை காலை 8 மணி முதல்; மற்ற சிறப்பு ரெயில்களுக்கு டிசம்பர் 20 ஞாயிற்றுக்கிழமை காலை 8 மணி முதல்.\n\nChristmas New Year special trains Coimbatore Podanur | Coimbatore news\n📍 கோவை மாவட்டம் (போத்தனூர்) | 19 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Podanur #ரெயில் #CoimbatoreNews",
-   "prompts": "A long Southern Railway express train stands at a crowded platform of a railway station in Coimbatore city, its carriages lit up as passengers with suitcases and bags board from the platform in the early evening. Along the platform there are railway staff in uniform and a few small Christmas lights and festive decorations hanging from the station canopy, giving a seasonal touch to the scene. Passengers are seen from behind and at a distance: families carrying bags, a few men in shirts and trousers, women in sarees and salwar kameez, one child holding a parent's hand, all moving toward the train doors. Behind the platform the far background shows the faint outline of the Western Ghats under a dusky sky. The train is a full-length passenger express, its doors open for boarding. It is December evening light with a soft, warm glow. Camera at eye level, 35 mm lens, wide enough to show the full train and platform crowd, documentary style. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a railway ticket reservation counter at a busy station in Chennai during the festive season. A printed passenger reservation chart is pinned on the wall, with rows of blank lines and no readable text, and a small stack of train tickets and a few rupee notes rest on the wooden counter top. Behind the counter a railway clerk's hands are seen from the wrist down, sorting the tickets, while a line of passengers with bags stands blurred in the background, seen from behind. A string of small festive Christmas lights hangs along the edge of the counter. The light is bright tube-light and daylight from a high window. Camera at close range, shallow depth of field, 50 mm lens, detail-focused on the tickets and the counter. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dailythanthi.com/news/tamilnadu/special-trains-announced-for-the-christmas-and-new-year-holidays",
-   "published": "2026-12-18T14:55:55Z",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/87b829cf22f6d75f.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/c34ae823ba7efe8d.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "பொங்கலுக்கு 2 புதிய நெல் ரகங்கள் இறுதிப்பட்டியலில் தேர்வு",
-   "english_headline": "Two new paddy varieties from Tamil Nadu Agricultural University make the final list for Pongal release",
-   "category": "Weather & Agriculture",
+   "tamil_headline": "ரேஷன் கடை பணியாளர்கள் விழிப்புணர்வோடு பணிபுரிய வேண்டும்",
+   "english_headline": "Ration shop staff urged to stay alert and careful, says state association president Rajendran",
+   "category": "Government & Services",
    "location": "Coimbatore, Coimbatore district",
    "importance": "Medium",
    "scope": "district",
    "post_to": "Kovai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "விவசாயம்",
+    "cat": "அரசு அறிவிப்பு",
     "loc": "கோவை",
-    "hl1": "கோவை: பொங்கலுக்கு 2 புதிய நெல் ரகங்கள்",
-    "hl2": "இறுதிப்பட்டியலில் தேர்வு",
+    "hl1": "கோவையில் ரேஷன் பணியாளர்களுக்கு",
+    "hl2": "ஓய்வுக்கு பின்னும் நடவடிக்கை",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "என்ன",
       "lines": [
-       "தமிழ்நாடு வேளாண் பல்கலை உருவாக்கிய <b>2 புதிய நெல் ரகங்கள்</b>",
-       "பொங்கலை முன்னிட்டு வெளியிட இறுதிப்பட்டியலில் இடம்பெற்றன",
-       "தேர்வுக் குழுவிடம் சமர்ப்பிக்கப்பட்டுள்ளன"
+       "ரேஷன் கடை பணியாளர்கள் விழிப்புணர்வோடு பணிபுரிய வேண்டும்",
+       "ரேஷன் கடை பணியாளர் சங்க மாநில தலைவர் ராஜேந்திரன்",
+       "சுற்றறிக்கை அனுப்பப்பட்டுள்ளது"
       ]
      },
      {
-      "title": "110 நாள் ரகம்",
+      "title": "ஓய்வுக்கு",
       "lines": [
-       "ஏ.டீ., 18028: <b>110 முதல் 115 நாட்களில்</b> அறுவடை",
-       "மிகச்சன்ன அரிசி வகை",
-       "ஹெக்டேருக்கு <b>5,565 கிலோ</b> மகசூல்"
+       "ஓய்வு பெற்றாலும் ஒழுங்கு நடவடிக்கையிலிருந்து தப்ப முடியாது",
+       "பணியில் இருக்கும் போது தொடங்கிய நடவடிக்கை தொடரும்",
+       "அரசு இதற்கு முற்றுப்புள்ளி வைத்துள்ளது"
       ]
      },
      {
-      "title": "130 நாள் ரகம்",
+      "title": "பணப்பலன்கள்",
       "lines": [
-       "சி.பி., 19127: <b>125 முதல் 130 நாட்களில்</b> அறுவடை",
-       "சன்ன அரிசி வகை",
-       "ஹெக்டேருக்கு <b>6,017 கிலோ</b> மகசூல் தரும்"
-      ]
-     },
-     {
-      "title": "கண்காட்சி",
-      "lines": [
-       "அரிசி ஆலை, விதை உற்பத்தியாளர், விவசாயிகள் சந்திப்பு",
-       "வரும் ஆண்டுகளில் வெளியிட <b>30 ரகங்கள்</b> சோதனையில் உள்ளன",
-       "கருத்துகள் படிவங்கள் மூலம் பதிவு செய்யப்பட்டன"
+       "விசாரணை முடியும் வரை ஓய்வுக்கால பணப்பலன்கள் நிறுத்தம்",
+       "தொடக்க வேளாண்மை கூட்டுறவு கடன் சங்க ஊழியர்களுக்கு பொருந்தும்",
+       "நடைமுறை சிக்கல் இருப்பதால் எச்சரிக்கை தேவை"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கோவையில் விவசாயிகளுக்கு நல்ல செய்தி. தமிழ்நாடு வேளாண் பல்கலை உருவாக்கிய 2 புதிய நெல் ரகங்கள் பொங்கலுக்கு வெளியிடும் இறுதிப்பட்டியலில் இடம்பெற்றுள்ளன. இந்த ரகங்கள் தேர்வுக் குழுவிடம் சமர்ப்பிக்கப்பட்டுள்ளன. முதல் ரகம் ஏ.டீ., 18028. இது 110 முதல் 115 நாட்களில் அறுவடைக்கு வரும். மிகச்சன்ன அரிசி வகையைச் சேர்ந்தது. ஹெக்டேருக்கு 5,565 கிலோ மகசூல் தரக்கூடியது. இரண்டாவது ரகம் சி.பி., 19127. இது 125 முதல் 130 நாட்களில் அறுவடைக்கு வரும். சன்ன அரிசி வகையைச் சேர்ந்தது. ஹெக்டேருக்கு 6,017 கிலோ மகசூல் தரும் என தெரிவிக்கப்பட்டுள்ளது. கண்காட்சியில் அரிசி ஆலை உரிமையாளர்கள், விதை உற்பத்தியாளர்கள், விவசாயிகள் பங்கேற்றனர். வரும் ஆண்டுகளில் வெளியிட 30 ரகங்கள் சோதனையில் உள்ளன. மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🌾 பொங்கலுக்கு 2 புதிய நெல் ரகங்கள் இறுதிப்பட்டியலில்\n\n📰 முழு விவரம்:\nதமிழ்நாடு வேளாண் பல்கலை விஞ்ஞானிகள் உருவாக்கிய இரண்டு புதிய நெல் ரகங்கள், பொங்கல் வெளியீட்டுக்கான இறுதிப்பட்டியலுக்காகத் தேர்வுக் குழுவிடம் அனுப்பப்பட்டுள்ளன. பல்கலையின் நெல்துறை சார்பில் நடந்த சந்திப்பில் அரிசி ஆலை உரிமையாளர்கள், விதை உற்பத்தியாளர்கள், விவசாயிகள் கலந்துகொண்டனர். ஏ.டீ., 18028 ரகம் 110 முதல் 115 நாட்களில் அறுவடைக்கு வரும்; ஹெக்டேருக்கு 5,565 கிலோ மகசூல் தரும். சி.பி., 19127 ரகம் 125 முதல் 130 நாட்களில் அறுவடைக்கு வரும்; ஹெக்டேருக்கு 6,017 கிலோ மகசூல் தரும். வரும் ஆண்டுகளில் வெளியிட 30 ரகங்கள் சோதனையில் உள்ளன.\n🌾 கண்காட்சியில் பங்கேற்றவர்களிடம் பதிவுப் படிவங்கள் மூலம் கருத்துகள் பெறப்பட்டன.\n\nTwo new paddy varieties shortlisted for Pongal release | Coimbatore news\n📍 கோவை | 19 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Coimbatore #விவசாயம் #CoimbatoreNews",
-   "prompts": "A group of Tamil Nadu Agricultural University scientists and farmers stand beside an exhibition display of paddy varieties in a meeting hall in Coimbatore, seen from behind at a distance. Several men in shirts and veshti and women in cotton sarees gather around tables piled with golden paddy sheaves and small heaps of rice grain in glass trays and woven baskets. Two university officials in formal shirts stand near a display board, one of them holding a stack of printed feedback forms, while farmers in simple clothes lean in to look at the samples. The hall has tube lights, plain white walls, rows of folding chairs and a few potted plants, typical of a university seminar room in the city. The camera is at eye level, shot with a 35 mm lens, wide enough to show the full display and the crowd, in soft indoor daylight from tall windows. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a wooden exhibition table in a Coimbatore university meeting hall, showing two neat piles of freshly harvested paddy sheaves with golden-brown grains, beside small glass jars filled with fine white rice grains of visibly different lengths, one long and slender, one shorter and very fine. A stack of printed feedback forms lies on the table next to a blue ballpoint pen, and a small hand, seen from the wrist only, rests on one form. Behind the table, out of focus, rows of exhibition panels and the blurred figures of farmers in shirts and sarees show the meeting in progress. Soft daylight from a window falls across the grains, shot with a 50 mm lens at slightly high angle to emphasise the textures of the paddy and rice. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/2-new-paddy-varieties-in-pongal-final-list/4407568",
-   "published": "2026-12-18T22:24:19+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "reel_script": "ஓய்வு பெற்றாலும் ரேஷன் கடை பணியாளர்கள் ஒழுங்கு நடவடிக்கையிலிருந்து தப்ப முடியாது. பணியில் இருக்கும்போது தொடங்கிய ஒழுங்கு நடவடிக்கை, ஊழியர் ஓய்வு பெற்ற பின்பும் தொடரும். இதற்கு அரசு முற்றுப்புள்ளி வைத்துள்ளது. தொடக்க வேளாண்மை கூட்டுறவு கடன் சங்கங்களில் பணிபுரியும் ரேஷன் கடை பணியாளர்களுக்கு இது பொருந்தும். விசாரணை நடவடிக்கைகள் முடியும் வரை ஓய்வுக்கால பணப்பலன்கள் அனைத்தும் நிறுத்தி வைக்கப்படும் என அரசு உத்தரவிட்டுள்ளது. விசாரணையை முடிவு செய்வதில் நடைமுறை சிக்கல் இருப்பதாக கூறப்படுகிறது. இதனால் ரேஷன் கடை பணியாளர்கள் எச்சரிக்கையாகவும் விழிப்புணர்வோடும் பணிபுரிய வேண்டும் என ரேஷன் கடை பணியாளர் சங்க மாநில தலைவர் ராஜேந்திரன் அறிவுறுத்தியுள்ளார். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏛️ ரேஷன் கடை பணியாளர்களுக்கு ஓய்வுக்குப் பின்னும் ஒழுங்கு நடவடிக்கை\n\n📰 முழு விவரம்:\nதொடக்க வேளாண்மை கூட்டுறவு கடன் சங்கங்களில் பணிபுரியும் ரேஷன் கடை பணியாளர்கள், ஓய்வு பெற்றால் ஒழுங்கு நடவடிக்கையிலிருந்து தப்பலாம் என்ற நிலைக்கு அரசு முற்றுப்புள்ளி வைத்துள்ளது.\nபணியில் இருக்கும்போது தொடங்கிய ஒழுங்கு நடவடிக்கை, ஊழியர் ஓய்வு பெற்ற பின்பும் தொடரும்.\nவிசாரணை முடியும் வரை ஓய்வுக்கால பணப்பலன்கள் அனைத்தும் நிறுத்தி வைக்கப்படும் என அரசு உத்தரவிட்டுள்ளது.\nநிலுவையில் உள்ள ஒழுங்கு நடவடிக்கைகளை முடிவு செய்வதில் நடைமுறை சிக்கல் உள்ளது.\nஇதனால் பணியாளர்கள் எச்சரிக்கையாகவும் விழிப்புணர்வோடும் பணிபுரிய வேண்டும் என ரேஷன் கடை பணியாளர் சங்க மாநில தலைவர் ராஜேந்திரன் அறிவுறுத்தியுள்ளார்.\n\nRation staff disciplinary action after retirement | Coimbatore news\n📍 கோவை | 19 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #CoimbatoreNews #கோவை #ரேஷன்",
+   "prompts": "A government official sits at a wooden desk in a plain office room, reviewing a stack of white papers. The room has white walls and a simple ceiling fan, typical of a Coimbatore district government office. The official, a man in a white shirt and dark trousers, is seen from the side, his face blurred, focusing on the documents. In the foreground, a ration shop worker in a simple shirt stands waiting, seen from behind, looking towards the desk. The atmosphere is serious and administrative. Daylight enters through a window with metal grills, casting soft shadows across the floor. The camera is at eye level, 35 mm lens, capturing the interaction between the authority and the staff member without showing any readable text on the papers. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up shot of a wooden table in an office setting, where a single sheet of white paper lies flat. The paper is blank in the visual representation to avoid readable text, but its position suggests an official circular. Next to the paper, a black ink pen rests on a small wooden stand. In the blurred background, the edge of a ration shop shelf with empty sacks is faintly visible, linking the office context to the ration shop duties. The lighting is bright and even, typical of an indoor office environment. The camera is slightly high, looking down at the table surface, 35 mm lens, emphasizing the document as the central object of the news story regarding staff directives. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/ration-shoppers-urges-state-president-of-ushar-sangh/4407826",
+   "published": "2026-12-19T13:03:07+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script sentence 1 (heard in the first 3 seconds) must name the place 'கோவை' and the news itself, e.g. 'கோவை-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/7aaef712352ad679.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/b981f4586f1d9fab.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/09a81a69549f704c.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/b56ed64429258751.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "உடற்பயிற்சி அனைவருக்கும் அவசியம்: வயதானவர்களும் தினமும் ஓடலாம்",
+   "english_headline": "Exercise is necessary at every age: even elderly people in Coimbatore keep fit by running and cycling every day",
+   "category": "Health",
+   "location": "Coimbatore district",
+   "importance": "Low",
+   "scope": "local",
+   "post_to": "Kovai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "உடல்நலம்",
+    "loc": "கோயம்புத்தூர்",
+    "hl1": "உடற்பயிற்சி அனைவருக்கும் அவசியம்",
+    "hl2": "60 வயதிலும் மாரத்தான்",
+    "slides": [
+     {
+      "title": "யாருக்கு அவசியம்?",
+      "lines": [
+       "<b>20 வயதாக</b> இருந்தாலும், <b>60 வயதாக</b> இருந்தாலும்",
+       "பெண்களுக்கு வயது ஏறும்போது உடற்பயிற்சி அதிகம் தேவை",
+       "ஆண்களுக்கும் முறையான உடற்பயிற்சி தேவை"
+      ]
+     },
+     {
+      "title": "என்ன செய்யலாம்?",
+      "lines": [
+       "காலையிலும் மாலையிலும் ஜாகிங், பிரிஸ்க் வாக் செய்யலாம்",
+       "தோப்புக்கரணம், சூரிய நமஸ்காரமும் செய்யலாம்",
+       "தேவைக்கு அதிகமாக சாப்பிடும் பழக்கத்தை தவிர்க்க வேண்டும்"
+      ]
+     },
+     {
+      "title": "வயதானவர்கள்",
+      "lines": [
+       "<b>70 வயது</b> குணசேகரன் இன்றும் முழு மாரத்தானில் ஓடுகிறார்",
+       "<b>300 கி.மீ.</b> வரை சைக்கிளிலும் பயணம் செய்கிறார்",
+       "நடக்க முடியாதவர்கள் பிசியோதெரபிஸ்ட் ஆலோசனை பெறலாம்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "வயது எதுவானாலும் உடற்பயிற்சி அவசியம் என்கிறார் டாக்டர் சந்தீஷ். 20 வயதாக இருந்தாலும், 60 வயதாக இருந்தாலும் உடற்பயிற்சி அனைவருக்கும் தேவை. பெண்களுக்கு ஒரு வயதுக்கு மேல் உடல் எடை அதிகரிக்கும்போது அதற்கேற்ப உடற்பயிற்சி செய்வது அவசியம். ஆண்களும் அதிக எடை தூக்கும் பழக்கம் கொண்டவர்களாக இருந்தாலும் முறையான உடற்பயிற்சி தேவை. சிறியவர் முதல் வயதானவர் வரை காலையிலும் மாலையிலும் ஜாகிங், தோப்புக்கரணம், பிரிஸ்க் வாக், சூரிய நமஸ்காரம் செய்யலாம். தேவைக்கு அதிகமாக சாப்பிடும் பழக்கத்தை தவிர்க்க வேண்டும். தசைகளில் பிடிப்பு ஏற்பட்டால் நடப்பதுகூட சிரமமாக இருக்கலாம். உடலுக்குத் தொடர்ந்து அசைவு கொடுத்தால் தசை இறுக்கம் குறைந்து சிரமமின்றி நடக்கலாம். 70 வயதான குணசேகரன் இன்றும் முழு மாரத்தானில் ஓடுகிறார். 300 கிலோமீட்டர் வரை சைக்கிளிலும் பயணம் செய்கிறார். நடக்க முடியாத நிலையில் இருப்பவர்கள் பிசியோதெரபிஸ்ட் ஆலோசனை பெற்று, உடல்நிலைக்கு ஏற்ற அசைவு பயிற்சிகளைச் செய்ய வேண்டும். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏃 60 வயதிலும் மாரத்தான்: உடற்பயிற்சி அனைவருக்கும் அவசியம்\n\n📰 முழு விவரம்:\n20 வயதாக இருந்தாலும், 60 வயதாக இருந்தாலும் உடற்பயிற்சி அனைவருக்கும் அவசியம் என்கிறார் டாக்டர் சந்தீஷ்.\nபெண்களுக்கு ஒரு வயதுக்கு மேல் உடல் எடை அதிகரிக்கும்போது அதற்கேற்ப உடற்பயிற்சி அவசியம். ஆண்களுக்கும் முறையான உடற்பயிற்சி தேவை.\nகாலையிலும் மாலையிலும் ஜாகிங், தோப்புக்கரணம், பிரிஸ்க் வாக், சூரிய நமஸ்காரம் செய்யலாம். தேவைக்கு அதிகமாக சாப்பிடும் பழக்கத்தை தவிர்க்க வேண்டும்.\nதசைப் பிடிப்பால் நடப்பதும் சிரமமாகலாம்; தொடர்ந்த அசைவு தசை இறுக்கத்தைக் குறைக்கும்.\nபீனிக்ஸ் ரன்னர்ஸ் பயிற்சியாளர் கணேஷ் 60 வயதில் தினமும் உடற்பயிற்சி செய்வதால் உடல்நலப் பிரச்னைகள் இல்லை என்கிறார்.\n50 வயதுக்கு மேற்பட்டோர் பிரிவில் மாரத்தான் வீராங்கனை கலைமணி தொடர்ந்து முதல் பரிசு பெறுகிறார். முன்பு முகம், கை, கால் வீக்கமும் ரத்தச் சர்க்கரை அதிகமும் இருந்தது.\n70 வயது குணசேகரன் இன்றும் முழு மாரத்தானில் ஓடி, 300 கி.மீ. வரை சைக்கிளில் பயணம் செய்கிறார்.\nமூவருக்கும் தினசரி உடற்பயிற்சியும் முறையான உணவுமுறையும் உள்ளது; மாத்திரை தேவைப்படுவதில்லை.\nநடக்க முடியாதவர்கள் பிசியோதெரபிஸ்ட் ஆலோசனை பெற்று, உடல்நிலைக்கு ஏற்ற அசைவுப் பயிற்சிகளைச் செய்ய வேண்டும்.\n\nExercise for all ages, 60-year-old marathon runner in Coimbatore | Coimbatore news\n📍 கோயம்புத்தூர் மாவட்டம் | 19 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #CoimbatoreNews #உடற்பயிற்சி #கோவை",
+   "prompts": "Three elderly men in their 60s and 70s, wearing white running shirts and shorts, jog in a line along a wide, tree-lined park path in Coimbatore. The man in the lead, identified as Gunasekaran, is 70 years old and runs with a steady pace. Behind him, Kala Manik, a woman in a blue sports top and black leggings, jogs with a focused expression. Further back, Ganesh, a 60-year-old man in a grey t-shirt, jogs while looking at his watch. The path is made of smooth concrete, with green trees on both sides providing shade. The sky is clear blue, indicating a bright morning. In the background, a few other elderly people are seen walking slowly. The camera is positioned at eye level, capturing the full length of the jogging group and the peaceful park environment. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a silver bicycle leaning against a wooden bench in the park. The bicycle has a black seat and handlebars, with a water bottle holder on the frame. Next to the bench, a pair of white running shoes and a folded towel are placed. The background shows the green leaves of the trees and the concrete path. The light is bright daylight, casting sharp shadows on the ground. The camera is slightly high, focusing on the bicycle and the personal items, highlighting the daily routine of the elderly cyclists and runners. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/if-it-s-running-it-s-a-drain-let-s-exercise/4407827",
+   "published": "2026-12-19T13:03:10+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/d7651b446a4acafc.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/36b186b95e98df56.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "2027ல் ஆட்சி மாற்றம்: திமுக கனவு நிறைவேறாது - துரை வைகோ",
+   "english_headline": "Durai Vaiko says DMK's talk of a 2027 change of government is only to please Stalin",
+   "category": "Government & Services",
+   "location": "Coimbatore city, Coimbatore district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Kovai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசியல்",
+    "loc": "கோவை",
+    "hl1": "2027ல் ஆட்சி மாற்றம் கனவு நிறைவேறாது",
+    "hl2": "துரை வைகோ கருத்து",
+    "slides": [
+     {
+      "title": "என்ன கூறினார்?",
+      "lines": [
+       "2027ல் ஆட்சி மாற்றம் வரும் என்பது <b>ஸ்டாலினை திருப்திப்படுத்த</b>",
+       "மதிமுக முதன்மை செயலாளர் துரை வைகோ கூறினார்",
+       "திமுகவில் சிலர் இப்படிப் பேசுவதாக அவர் தெரிவித்தார்"
+      ]
+     },
+     {
+      "title": "கோவையில் மனு",
+      "lines": [
+       "கோவையில் சாலைத் திட்டப் பணிகளை விரைந்து முடிக்கக் கோரி",
+       "மாவட்ட ஆட்சியர் அலுவலகத்தில் மனு அளித்தார்",
+       "அப்போது இந்தக் கருத்தை கூறினார்"
+      ]
+     },
+     {
+      "title": "மிரட்டல் குறித்து",
+      "lines": [
+       "நாக்கை அறுப்பேன், கழுத்தை அறுப்பேன் என்பவர்களுக்கு",
+       "\"நானே நேரில் வருகிறேன், கொன்றுவிடுங்கள்\" என்றார்",
+       "அரசியலில் நிம்மதி இல்லாத தனக்கு விமோசனம் கிடைக்கட்டும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கோவையில் துரை வைகோ, 2027ல் ஆட்சி மாற்றம் கனவு நிறைவேறாது என்று கூறினார். தி மு க வில் சிலர் 2027ல் ஆட்சி மாற்றம் வரும் என்று கூறி வருவது, கட்சித் தலைவர் ஸ்டாலினைத் திருப்திப்படுத்துவதற்காகத்தான் என்று அவர் தெரிவித்தார். ம தி மு க முதன்மை செயலாளரான துரை வைகோ, கோவையில் சாலைத் திட்டப் பணிகளை விரைந்து முடிக்கக் கோரி மாவட்ட ஆட்சியர் அலுவலகத்தில் மனு அளிக்க வந்திருந்தார். அப்போது அவர் இந்தக் கருத்துக்களைக் கூறினார். தன்னுடைய நாக்கை அறுப்பேன், கழுத்தை அறுப்பேன் என்று கூறுபவர்களுக்கு, தாம் நேரில் வருவதாகவும், கொன்றுவிடுங்கள் என்றும் அவர் கூறினார். அரசியலில் நிம்மதி இல்லாத தனக்கு விமோசனம் கிடைக்கட்டும் என்றும் அவர் கூறினார். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🗣️ 2027ல் ஆட்சி மாற்றம் கனவு நிறைவேறாது: துரை வைகோ\n\n📰 முழு விவரம்:\n2027ல் ஆட்சி மாற்றம் வரும் என்று திமுகவில் சிலர் கூறுவது, கட்சித் தலைவர் ஸ்டாலினைத் திருப்திப்படுத்துவதற்காகத்தான் என்று மதிமுக முதன்மை செயலாளர் துரை வைகோ கூறினார்.\nகோவையில் சாலைத் திட்டப் பணிகளை விரைந்து முடிக்கக் கோரி, மாவட்ட ஆட்சியர் அலுவலகத்தில் மனு அளிக்க வந்தபோது அவர் இதைத் தெரிவித்தார்.\nஅப்போது, \"என் நாக்கை அறுத்துவிடுவேன், கழுத்தை அறுத்துவிடுவேன்\" எனக் கூறுபவர்களுக்கு, தாம் நேரில் வருவதாகவும், கொன்றுவிடுங்கள் என்றும் அவர் கூறினார்.\nஅரசியலில் நிம்மதி இல்லாத தனக்கு விமோசனம் கிடைக்கட்டும் என்றும் அவர் கூறினார்.\n\nDurai Vaiko says DMK 2027 change of government talk is to please Stalin | Coimbatore news\n📍 கோவை | 19 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Politics #அரசியல் #CoimbatoreNews",
+   "prompts": "A group of MDMK party workers in white shirts and veshti stand at the entrance of the Coimbatore district collectorate office, a grey government building with a flat roof and tall pillars, with a few two-wheelers and a white government car parked along the road outside. Seen from behind and at a distance, a middle-aged man in a white shirt and veshti holds a bundle of papers, speaking to a small cluster of reporters with microphones and notepads who are gathered on the steps. Other people in the frame are shown from behind, some in shirts and sarees, and a Tamil Nadu police constable in khaki stands near the gate. It is bright daylight with a clear sky. Shot on a 35 mm lens at eye level, wide enough to show the full office building and the road in front of it. No faces are visible and no readable text is shown. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a stack of official petition papers and a folder held in a man's hands, the top sheet slightly curled, placed on the edge of a wooden desk inside a government office in Coimbatore city. Behind it, out of focus, is a blurred view of a government hall with tube lights, a grey filing cabinet and a few other people's hands resting on papers. Soft daylight comes through a window on the left. The papers show no readable writing, only blank sections and a plain folder. The shot is tight, around 50 mm, shallow depth of field, focusing on the petition documents and the hands holding them, with the office setting visible only as background. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.polimernews.com/districtnews/will-there-be-a-change-of-government-in-2027-dmks-dream-wont-come-true-durai-vaiko-12928050",
+   "published": "2026-12-19T15:28:49+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: hl1 (the first headline on screen) must name the place 'கோவை', e.g. 'கோவை: ...' or 'கோவை-இல் ...' - viewers share news of their own area",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/d8c26cc30b7d0e0f.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261219/b208d8e32d26e614.jpg"
    ]
   }
  ]
