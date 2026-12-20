@@ -3,16 +3,16 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/plea-to-take-action-against-those-who-criticized-the-judge/4408416",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/if-its-running-its-running-if-its-stagnant-its-sewage-lets-exercise/4408417",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/hero-cycles-to-offer-17929-students/4408409",
+  "manual link added: https://www.dailythanthi.com/news/tamilnadu/coimbatore-a-roundabout-is-being-constructed-near-the-new-ukkadam-bus-stand-to-reduce-traffic-congestion",
+  "manual link added: https://www.dailythanthi.com/news/tamilnadu/dmk-cannot-win-elections-without-congress-says-manickam-tagore",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/a-14-storey-building-is-coming-up-in-the-government-hospital/4408407",
   "candidate filter: collected=3",
   "to write: 3 Coimbatore district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Coimbatore; time left 79 min",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
-  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
+  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/dmk-cannot-win-e",
+  "try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/coimbatore-a-rou",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
@@ -25,8 +25,8 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -37,249 +37,251 @@
   "dead for this round: gemini/gemini-3.5-flash",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "dead for this round: gemini/gemini-3-flash-preview",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
+  "dead for this round: groq/openai/gpt-oss-120b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok gemini/gemini-3-flash-preview (11s)",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok anthropic/claude-haiku-5-5",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok groq/qwen/qwen3.8-27b (1s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok anthropic/claude-haiku-5-5",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "switching away from groq/qwen/qwen3.8-27b for 10 min",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok groq/qwen/qwen3.8-27b (1s)",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கோவையில் 17,929 மாணவர்களுக்கு ஹீரோ சைக்கிள்கள் தயார்",
-   "english_headline": "Hero bicycles being readied for 17,929 students in Coimbatore district; first batch of parts has arrived",
-   "category": "Education",
-   "location": "Kanapathy and PSG Sarvajana schools, Coimbatore city; Coimbatore district",
+   "tamil_headline": "காங்கிரஸ் இல்லாமல் தி.மு.க. வெற்றி பெற முடியாது: மாணிக்கம் தாகூர்",
+   "english_headline": "Manickam Tagore says DMK cannot win any future election without Congress",
+   "category": "Government & Services",
+   "location": "Coimbatore airport, Coimbatore district",
    "importance": "Medium",
    "scope": "district",
    "post_to": "Kovai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "கல்வி",
-    "loc": "கோவை, கணபதி",
-    "hl1": "கோவையில் 17,929 மாணவர்களுக்கு சைக்கிள்",
-    "hl2": "ஜனவரி முதல் வாரத்தில்",
-    "slides": [
-     {
-      "title": "என்ன வருகிறது?",
-      "lines": [
-       "பிளஸ் 1 மாணவர்களுக்கு இலவச சைக்கிள் உதிரிபாகங்கள் வந்துள்ளன",
-       "முதற்கட்டமாக <b>1,214</b> சைக்கிள்களுக்கான பாகங்கள்",
-       "ஹீரோ சைக்கிள்ஸ் நிறுவனத்தின் ஸ்போர்ட்டி மாடல்"
-      ]
-     },
-     {
-      "title": "எங்கே",
-      "lines": [
-       "கணபதி அரசு மேல்நிலைப்பள்ளியில் பொருத்தும் பணி",
-       "பி.எஸ்.ஜி., சர்வஜன பள்ளியிலும் பணி நடக்கிறது",
-       "பணி விறுவிறுப்பாக நடைபெறுகிறது"
-      ]
-     },
-     {
-      "title": "வசதிகள் என்ன?",
-      "lines": [
-       "அகலமான டயர், காலிபர் பிரேக், பெரிய கேரியர்",
-       "ஐ.எஸ்.ஐ. சான்றளிக்கப்பட்ட ஹெல்மெட் வழங்கப்படும்",
-       "<b>750 மி.லி.</b> தண்ணீர் பாட்டில் மற்றும் ஹோல்டரும் உண்டு"
-      ]
-     },
-     {
-      "title": "எத்தனை பேருக்கு?",
-      "lines": [
-       "மாணவர்களுக்கு <b>7,534</b>, மாணவிகளுக்கு <b>10,395</b>",
-       "மொத்தம் <b>17,929</b> சைக்கிள்கள் தேவை",
-       "ஜனவரி முதல் வாரத்தில் விநியோகம் தொடங்க அறிவுறுத்தல்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கோவையில் 17,929 மாணவர்களுக்கு இலவச ஹீரோ சைக்கிள்கள் வழங்கப்பட உள்ளன. அரசு மற்றும் அரசு உதவி பெறும் பள்ளிகளில் பிளஸ் 1 படிக்கும் மாணவர்களுக்கு இந்தச் சைக்கிள்கள் கொடுக்கப்படும். முதற்கட்டமாக 1,214 சைக்கிள்களுக்கான உதிரிபாகங்கள் வந்துள்ளன. கோவை கணபதி அரசு மேல்நிலைப்பள்ளி மற்றும் பி எஸ் ஜி, சர்வஜன பள்ளிகளில் அவற்றைப் பொருத்தும் பணி விறுவிறுப்பாக நடக்கிறது. இந்த ஆண்டு ஹீரோ சைக்கிள்ஸ் நிறுவனம் நவீன ஸ்போர்ட்டி மாடல் சைக்கிள்களை வழங்குகிறது. அகலமான டயர், காலிபர் பிரேக், பெரிய கேரியர் மற்றும் பிரெய்டட் ஸ்டீல் கேபிள் லாக் ஆகிய வசதிகள் இருக்கும். ஐ எஸ் ஐ சான்றளிக்கப்பட்ட ஹெல்மெட், 750 மி லி தண்ணீர் பாட்டில் மற்றும் ஹோல்டரும் வழங்கப்படும். மாணவர்களுக்கு ஆர்மி கிரீன் நிறத்திலும், மாணவிகளுக்கு லைலாக் மிஸ்ட் நிறத்திலும் சைக்கிள்கள் தயாரிக்கப்பட்டுள்ளன. மாவட்டத்தில் 7,534 மாணவர்களுக்கும் 10,395 மாணவிகளுக்கும் என மொத்தம் 17,929 சைக்கிள்கள் தேவைப்படுகின்றன. மாநில அளவில் ஜனவரி முதல் வாரத்தில் விநியோகத்தைத் தொடங்க அறிவுறுத்தப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚲 கோவையில் 17,929 மாணவர்களுக்கு இலவச ஹீரோ சைக்கிள்கள் தயார்\n\n📰 முழு விவரம்:\nகோவை அரசு மற்றும் அரசு உதவி பெறும் பள்ளிகளில் பிளஸ் 1 மாணவர்களுக்கு வழங்கப்படும் இலவச சைக்கிள்களுக்கான உதிரிபாகங்கள் வந்துள்ளன. முதற்கட்டமாக 1,214 சைக்கிள்களுக்கான பாகங்கள் வந்துள்ளன. கணபதி அரசு மேல்நிலைப்பள்ளி மற்றும் பி.எஸ்.ஜி., சர்வஜன பள்ளிகளில் பொருத்தும் பணி நடக்கிறது. ஹீரோ சைக்கிள்ஸ் நிறுவனத்தின் நவீன ஸ்போர்ட்டி மாடல் வழங்கப்படுகிறது.\n🛠️ வசதிகள்: அகலமான டயர், காலிபர் பிரேக், பெரிய கேரியர், பிரெய்டட் ஸ்டீல் கேபிள் லாக், ஐ.எஸ்.ஐ. சான்றளிக்கப்பட்ட ஹெல்மெட், 750 மி.லி. தண்ணீர் பாட்டில் மற்றும் ஹோல்டர்\n🎨 மாணவர்களுக்கு ஆர்மி கிரீன், மாணவிகளுக்கு லைலாக் மிஸ்ட் நிறம்\n🔢 மாணவர்கள் 7,534, மாணவிகள் 10,395; மொத்தம் 17,929 சைக்கிள்கள் தேவை\n🗓️ மாநில அளவில் ஜனவரி முதல் வாரத்தில் விநியோகத்தைத் தொடங்க அறிவுறுத்தல்\n\nHero bicycles for 17,929 students Coimbatore | Coimbatore news\n📍 கணபதி, கோவை | 20 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Ganapathy #கல்வி #CoimbatoreNews",
-   "prompts": "A group of workers in casual work clothes are actively assembling bicycles inside a large, open-air school courtyard. The main action is the fitting of wheels and frames for the new student bikes. The place is the spacious ground of Kanapathy Government Higher Secondary School in Coimbatore, with the school building visible in the background. Several men are seen from behind, bending over the bikes to tighten bolts and attach components. The bicycles are in two distinct colors: army green frames for boys and lilac mist frames for girls. Piles of wide tires, caliper brakes, and large carriers are stacked on nearby tables. IS certified helmets and 750 ml water bottles with holders are arranged in neat rows on the ground. The scene is lit by bright daylight, suggesting a clear day. The camera is at eye level, using a 35 mm lens to capture the busy assembly line and the scale of the operation. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of a partially assembled bicycle frame resting on a workbench, highlighting the specific features of the new student bikes. The focus is on the wide tires and the caliper brakes attached to the wheel. A large carrier is mounted on the rear rack. A braided steel cable lock is coiled next to the bike. An IS certified helmet and a 750 ml water bottle with a holder are placed on the table beside the frame. The frame is painted in army green, indicating it is for a male student. The background is slightly blurred, showing other workers and bicycle parts in the distance. The lighting is natural daylight, casting soft shadows on the metal components. The camera is slightly high, looking down at the table, using a 35 mm lens to emphasize the details of the equipment being prepared for distribution. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/hero-cycles-to-offer-17929-students/4408409",
-   "published": "2026-12-20T04:53:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The reel_script and caption say the free bicycles 'will be given' and the slide says the ready parts are for the students, but the article only states that parts have arrived and fitting work is ongoing; this is consistent enough, but the article does not say the Hero model has 'ISI-certified helmet' as an ISI-certified item explicitly for all—minor paraphrase is fine.; fact-check: The caption's 'Hero bicycles for 17,929 students Coimbatore | Coimbatore news' English line adds 'Coimbatore' in the headline context, which the article supports only via the Coimbatore dateline, so no issue there; however the reel_script claims distribution will start 'in the first week of January', but the article says the state-level instruction is to START distribution in the first week of January, which matches.",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/5d6d8fecba5495a7.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/469c6be174378dbb.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "கோயம்புத்தூர்: 60 வயதிலும் உடற்பயிற்சி மூலம் ஆரோக்கியமாக வாழும் மூவர்",
-   "english_headline": "Coimbatore: three senior citizens stay healthy through daily exercise, say doctors recommend walking, jogging and yoga",
-   "category": "Health",
-   "location": "Coimbatore city, Coimbatore district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Kovai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "உடல்நலம்",
-    "loc": "கோயம்புத்தூர்",
-    "hl1": "கோயம்புத்தூர்: உடற்பயிற்சியால்",
-    "hl2": "60 வயதிலும் ஓடும் மூவர்",
-    "slides": [
-     {
-      "title": "யார் பயிற்சி",
-      "lines": [
-       "20 வயதாக இருந்தாலும் 60 வயதாக இருந்தாலும் உடற்பயிற்சி",
-       "பெண்களுக்கு ஒரு வயதுக்கு பிறகு உடல் எடை அதிகரிக்கும்போது",
-       "ஆண்களுக்கும் முறையான பயிற்சி தேவை"
-      ]
-     },
-     {
-      "title": "எந்தப் பயிற்சிகள்?",
-      "lines": [
-       "ஜாகிங், தோப்புக்கரணம், பிரிஸ்க் வாக், சூரிய நமஸ்காரம்",
-       "காலையிலும் மாலையிலும் செய்யலாம்",
-       "தேவைக்கு அதிகமாக சாப்பிடும் பழக்கத்தை தவிர்க்க வேண்டும்"
-      ]
-     },
-     {
-      "title": "மூவரின் அனுபவம்",
-      "lines": [
-       "60 வயது பயிற்சியாளர் கணேஷ்: தினமும் உடற்பயிற்சி செய்கிறார்",
-       "50 வயதுக்கு மேல் வீராங்கனை கலைமணி மாரத்தானில் முதல் பரிசு",
-       "70 வயது குணசேகரன் முழு மாரத்தான் ஓடி 300 கி.மீ. சைக்கிள்"
-      ]
-     },
-     {
-      "title": "நடக்க",
-      "lines": [
-       "பிசியோதெரபிஸ்டின் ஆலோசனை பெறுவது அவசியம்",
-       "உடல்நிலைக்கு ஏற்ற அசைவு பயிற்சிகளை தெரிந்துகொள்ளுங்கள்",
-       "தசைப் பிடிப்பை குறைக்க தொடர்ந்து அசைவு கொடுங்கள்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "தினமும் உடற்பயிற்சி செய்வதால் 60 வயதிலும் ஆரோக்கியமாக இருக்க முடியும் என்று கோயம்புத்தூரில் மூவர் நிரூபிக்கிறார்கள். 20 வயதாக இருந்தாலும் 60 வயதாக இருந்தாலும் உடற்பயிற்சி அனைவருக்கும் அவசியம். ஒரு குறிப்பிட்ட வயதுக்கு பிறகு பெண்களுக்கு உடல் எடை அதிகரிக்கும்போது அதற்கேற்ற பயிற்சி அவசியம். ஆண்களுக்கும் முறையான உடற்பயிற்சி தேவை என டாக்டர் சந்தீஷ் தெரிவிக்கிறார். ஜாகிங், தோப்புக்கரணம், பிரிஸ்க் வாக், சூரிய நமஸ்காரம் போன்ற பயிற்சிகளை காலையிலும் மாலையிலும் செய்யலாம். தசைப் பிடிப்பைக் குறைக்க உடலுக்கு தொடர்ந்து அசைவு கொடுப்பது உதவும். பீனிக்ஸ் ரன்னர்ஸ் பயிற்சியாளர் கணேஷ், 60 வயதிலும் தினமும் பயிற்சி செய்வதால் உடல்நலப் பிரச்னைகள் இல்லை என்கிறார். 50 வயதுக்கு மேற்பட்ட வீராங்கனை கலைமணி, மாரத்தான் போட்டிகளில் தொடர்ந்து முதல் பரிசு பெற்று வருகிறார். 70 வயது குணசேகரன் இப்போதும் முழு மாரத்தானில் ஓடி, 300 கிலோமீட்டர் வரை சைக்கிளிலும் பயணம் செய்கிறார். நடக்க முடியாதவர்கள் பிசியோதெரபிஸ்டின் ஆலோசனை பெற்று, உடல்நிலைக்கு ஏற்ற பயிற்சிகளை செய்ய வேண்டும். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🏃 கோயம்புத்தூர்: 60 வயதிலும் ஓடும் மூவர் - உடற்பயிற்சியின் ரகசியம்\n\n📰 முழு விவரம்:\n20 வயதோ 60 வயதோ உடற்பயிற்சி அனைவருக்கும் அவசியம் என டாக்டர் சந்தீஷ் கூறுகிறார். பெண்களுக்கு ஒரு வயதுக்கு பிறகு உடல் எடை அதிகரிக்கும்போது அதற்கேற்ற பயிற்சி தேவை. ஆண்களுக்கும் முறையான பயிற்சி அவசியம்.\nஜாகிங், தோப்புக்கரணம், பிரிஸ்க் வாக், சூரிய நமஸ்காரம் போன்ற பயிற்சிகளை காலையிலும் மாலையிலும் செய்யலாம். தேவைக்கு அதிகமாக சாப்பிடும் பழக்கத்தை தவிர்க்க வேண்டும்.\nபீனிக்ஸ் ரன்னர்ஸ் பயிற்சியாளர் கணேஷ் 60 வயதில் தினமும் பயிற்சி செய்வதால் வயதுக்குரிய உடல்நலப் பிரச்னைகள் இல்லை என்கிறார். 50 வயதுக்கு மேற்பட்ட வீராங்கனை கலைமணி மாரத்தான் போட்டிகளில் தொடர்ந்து முதல் பரிசு பெறுகிறார். 70 வயது குணசேகரன் முழு மாரத்தானில் ஓடி, 300 கி.மீ. வரை சைக்கிளிலும் பயணம் செய்கிறார்.\n👉 நடக்க முடியாதவர்கள் பிசியோதெரபிஸ்டின் ஆலோசனை பெற்று, உடல்நிலைக்கு ஏற்ற அசைவு பயிற்சிகளை செய்ய வேண்டும்.\n\nCoimbatore seniors stay fit with daily exercise | Coimbatore news\n📍 கோயம்புத்தூர் | 20 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #CoimbatoreNews #உடற்பயிற்சி #கோவை",
-   "prompts": "A group of senior citizens in their 50s to 70s jog together at dawn on a wide tree-lined road in Coimbatore city, with a few elderly men and one older woman in running shoes and athletic wear moving in a steady line away from the camera. Behind them the road runs past a park with tall trees and a low boundary wall, and a few parked two-wheelers and an autorickshaw sit at the roadside. A man in a T-shirt and track pants stands near the edge of the road, watching the runners, while a woman in a cotton salwar does a slow stretch on the pavement. The sky is pale early-morning light with soft sunrise colours, and faint Marudhamalai hills show in the far background. The camera sits at eye level about 35 mm, wide enough to show the road, the runners and the park together, with all faces turned away or too far to see clearly. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close view of an older man's feet in worn running shoes resting on the pedal of a bicycle on a quiet Coimbatore street in early morning. Beside the bicycle a folded water bottle and a small cloth bag lie on the pavement, and a little of the concrete kerb and a patch of dry leaves are visible. Above the frame, a blurred strip of a park's green trees and a soft morning sky with pale daylight fills the background. The man's knees and lower legs are visible but his face is cropped out of frame. The camera is low, close, at about 35 mm, focusing on the shoes and the bicycle pedal to show that he cycles and keeps active every day. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/if-its-running-its-running-if-its-stagnant-its-sewage-lets-exercise/4408417",
-   "published": "2026-12-20T05:07:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/54367b158a5bfb7a.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/743291cdc961e06e.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "நீதிபதியை விமர்சித்தவர்கள் மீது நடவடிக்கை கோரி புகார் மனு",
-   "english_headline": "Complaint to police seeks action against those who criticised a judge",
-   "category": "Government & Services",
-   "location": "Coimbatore, Coimbatore district",
-   "importance": "Medium",
-   "scope": "local",
-   "post_to": "Kovai Minnal",
-   "slides_spec": {
-    "v": 3,
     "cat": "அரசியல்",
-    "loc": "கோயம்புத்தூர்",
-    "hl1": "கோயம்புத்தூர்: நீதிபதியை",
-    "hl2": "போலீஸ் கமிஷனரிடம் மனு",
+    "loc": "கோவை விமான நிலையம்",
+    "hl1": "கோவை விமான நிலையம்: காங்கிரஸ் இல்லாமல்",
+    "hl2": "மாணிக்கம் தாகூர் பேட்டி",
     "slides": [
      {
-      "title": "என்ன நடந்தது?",
+      "title": "என்ன சொன்னார்?",
       "lines": [
-       "இந்து மக்கள் கட்சி தமிழக மாநிலச் செயலாளர் சூர்யா புகார் மனு",
-       "மனு போலீஸ் கமிஷனரிடம் வழங்கப்பட்டது",
-       "த.மு.மு.க., எஸ்.டி.பி.ஐ. கட்சியினர் மீது குற்றச்சாட்டு"
+       "காங்கிரஸ் இல்லாமல் தி.மு.க. எந்தத் தேர்தலிலும் வெற்றி பெற",
+       "கோவை விமான நிலையத்தில் செய்தியாளர்களிடம் பேசினார்",
+       "காங்கிரஸ் மாநிலத் தலைவர் மாணிக்கம் தாகூர்"
       ]
      },
      {
-      "title": "யார் மீது புகார்?",
+      "title": "தொகுதி மறுவரையறை",
       "lines": [
-       "மதுரை ஐகோர்ட் கிளை நீதிபதி சுவாமிநாதனுக்கு மிரட்டல் பேச்சு",
-       "பிரதமர் மோடி, உள்துறை அமைச்சர் அமித்ஷாவுக்கும் மிரட்டல்",
-       "த.மு.மு.க. மாநிலச் செயலாளர் அமீன் உச்ச நீதிமன்ற உத்தரவை"
+       "தொகுதி மறுவரையறையால் உறுப்பினர்கள் <b>850</b> ஆக உயர்வு",
+       "நாடாளுமன்றம் சந்தைக் கடையாக மாற்றப்பட்டதாக குற்றச்சாட்டு",
+       "தொகுதி மறுவரையறைக்கான சாவி ஆர்.எஸ்.எஸ்.சிடம் உள்ளதாக"
       ]
      },
      {
-      "title": "கோரிக்கை",
+      "title": "வழக்குகள் குறித்து",
       "lines": [
-       "இது சட்டத்திற்கு விரோதமானது என மனுவில் கூறப்பட்டுள்ளது",
-       "அவர்கள் மீது வழக்குப் பதிவு செய்து நடவடிக்கை எடுக்க வேண்டும்",
-       "மனு தாக்கல் செய்யப்பட்டது"
+       "முன்னாள் அமைச்சர்கள் மீதான வழக்குகளால் தி.மு.க.வினர்",
+       "செந்தில் பாலாஜி, துரைமுருகன், பொன்முடி உள்பட <b>7 பேர்</b>",
+       "உதயநிதி ஸ்டாலின் பா.ஜ.க. காலில் விழுந்ததாகக் குற்றச்சாட்டு"
+      ]
+     },
+     {
+      "title": "விஜய் குறித்து",
+      "lines": [
+       "முதல்-அமைச்சர் விஜய் வாங்கிய இடத்துக்கு அனுமதி",
+       "கரூர் சம்பவம் நடந்த <b>4ஆம் நாளில்</b>",
+       "மக்களால் நிராகரிக்கப்பட்ட கட்சியாக தி.மு.க. மாறியுள்ளது"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கோயம்புத்தூரில் நீதிபதியை விமர்சித்தவர்கள் மீது நடவடிக்கை கோரி போலீஸ் கமிஷனரிடம் புகார் மனு அளிக்கப்பட்டுள்ளது. இந்து மக்கள் கட்சி தமிழக மாநிலச் செயலாளர் சூர்யா இந்த மனுவை அளித்தார். த மு மு க மற்றும் எஸ் டி பி ஐ கட்சியினர் மதுரை ஐகோர்ட் கிளை நீதிபதி சுவாமிநாதனுக்கு மிரட்டல் விடுக்கும் வகையில் பேசியதாக மனுவில் குறிப்பிடப்பட்டுள்ளது. மேலும் பிரதமர் மோடி மற்றும் உள்துறை அமைச்சர் அமித்ஷாவுக்கும் மிரட்டல் விடுக்கும் வகையில் பேசியதாக கூறப்பட்டுள்ளது. த மு மு க மாநிலச் செயலாளர் அமீன் உச்ச நீதிமன்ற நீதிபதி அளித்த உத்தரவு தவறானது என்று விமர்சித்துப் பேசியுள்ளார். இது சட்டத்திற்கு விரோதமானது என்றும், அவர்கள் மீது வழக்குப் பதிவு செய்து நடவடிக்கை எடுக்க வேண்டும் என்றும் மனுவில் கூறப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "⚖️ கோயம்புத்தூர்: நீதிபதியை விமர்சித்தவர்கள் மீது நடவடிக்கை கோரி புகார் மனு\n\n📰 முழு விவரம்:\nஇந்து மக்கள் கட்சி தமிழக மாநிலச் செயலாளர் சூர்யா, போலீஸ் கமிஷனரிடம் புகார் மனு அளித்துள்ளார். மதுரை ஐகோர்ட் கிளை நீதிபதி சுவாமிநாதன், பிரதமர் மோடி, உள்துறை அமைச்சர் அமித்ஷா ஆகியோருக்கு மிரட்டல் விடுக்கும் வகையில் த.மு.மு.க. மற்றும் எஸ்.டி.பி.ஐ. கட்சியினர் பேசியுள்ளதாக மனுவில் கூறப்பட்டுள்ளது. த.மு.மு.க. மாநிலச் செயலாளர் அமீன், உச்ச நீதிமன்ற நீதிபதி அளித்த உத்தரவு தவறானது என விமர்சித்துப் பேசியுள்ளார். இது சட்டத்திற்கு விரோதமானது என்றும், அவர்கள் மீது வழக்குப் பதிவு செய்து நடவடிக்கை எடுக்க வேண்டும் என்றும் மனுவில் வலியுறுத்தப்பட்டுள்ளது.\n📅 செய்தி வெளியான நாள்: டிசம்பர் 18, 2026, மாலை 4:56\n🔗 மனுவின் தலைப்பு: நீதிபதியை விமர்சித்தவர்கள் மீது நடவடிக்கை எடுக்க மனு\n\nComplaint seeks action against those who criticised a judge | Coimbatore news\n📍 கோயம்புத்தூர், கோவை மாவட்டம் | 18 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #CoimbatoreNews #கோவை #Police",
-   "prompts": "A man in a white shirt and veshti stands at the counter of a Tamil Nadu police office in Coimbatore city, handing a folded complaint petition to a khaki-uniformed police officer seated behind a wooden desk. Two other men in shirts stand a little behind him, seen from behind, waiting their turn. The room has a tiled floor, a tube light on the ceiling, and a wall with a framed government notice and a bench along one side. Papers and a stack of files lie on the desk. The office looks like a busy government police complex, with a few files and a steel almirah in the background. It is daytime, with soft natural light from a window, and the mood is formal and calm. Camera is at eye level, 35 mm, wide enough to show the desk, the officer, the petitioner and the room. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a hand-written or typed complaint petition lying on a government office desk, with a blue pen placed across the top sheet and a bundle of other papers and a rubber stamp nearby. The paper is plain and white, showing only blurred, unreadable lines of text. Beside it stands a brown wooden desk with a small glass of water and a steel plate under soft daylight from a window. Out of focus at the edge of the frame, a khaki sleeve of a police officer rests on the desk. The shot shows official paperwork and a formal complaint being filed, with the petition as the clear central subject. Camera is slightly high, 35 mm, shallow depth of field. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/plea-to-take-action-against-those-who-criticized-the-judge/4408416",
-   "published": "2026-12-20T05:02:00+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 287, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 4406958 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 16 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 600 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 413 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')",
+   "reel_script": "கோவை விமான நிலையத்தில் காங்கிரஸ் இல்லாமல் தி மு க வெற்றி பெற முடியாது என மாணிக்கம் தாகூர் தெரிவித்தார். கோவை விமான நிலையத்தில் நேற்று செய்தியாளர்களைச் சந்தித்தபோது அவர் இதைக் கூறினார். காங்கிரஸ் மாநிலத் தலைவரான அவர், வாக்கு வங்கி இல்லாத கட்சிகளுக்கு தி மு க இதயத்தில் மட்டுமே இடம் கொடுக்கும் என்றார். தொகுதி மறுவரையறை மூலம் உறுப்பினர்கள் 850 ஆக அதிகரிக்கப்பட்டு, நாடாளுமன்றம் சந்தைக் கடையாக மாற்றப்பட்டுள்ளதாக அவர் குற்றம் சாட்டினார். செந்தில் பாலாஜி, துரைமுருகன், பொன்முடி உள்பட 7 முன்னாள் அமைச்சர்கள் மீதான வழக்குகளால் தி மு க வினர் அமலாக்கத்துறைக்கு பயந்துவிட்டதாகவும் அவர் கூறினார். உதயநிதி ஸ்டாலின் ஊழல் நண்பர்களைக் காப்பாற்ற பா ஜ க காலில் விழுந்ததாகவும் அவர் குற்றம் சாட்டினார். முதல்-அமைச்சர் விஜய் வாங்கிய இடத்துக்கு தி மு க அரசு அனுமதி அளிக்காமல் தடுத்ததாகவும், அதை தவறாக சித்தரிப்பதாகவும் அவர் கூறினார். கரூர் சம்பவம் நடந்த 4ஆம் நாளில் விண்ணப்பித்ததாகக் கூறுவதும் நகைப்புக்குரியது என்றார். மக்களால் நிராகரிக்கப்பட்ட கட்சியாக தி மு க மாறியுள்ளதாக அவர் கூறினார். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🗳️ காங்கிரஸ் இல்லாமல் தி.மு.க. எந்தத் தேர்தலிலும் வெற்றி பெற முடியாது: மாணிக்கம் தாகூர்\n\n📰 முழு விவரம்:\nகோவை விமான நிலையத்தில் நேற்று செய்தியாளர்களைச் சந்தித்த காங்கிரஸ் மாநிலத் தலைவர் மாணிக்கம் தாகூர், காங்கிரஸ் இல்லாமல் தி.மு.க. இனி வரும் எந்தத் தேர்தலிலும் வெற்றி பெற முடியாது என்று தெரிவித்தார்.\nதொகுதி மறுவரையறையால் உறுப்பினர்கள் 850 ஆக அதிகரிக்கப்பட்டு நாடாளுமன்றம் சந்தைக் கடையாக மாற்றப்பட்டதாக அவர் குற்றம் சாட்டினார்.\nசெந்தில் பாலாஜி, துரைமுருகன், அன்பில் மகேஷ் பொய்யாமொழி, அனிதா ராதாகிருஷ்ணன், பொன்முடி உள்பட 7 பேர் மீதான வழக்குகளால் தி.மு.க.வினர் அமலாக்கத்துறைக்குப் பயந்துவிட்டதாகக் கூறினார்.\nஉதயநிதி ஸ்டாலின் ஊழல் நண்பர்களைக் காப்பாற்ற பா.ஜ.க. காலில் விழுந்ததாகவும், தொகுதி மறுவரையறைக்கான சாவி ஆர்.எஸ்.எஸ்.சிடம் கொடுக்கப்பட்டதாகவும் குற்றம் சாட்டினார்.\nமுதல்-அமைச்சர் விஜய் சினிமாவில் நடித்து வாங்கிய இடத்துக்கு தி.மு.க. அரசு அனுமதி அளிக்காமல் தடுத்ததாகவும், தற்போது அதைத் தவறாகச் சித்தரிப்பதாகவும் கூறினார். கரூர் சம்பவம் நடந்த 4ஆம் நாளில் விண்ணப்பித்ததாகக் கூறுவது நகைப்புக்குரியது என்றார்.\nமக்களால் நிராகரிக்கப்பட்ட கட்சியாக தி.மு.க. மாறியுள்ளதாக அவர் தெரிவித்தார்.\n\nCongress leader Manickam Tagore says DMK cannot win without Congress | Coimbatore news\n📍 கோவை விமான நிலையம், கோவை மாவட்டம் | 20 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #CoimbatoreNews #கோவை #Politics",
+   "prompts": "A man in a formal shirt and trousers stands at the center of a crowded area, speaking into multiple microphones held by journalists. The setting is the arrivals or departures hall of Coimbatore Airport, recognizable by its modern architecture, high ceilings, and glass windows letting in natural light. Behind the speaker, a group of about ten to fifteen journalists, seen from behind or in profile, hold up cameras and recording devices. The floor is polished tile, typical of an airport terminal. The atmosphere is busy but focused on the single speaker. The lighting is bright, a mix of artificial ceiling lights and daylight from the windows. The camera is at eye level, 35 mm, capturing the speaker from the waist up with the crowd of reporters filling the foreground and mid-ground, creating a sense of a significant political statement being made in a public transit hub. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up shot focuses on a cluster of microphones and camera lenses pointed towards a single point, representing the intense media attention. The microphones are of various colors, held by hands in different shirts, indicating a diverse group of news outlets. In the blurred background, the interior of the airport terminal is visible, with structural pillars and distant travelers walking by, unaware of the political event. The focus is sharp on the equipment, highlighting the act of reporting. The lighting is consistent with the indoor airport environment, bright and even. The camera is slightly high, looking down at the cluster of mics, emphasizing the convergence of media on the speaker. This detail shot conveys the significance of the statement without showing the faces of the politicians or journalists, adhering to the rule of no recognizable faces. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dailythanthi.com/news/tamilnadu/dmk-cannot-win-elections-without-congress-says-manickam-tagore",
+   "published": "2026-12-20T00:08:04Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 15 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences",
    "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/584001576183f760.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/1b07eabee5dd84fb.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/61379f64b00d6058.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/6eb8e71059b968c9.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "கோவை அரசு மருத்துவமனையில் 14 மாடி கட்டடம்: அரசு ஒப்புதல்",
+   "english_headline": "14-storey OP building approved for Coimbatore Government Hospital campus; announcement expected in budget",
+   "category": "Government & Services",
+   "location": "Coimbatore Government Hospital campus, Coimbatore district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Kovai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "அரசு மருத்துவமனை",
+    "loc": "கோவை அரசு மருத்துவமனை",
+    "hl1": "கோவை அரசு மருத்துவமனையில் 14 மாடி",
+    "hl2": "அரசு ஒப்புதல் அளித்தது",
+    "slides": [
+     {
+      "title": "என்ன கட்டடம்?",
+      "lines": [
+       "14 தளங்களுடன் ஒருங்கிணைந்த ஓ.பி. கட்டடம்",
+       "கோவை அரசு மருத்துவமனை வளாகத்துக்குள் அமையும்",
+       "அறிவிப்பு பட்ஜெட்டில் வெளியாகும் என அமைச்சர் உறுதி"
+      ]
+     },
+     {
+      "title": "எங்கே அமையும்?",
+      "lines": [
+       "அரசு கலைக்கல்லூரியிலிருந்து மருத்துவமனைக்கு வரும் வழியில்",
+       "செமினார் ஹாலிலிருந்து அம்மா உணவகம் வரை",
+       "ஒவ்வொன்றும் <b>17,000 சதுர அடி</b> பரப்பளவு"
+      ]
+     },
+     {
+      "title": "ஏன் புதிய கட்டடம்?",
+      "lines": [
+       "பழைய ஓ.பி. கட்டடம் பழுதடைந்தது",
+       "நகரம் விரிவடைவதால் பெரிய கட்டடம் தேவை",
+       "பழைய ஓ.பி. இடத்தில் பல அடுக்கு வாகன நிறுத்தம்"
+      ]
+     },
+     {
+      "title": "எவை மாறும்?",
+      "lines": [
+       "உள் நோயாளி படுக்கைகள், மகப்பேறு பிரிவு",
+       "செயற்கை கை, கால் தயாரிப்பு மையம்",
+       "நீரிழிவு, காது, மூக்கு, தொண்டை, தோல் பிரிவுகள்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கோவை அரசு மருத்துவமனை வளாகத்தில் 14 மாடி கட்டடம் அமைய தமிழக அரசு ஒப்புதல் அளித்துள்ளது. ஒருங்கிணைந்த ஓ பி கட்டடமாக இது கட்டப்படும். இதற்கான அறிவிப்பு பட்ஜெட்டில் வெளியாகும் என சுகாதார அமைச்சர் அருண்ராஜ் உறுதி அளித்துள்ளார். 18 ஏக்கர் பரப்பளவு கொண்ட இந்த வளாகத்தில் 36 துறைகள் செயல்படுகின்றன. தற்போது 3 தளங்களில் இயங்கிய புற நோயாளிகள் பிரிவு கட்டடம் பழுதடைந்ததால் புதிய கட்டடம் தேவைப்பட்டது. முதலில் 8 தளக் கட்டடம் பரிந்துரைக்கப்பட்டது. நகரம் விரிவடைவதால் பெரிய கட்டடம் கட்ட முடிவு செய்யப்பட்டது. அரசு கலைக்கல்லூரியிலிருந்து மருத்துவமனைக்கு செல்லும் வழியில், செமினார் ஹாலிலிருந்து அம்மா உணவகம் வரையிலான பகுதியில் இது அமையும். ஒவ்வொரு தளமும் 17,000 சதுர அடி பரப்பளவு கொண்டது. பழைய ஓ பி இடத்தில் பல அடுக்கு வாகன நிறுத்துமிடம் கட்டப்படும். உள் நோயாளி படுக்கைகள், செயற்கை கை, கால் தயாரிப்பு மையம், மகப்பேறு சிகிச்சை பிரிவு ஆகியவை புதிய கட்டடத்துக்கு மாற்றப்படும். நீரிழிவு, காது, மூக்கு, தொண்டை, தோல் மற்றும் பால்வினை நோய் பிரிவுகளும் இங்கு மாறும். மருத்துவமனை டீன் கீதாஞ்சலி, அடுத்த 100 ஆண்டுகளுக்கு மக்களின் தேவைகளைப் பூர்த்தி செய்யும் வகையில் இது உருவாக்கப்படும் என்றார். அரசு மருத்துவக் கல்லூரி வளாகத்தில் 500 படுக்கைகள் கொண்ட கிளை மருத்துவமனை திட்டம் கைவிடப்படும் என அதிகாரிகள் தெரிவித்தனர். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🏥 கோவை அரசு மருத்துவமனையில் 14 மாடி கட்டடம்: அரசு ஒப்புதல்\n\n📰 முழு விவரம்:\nகோவை அரசு மருத்துவமனை வளாகத்துக்குள் 14 தளங்களுடன் ஒருங்கிணைந்த ஓ.பி. கட்டடம் அமைக்க தமிழக அரசு ஒப்புதல் அளித்துள்ளது. இதற்கான அறிவிப்பு பட்ஜெட்டில் வெளியாகும் என சுகாதார அமைச்சர் அருண்ராஜ் உறுதி அளித்துள்ளார்.\n🏛️ 18 ஏக்கர் வளாகத்தில் 36 துறைகள், அதிநவீன அறுவை சிகிச்சை அரங்குகள், மண்டல புற்றுநோய் மையம், செயற்கை கை, கால் தயாரிப்பு மையம், மாணவர் விடுதி, நர்சிங் கல்லூரி ஆகியவை உள்ளன.\n🏢 3 தளங்களில் இயங்கிய புற நோயாளிகள் பிரிவு கட்டடம் பழுதடைந்ததால், பொதுப்பணித் துறை 8 தளக் கட்டடம் பரிந்துரைத்தது. அமைச்சர் அருண்ராஜ், செயலர் தரேஸ் அகமது ஆகியோர் இடத்தைப் பார்வையிட்டு சில திருத்தங்களைத் தெரிவித்தனர்.\n🌆 சென்னை ஆய்வுக் கூட்டத்தில் நகரம் விரிவடைவதைக் கருத்தில் கொண்டு பெரிய அளவில் ஓ.பி. பிரிவு கட்ட முடிவு செய்யப்பட்டது. பழைய ஓ.பி. இடத்தில் பல அடுக்கு வாகன நிறுத்துமிடம் கட்டப்படும்.\n📍 அரசு கலைக்கல்லூரியிலிருந்து மருத்துவமனைக்கு வரும் வழியில், செமினார் ஹாலிலிருந்து அம்மா உணவகம் வரை 14 அடுக்கு கட்டடம்; ஒவ்வொன்றும் 17,000 சதுர அடி பரப்பளவு.\n🛏️ உள் நோயாளி படுக்கைகள், செயற்கை கை, கால் தயாரிப்பு மையம், மகப்பேறு சிகிச்சைப் பிரிவு ஆகியவை புதிய கட்டடத்துக்கு மாற்றப்படும். நீரிழிவு, காது, மூக்கு, தொண்டை, தோல் மற்றும் பால்வினை நோய் பிரிவுகளும் இங்கு மாறும்.\n🗣️ மருத்துவமனை டீன் கீதாஞ்சலி: அடுத்த 100 ஆண்டுகளுக்கு மக்களின் மருத்துவத் தேவைகளைப் பூர்த்தி செய்யும் வகையில் கட்டடம் உருவாக்கப்படும்.\n⏸️ அரசு மருத்துவக் கல்லூரி வளாகத்தில் 500 படுக்கைகள் கொண்ட கிளை மருத்துவமனை திட்டம் கைவிடப்படும் என அதிகாரிகள் தெரிவித்தனர்.\n\nCoimbatore Government Hospital 14-storey OP building approved | Coimbatore news\n📍 கோவை அரசு மருத்துவமனை, கோவை மாவட்டம் | 20 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #கோவை #அரசுமருத்துவமனை #CoimbatoreNews",
+   "prompts": "A row of hospital staff in white coats and a few patients with attendants walk along a shaded driveway of a large government hospital campus in Coimbatore city, seen from behind and far away. On one side stands the old three-floor OP block with weathered walls, cracked plaster and rusted balconies, and beside it a cleared patch of ground marked out for the new construction. Further back, a tall concrete frame is partly built, suggesting the planned 14-storey integrated OP building, while the Western Ghats and Marudhamalai hill show faintly in the far background. Two-wheelers are parked along the compound edge and a few TNSTC town buses pass on the road outside the gate. Daylight, clear sky, soft shadows of the trees across the path. Camera at eye level, 35 mm lens, wide enough to show the whole campus. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the cracked wall and peeling plaster of the damaged old outpatient block of the government hospital in Coimbatore, with a faded balcony railing and a rusted drainpipe running down the concrete. In front, a small heap of construction sand and a set of bamboo scaffolding lean against the edge of the building, hinting at new work. A few patients in white and light-coloured sarees sit on a bench at the far edge of the frame, seen from behind and slightly blurred. Mid-morning daylight falls across the weathered facade. Camera slightly high, 35 mm, focusing on the decaying wall and the scaffolding to show the need for the new building. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/a-14-storey-building-is-coming-up-in-the-government-hospital/4408407",
+   "published": "2026-12-20T04:52:00+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; caption copies the article word for word (21 words in a row, 28% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence; caption misses facts of the article (put every one in 📰 முழு விவரம்): 287, ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 4407247 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 440724720261218190614 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'கோயம்புத்தூர்', 'mai')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 3 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/cf8d4673f53d1ba7.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/b30d992c278c39f1.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "கோவை: உக்கடம் பஸ் நிலையம் அருகே புதிய ரவுண்டானா; நெரிசலைக் குறைக்க நடவடிக்கை",
+   "english_headline": "Coimbatore: New roundabout to be built near Ukkadam new bus stand to reduce traffic congestion",
+   "category": "Roads & Transport",
+   "location": "Ukkadam, Coimbatore city, Coimbatore district",
+   "importance": "High",
+   "scope": "local",
+   "post_to": "Kovai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "போக்குவரத்து",
+    "loc": "உக்கடம், கோவை",
+    "hl1": "உக்கடத்தில் புதிய ரவுண்டானா அமைகிறது",
+    "hl2": "24 மீட்டர் விட்டம்",
+    "slides": [
+     {
+      "title": "ஏன் ரவுண்டானா?",
+      "lines": [
+       "உக்கடம் 2-வது பஸ் நிலையத்தில் நெரிசல் அபாயம்",
+       "பஸ்கள் வெளியேறும்போது விபத்து ஏற்படலாம்",
+       "போக்குவரத்தை ஒழுங்குபடுத்த ரவுண்டானா"
+      ]
+     },
+     {
+      "title": "எங்கே, எவ்வளவு?",
+      "lines": [
+       "உக்கடம் 2-வது முனையம் அருகே சுங்கம் பைபாஸ்",
+       "<b>24 மீட்டர்</b> விட்டமுள்ள புதிய ரவுண்டானா",
+       "மாநகராட்சி நிர்வாகம் மூலம் செயல்படுத்தப்படும்"
+      ]
+     },
+     {
+      "title": "பஸ்கள்",
+      "lines": [
+       "உள்ளே வரும் பஸ்கள்: போலீஸ் நிலையம் அருகிலுள்ள நுழைவாயில்",
+       "வெளியேறும் பஸ்கள்: மேம்பாலத்துக்குக் கீழே சுங்கம்",
+       "ரவுண்டானா முடிந்த பின்னரே பஸ் நிலையம் திறக்கப்படும்"
+      ]
+     },
+     {
+      "title": "எப்போது திறப்பு?",
+      "lines": [
+       "பஸ் நிலையத்தில் கான்கிரீட் சாலை உள்ளிட்ட பணிகள்",
+       "<b>இந்த மாத இறுதிக்குள்</b> பணிகளை முடிக்க ஒப்பந்ததாரருக்கு",
+       "பொள்ளாச்சி, உடுமலைப்பேட்டை, பழனி, கேரளாவுக்கு பஸ்கள்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "உக்கடம் பஸ் நிலையம் அருகே போக்குவரத்து நெரிசலைக் குறைக்க புதிய ரவுண்டானா அமைக்கப்பட உள்ளது. உக்கடம் 2-வது பஸ் நிலையத்திலிருந்து பஸ்கள் வெளியே வரும்போது நெரிசலும் விபத்தும் ஏற்படும் அபாயம் உள்ளது. இதைத் தவிர்க்க 24 மீட்டர் விட்டமுள்ள ரவுண்டானா சுங்கம் பைபாஸில் அமைக்கப்படும். சாலை பாதுகாப்புக் கூட்டத்தில் சாலை பாதுகாப்புக் குழு ஆலோசகர் மனுநீதி இத்திட்ட வரைவை முன்மொழிந்தார். கலெக்டர் பவன்குமார் இதற்கு ஒப்புதல் அளித்துள்ளார். மாநகராட்சி நிர்வாகம் மூலம் இது செயல்படுத்தப்படும். உள்ளே வரும் பஸ்கள் போலீஸ் நிலையம் அருகிலுள்ள நுழைவாயிலைப் பயன்படுத்த வேண்டும். வெளியேறும் பஸ்கள் மேம்பாலத்துக்குக் கீழே உள்ள சுங்கம் புறவழிச்சாலையில் செல்ல வேண்டும். ரவுண்டானா கட்டி முடிக்கப்பட்ட பிறகே பஸ் நிலையம் திறக்கப்படும். கான்கிரீட் சாலை உள்ளிட்ட இறுதிக்கட்டப் பணிகள் நடைபெற்று வருகின்றன. இந்த மாத இறுதிக்குள் பணிகளை முடிக்குமாறு ஒப்பந்ததாரருக்கு அறிவுறுத்தப்பட்டுள்ளது. திறந்த பிறகு பொள்ளாச்சி, உடுமலைப்பேட்டை, பழனி, கேரளாவுக்குப் பஸ்கள் இயக்கப்படும். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚦 உக்கடத்தில் நெரிசலைக் குறைக்க 24 மீட்டர் புதிய ரவுண்டானா\n\n📰 முழு விவரம்:\nஉக்கடம் பகுதியில் 2-வது புதிய பஸ் நிலையத்தின் கட்டுமானப் பணிகள் விரைவில் முடிந்து திறக்கப்பட உள்ளன. அந்த பஸ் நிலையத்திலிருந்து பஸ்கள் வெளியே வரும்போது போக்குவரத்து நெரிசலும் விபத்தும் ஏற்படும் அபாயம் உள்ளது. இதைத் தடுக்க உக்கடம் 2-வது முனையம் அருகே சுங்கம் பைபாஸில் 24 மீட்டர் விட்டமுள்ள புதிய ரவுண்டானா அமைக்கப்பட உள்ளது. இதற்கு கலெக்டர் பவன்குமார் ஒப்புதல் அளித்துள்ளார்; மாநகராட்சி நிர்வாகம் மூலம் செயல்படுத்தப்படும். கட்டுமானப் பணிகள் முடிந்ததும் பொள்ளாச்சி, உடுமலைப்பேட்டை, பழனி, கேரளாவுக்குப் பஸ்கள் புதிய பஸ் நிலையத்திலிருந்து இயக்கப்பட உள்ளன.\n📍 இடம்: உக்கடம் 2-வது பஸ் நிலைய முனையம் அருகே சுங்கம் பைபாஸ், கோவை\n🚌 உள்ளே வரும் பஸ்கள்: போலீஸ் நிலையம் அருகிலுள்ள நுழைவாயிலைப் பயன்படுத்த வேண்டும்\n🚌 வெளியேறும் பஸ்கள்: மேம்பாலத்துக்குக் கீழே உள்ள சுங்கம் புறவழிச்சாலையில் வெளியேற வேண்டும்\n🛠️ பஸ் நிலைய இறுதிக்கட்டப் பணிகள்: இந்த மாத இறுதிக்குள் முடிக்க ஒப்பந்ததாரருக்கு அறிவுறுத்தல்\nℹ️ மக்கள் கவனத்திற்கு: ரவுண்டானா கட்டி முடிக்கப்பட்ட பிறகே பஸ் நிலையம் திறக்கப்படும்.\n\nUkkadam new roundabout to reduce traffic | Coimbatore news\n📍 உக்கடம், கோவை மாவட்டம் | 20 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Ukkadam #போக்குவரத்து #CoimbatoreNews",
+   "prompts": "A row of Tamil Nadu town buses and a private bus waits at the edge of a busy bypass road in Ukkadam, Coimbatore city, as traffic thins toward a new roundabout still under construction. Behind them rises the concrete pillar and deck of a flyover, and at the side of the road the entrance and bays of the new bus stand's second terminal are visible. Two-wheelers and an autorickshaw pass on the lane, and a group of construction workers in shirts and trousers stand near a fenced patch of freshly laid road where the 24-metre circle is being marked out with barricades and orange cones. Men in shirts with veshti and women in sarees walk along the footpath, seen from behind and far away. The light is clear daytime sunlight with a pale sky. The camera is at eye level, 35 mm, wide enough to show the flyover, the buses, the bypass and the construction area. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of freshly laid grey concrete road surface at the bus bays of the new Ukkadam bus stand, with a yellow and white road-divider edge and a line of metal barricades and orange cones marking the future roundabout. A town bus is parked at the edge of the frame, its front bumper and wheels visible, with a faint shadow of the flyover pillar across the concrete. A construction worker in a shirt and trousers, seen from behind, bends over the wet concrete with a trowel. The light is bright daytime sun, the camera is low and close, 35 mm, focusing on the textured concrete and the curving edge of the planned roundabout. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dailythanthi.com/news/tamilnadu/coimbatore-a-roundabout-is-being-constructed-near-the-new-ukkadam-bus-stand-to-reduce-traffic-congestion",
+   "published": "2026-12-20T05:09:11Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/1d4725d86208212e.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261220/c2f2886d8665e887.jpg"
    ]
   }
  ]
