@@ -3,14 +3,14 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/awareness-not-enough-ima-plans-to-join-hands-with-direct-rescue-government/4408718",
-  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/2000-street-lights-go-off-in-central-zone-councillors-accuse-municipal-corporation/4408860",
-  "manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/20/வெள்ளலூா்-ஒருங்கிணைந்த-பேருந்து-முனைய-கட்டுமானப்-பணிகள்-40-நாள்களில்-தொடங்கும்-அமைச்சா்-கவிக்னேஷ்-உறுதி",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/closure-of-aliyar-reservoir-due-to-non-availability-of-water/4408880",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tourist-disgruntled-at-bustling-botanical-garden/4408878",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/the-opening-of-the-heaven-gate-at-aranganathar-temple-karamadai/4409167",
   "candidate filter: collected=3",
   "to write: 3 Coimbatore district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Coimbatore; time left 79 min",
-  "try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
   "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
@@ -24,7 +24,7 @@
  ],
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
   "dead for this round: gemini/gemini-3.6-flash",
   "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
@@ -32,47 +32,51 @@
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok groq/qwen/qwen3.8-27b (0s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "ok groq/qwen/qwen3.8-27b (1s)",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
   "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 400: {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generati",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "ok groq/qwen/qwen3.8-27b (3s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
@@ -80,174 +84,182 @@
  ],
  "stories": [
   {
-   "tamil_headline": "வெள்ளலூர் பேருந்து முனைய கட்டுமானம் 40 நாளில் தொடங்கும்: அமைச்சர் உறுதி",
-   "english_headline": "Vellalur integrated bus terminal construction to start within 40 days, minister Vignesh assures",
-   "category": "Government & Services",
-   "location": "Vellalore, Coimbatore city, Coimbatore district",
-   "importance": "High",
-   "scope": "district",
+   "tamil_headline": "காரமடை அரங்கநாதர் கோவிலில் சொர்க்கவாசல் திறப்பு: ஏராளமான பக்தர்கள் வழிபாடு",
+   "english_headline": "Heaven Gate opened at Karamadai Aranganathar Temple on Vaikunta Ekadasi; many devotees worshipped",
+   "category": "Temples & Events",
+   "location": "Karamadai, Mettupalayam, Coimbatore district",
+   "importance": "Medium",
+   "scope": "local",
    "post_to": "Kovai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "அரசு அறிவிப்பு",
-    "loc": "வெள்ளலூர், கோவை",
-    "hl1": "வெள்ளலூர் பேருந்து முனைய பணி 40 நாளில்",
-    "hl2": "ரூ.80 கோடி ஒதுக்கீடு",
+    "cat": "கோவில் விழா",
+    "loc": "காரமடை, மேட்டுப்பாளையம்",
+    "hl1": "காரமடையில் சொர்க்கவாசல் திறப்பு",
+    "hl2": "ஏராளமான பக்தர்கள் வழிபாடு",
     "slides": [
      {
-      "title": "என்ன திட்டம்?",
+      "title": "எங்கே, எப்போது?",
       "lines": [
-       "வெள்ளலூர் ஒருங்கிணைந்த பேருந்து முனையம்",
-       "பாதியில் நிறுத்தப்பட்ட திட்டம் முழுமையாக முடிக்கப்படும்",
-       "திட்டத்துக்கு <b>ரூ.80 கோடி</b> ஒதுக்கீடு"
+       "காரமடை அரங்கநாதர் கோவிலில் சொர்க்கவாசல் திறப்பு",
+       "வைகுண்ட ஏகாதசியை முன்னிட்டு நடந்தது",
+       "நேற்று அதிகாலை <b>4 மணிக்கு</b> கோவில் நடை திறப்பு"
       ]
      },
      {
-      "title": "எப்போது தொடங்கும்?",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "<b>30 முதல் 40 நாள்களுக்குள்</b> ஒப்பந்தப்புள்ளி இறுதி",
-       "அதன் பின் கட்டுமானப் பணிகள் தொடங்கும்",
-       "அரசாணை ஏற்கெனவே வெளியிடப்பட்டுள்ளது"
+       "காலை <b>5:30 மணிக்கு</b> சேஷ வாகனத்தில் பெருமாள் எழுந்தருளல்",
+       "சொர்க்கவாசல் திறந்ததும் மூன்று ஆழ்வார்கள் எதிர்கொண்டு",
+       "ஆழ்வார்கள் மூவருக்கும் சடாரி மரியாதை செய்யப்பட்டது"
       ]
      },
      {
-      "title": "பயன் என்ன?",
+      "title": "பக்தர்கள்",
       "lines": [
-       "உக்கடம், சிங்காநல்லூர், காந்திபுரம் போல வணிக வளர்ச்சி",
-       "கிணத்துக்கடவு தொகுதியிலும் வணிகம் மேம்படும்",
-       "உள்கட்டமைப்பு வசதிகளும் மேம்படும்"
+       "காலை <b>5:45 மணிக்கு</b> பெருமாள் சொர்க்கவாசல் வழியாக வந்தார்",
+       "ஏராளமான பக்தர்கள் நீண்ட வரிசையில் காத்திருந்து வழிபட்டனர்",
+       "நான்கு ரத வீதிகளில் பந்தல்கள் அமைக்கப்பட்டிருந்தன"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "வெள்ளலூர் பேருந்து முனைய கட்டுமானப் பணிகள் 40 நாள்களில் தொடங்கும் என்று அமைச்சர் க.விக்னேஷ் உறுதி அளித்துள்ளார். கோவை மாநகர் வெள்ளலூரில் பாதியில் நிறுத்தப்பட்டுள்ள ஒருங்கிணைந்த பேருந்து முனையத் திட்டத்தை முழுமையாக முடிக்க ரூ.80 கோடி நிதி ஒதுக்கப்பட்டுள்ளது. இதற்கான அரசாணையும் வெளியிடப்பட்டுள்ளது. 30 முதல் 40 நாள்களுக்குள் ஒப்பந்தப்புள்ளி இறுதி செய்யப்பட்டு கட்டுமானப் பணிகள் தொடங்கப்படும் என்று அவர் தெரிவித்தார். உக்கடம், சிங்காநல்லூர், காந்திபுரம் பேருந்து நிலையங்கள் அமைக்கப்பட்டபோது அப்பகுதிகளில் வணிக வளர்ச்சி ஏற்பட்டது. அதேபோல வெள்ளலூர் பேருந்து நிலையம் அமைவதன் மூலம் கிணத்துக்கடவு தொகுதியிலும் வணிகமும் உள்கட்டமைப்பு வசதிகளும் மேம்படும். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚌 வெள்ளலூர் பேருந்து முனைய கட்டுமானம் 40 நாளில் தொடங்கும்: அமைச்சர் உறுதி\n\n📰 முழு விவரம்:\nகோவை மாநகர், வெள்ளலூரில் பாதியில் நிறுத்தப்பட்டுள்ள ஒருங்கிணைந்த பேருந்து முனையத் திட்டத்தை முழுமையாக முடிக்க ரூ.80 கோடி நிதி ஒதுக்கப்பட்டு, அரசாணை வெளியிடப்பட்டுள்ளது.\n30 முதல் 40 நாள்களுக்குள் ஒப்பந்தப்புள்ளி இறுதி செய்யப்பட்டு கட்டுமானப் பணிகள் தொடங்கப்படும் என மதுவிலக்கு ஆயத்தீர்வைத் துறை அமைச்சர் க.விக்னேஷ் தெரிவித்துள்ளார்.\nஉக்கடம், சிங்காநல்லூர், காந்திபுரம் பேருந்து நிலையங்கள் அமைக்கப்பட்டபோது அப்பகுதிகளில் வணிக வளர்ச்சி ஏற்பட்டதைப் போல, வெள்ளலூர் பேருந்து நிலையத்தால் கிணத்துக்கடவு தொகுதியிலும் வணிகமும் உள்கட்டமைப்பு வசதிகளும் மேம்படும்.\n\n📍 இடம்: வெள்ளலூர், கோவை மாநகர்\n📞 அறிவிப்பு: அமைச்சர் க.விக்னேஷ், செய்தியாளர் சந்திப்பு\n\nCoimbatore Vellalur bus terminal work to start in 40 days | Coimbatore news\n📍 வெள்ளலூர், கோவை மாவட்டம் | 21 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Vellalur #பேருந்துநிலையம் #CoimbatoreNews",
-   "prompts": "A government minister in a formal shirt stands at a podium addressing a group of journalists in a government hall. The setting is an indoor press conference room in Coimbatore, with plain walls and official decor. Several reporters are seen from behind, holding microphones and recording devices, facing the minister. The minister is speaking, gesturing slightly with his hands. The room is well-lit with artificial light, typical of an official government building. The atmosphere is formal and focused on the announcement regarding the Vellalur bus terminal. The camera is at eye level, capturing the interaction between the official and the media. The scene emphasizes the official nature of the statement and the attention of the press. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up view of a microphone on a stand in front of a government official, with the blurred background of a press conference room. The microphone is the central object, symbolizing the announcement being made. The background shows the indistinct shapes of journalists and the interior of a government hall in Coimbatore. The lighting is bright and even, highlighting the microphone and the immediate foreground. The camera is slightly high, focusing on the equipment used for the press conference. This detail shot emphasizes the act of communication and the official source of the news about the bus terminal construction. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/20/வெள்ளலூா்-ஒருங்கிணைந்த-பேருந்து-முனைய-கட்டுமானப்-பணிகள்-40-நாள்களில்-தொடங்கும்-அமைச்சா்-கவிக்னேஷ்-உறுதி",
-   "published": "2026-12-21T03:32:31+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 72 words; need 95-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "reel_script": "காரமடை அரங்கநாதர் கோவிலில் வைகுண்ட ஏகாதசியை முன்னிட்டு சொர்க்கவாசல் திறக்கப்பட்டது. நேற்று அதிகாலை 4 மணிக்கு கோவில் நடை திறக்கப்பட்டு, மூலவருக்கு சிறப்பு அபிஷேகமும் அலங்கார பூஜையும் செய்யப்பட்டன. காலை 5:30 மணிக்கு ஸ்ரீதேவி, பூதேவி சமேதராக அரங்கநாத பெருமாள் சேஷ வாகனத்தில் சொர்க்கவாசல் முன் எழுந்தருளினார். சொர்க்கவாசல் திறந்ததும் நம்மாழ்வார், திருமங்கையாழ்வார், ராமானுஜர் ஆகிய மூன்று ஆழ்வார்களும் பெருமாளை எதிர்கொண்டு சேவித்தனர். அவர்கள் மூவருக்கும் சடாரி மரியாதை செய்யப்பட்டது. அதைத் தொடர்ந்து காலை 5:45 மணிக்கு பெருமாள் சொர்க்கவாசல் வழியாக வந்தார். ஏராளமான பக்தர்கள் சொர்க்கவாசல் முன் நின்று பெருமாளை வழிபட்டனர். நீண்ட வரிசையில் காத்திருந்து சொர்க்கவாசல் வழியாக சென்றனர். நகரின் நான்கு ரத வீதிகளில் பந்தல்கள் அமைக்கப்பட்டிருந்தன; ஒவ்வொரு பந்தலிலும் சுவாமியை நிறுத்தி கட்டளை பூஜை செய்யப்பட்டது. வைகுண்ட ஏகாதசி விழா கடந்த 10ம் தேதி பகல் பத்து உற்சவத்துடன் தொடங்கியது. மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🛕 காரமடை அரங்கநாதர் கோவிலில் சொர்க்கவாசல் திறப்பு: ஏராளமான பக்தர்கள் வழிபாடு\n\n📰 முழு விவரம்:\nவைகுண்ட ஏகாதசியை முன்னிட்டு காரமடை அரங்கநாதர் கோவிலில் சொர்க்கவாசல் திறக்கப்பட்டது. ஏராளமான பக்தர்கள் சுவாமியை வழிபட்டனர்.\nவைகுண்ட ஏகாதசி விழா கடந்த 10ம் தேதி பகல் பத்து உற்சவத்துடன் தொடங்கியது.\nநேற்று அதிகாலை 4:00 மணிக்கு கோவில் நடை திறக்கப்பட்டு, மூலவருக்கு சிறப்பு அபிஷேகம் மற்றும் அலங்கார பூஜை செய்யப்பட்டது.\nகாலை 5:30 மணிக்கு சேஷ வாகனத்தில் ஸ்ரீதேவி, பூதேவி சமேதராக அரங்கநாத பெருமாள் சொர்க்கவாசல் முன் எழுந்தருளினார்.\nசொர்க்கவாசல் திறந்ததும் நம்மாழ்வார், திருமங்கையாழ்வார், ராமானுஜர் ஆகிய மூன்று ஆழ்வார்கள் பெருமாளை எதிர்கொண்டு சேவித்தனர்; மூவருக்கும் சடாரி மரியாதை செய்யப்பட்டது.\nகாலை 5:45 மணிக்கு பெருமாள் சொர்க்கவாசல் வழியாக வந்தார். திரளான பக்தர்கள் வழிபட்டனர்; சொர்க்கவாசல் வழியாக செல்ல பக்தர்கள் காலையிலேயே நீண்ட வரிசையில் காத்திருந்தனர்.\nநகரின் நான்கு ரத வீதிகளில் பந்தல்கள் அமைக்கப்பட்டு, ஒவ்வொரு பந்தலிலும் சுவாமியை நிறுத்தி கட்டளை பூஜை செய்யப்பட்டது.\n📍 இடம்: காரமடை அரங்கநாதர் கோவில், மேட்டுப்பாளையம், கோவை மாவட்டம்\n🗓️ நாள்: நேற்று (டிசம்பர் 20, 2026) வைகுண்ட ஏகாதசி\n\nKaramadai Aranganathar temple Heaven Gate opened on Vaikunta Ekadasi | Coimbatore news\n📍 காரமடை, மேட்டுப்பாளையம் | 21 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Karamadai #CoimbatoreNews #கோவை",
+   "prompts": "Devotees throng the Sorga Vasal gateway of the Karamadai Aranganathar Temple in Mettupalayam as the decorated deity of Aranganatha Perumal, carried on a Sesha vahanam with Sridevi and Bhudevi, emerges through the golden-lit gate at dawn on Vaikunta Ekadasi. The place is a traditional South Indian temple complex in Karamadai, Coimbatore district, with a tall stone gopuram, a white and ochre gateway, and temple lamps glowing in the pre-dawn half-light. Crowds of devotees stand in front of the gate, mostly men in white veshti and shirts and women in cotton and silk sarees, with their backs to the camera and hands folded in prayer. Temple attendants in dhoti carry the decorated palanquin, and the figures of the deity are fully covered in flower garlands and jewellery. Early morning, soft golden light, cool winter air. Camera at eye level, 35 mm lens, wide enough to show the gate, the palanquin and the crowd. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a long queue of devotees waiting in front of the Sorga Vasal at the Karamadai temple, with ornate brass lamps and a flower-decorated pillar in the foreground. Women in cotton and silk sarees and men in white veshti stand in a line on the temple's stone floor, seen from behind, holding small brass plates with flowers, coconuts and camphor. Pandal cloth canopies and string lights are visible at the edge of the frame, and a temple attendant in dhoti stands at the side. Early morning, warm lamp glow mixed with soft daylight, slight haze of incense smoke. Camera slightly high, 50 mm lens, shallow depth of field, focusing on the hands holding the offerings and the gate in the background. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/the-opening-of-the-heaven-gate-at-aranganathar-temple-karamadai/4409167",
+   "published": "2026-12-21T00:26:03+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 283, ('{'title': 'இதையும் படிங்க', 'maincat': 'நாமக்கல்', 'maincati'); 4407727 ('{'title': 'இதையும் படிங்க', 'maincat': 'நாமக்கல்', 'maincati'); 440772720261219062537 ('{'title': 'இதையும் படிங்க', 'maincat': 'நாமக்கல்', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'நாமக்கல்', 'maincati'); 19 ('{'title': 'இதையும் படிங்க', 'maincat': 'நாமக்கல்', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'நாமக்கல்', 'maincati')",
    "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/84b4f55db0a1f003.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/ede0b9e9b0565fc0.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/406da317944319ed.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/07a8ceaa0e313cd5.jpg"
    ]
   },
   {
-   "tamil_headline": "கோவை மத்திய மண்டலத்தில் 2,000 தெருவிளக்குகள் எரியவில்லை; கவுன்சிலர்கள் குற்றச்சாட்டு",
-   "english_headline": "2,000 street lights not working in Coimbatore central zone; councillors blame the corporation",
-   "category": "Civic Issues",
-   "location": "Coimbatore central zone, Coimbatore district",
-   "importance": "High",
-   "scope": "",
-   "post_to": "Kovai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "சிவில் பிரச்சினை",
-    "loc": "கோவை மத்திய மண்டலம்",
-    "hl1": "மத்திய மண்டலத்தில் 2,000 தெருவிளக்குகள்",
-    "hl2": "கவுன்சிலர்கள் குற்றச்சாட்டு",
-    "slides": [
-     {
-      "title": "என்ன பிரச்சினை?",
-      "lines": [
-       "சில வீதிகளில் 10 விளக்குகளில் 3 மட்டுமே எரிகின்றன",
-       "சில வீதிகளில் ஒரு விளக்கும் எரிவதில்லை",
-       "தரமற்ற பல்புகளும் பராமரிப்பு இல்லாமையுமே காரணம் என மக்கள்"
-      ]
-     },
-     {
-      "title": "கூட்டத்தில் புகார்",
-      "lines": [
-       "மத்திய மண்டலத்தில் மட்டும் <b>2,000</b> தெருவிளக்குகள் எரியவில்லை",
-       "47வது வார்டு பிரபாகரன் நிரந்தர தீர்வு கோரினார்",
-       "பராமரிப்பு நிறுவனத்தினர் மிரட்டுவதாக 48வது வார்டு பிரபா"
-      ]
-     },
-     {
-      "title": "அதிகாரிகள் உறுதி",
-      "lines": [
-       "விரைவில் <b>1,200</b> பிட்டிங்ஸ் சப்ளை செய்வதாக நிறுவனம் தகவல்",
-       "எந்த வார்டில் எத்தனை விளக்கு எரியவில்லை என்ற பட்டியல்",
-       "பராமரிப்பு நிறுவனத்தை உதவி கமிஷனர் கண்டித்தார்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கோவை மத்திய மண்டலத்தில் 2,000 தெருவிளக்குகள் எரியவில்லை. மாநகராட்சி மத்திய மண்டல கூட்டத்தில் கவுன்சிலர்கள் இந்தப் புகாரை எழுப்பினர். சில வீதிகளில் 10 தெருவிளக்குகள் இருந்தால் அதில் 3 மட்டுமே எரிகின்றன. சில வீதிகளில் ஒன்றுகூட எரிவதில்லை. தரமற்ற பல்புகளைப் பயன்படுத்தும் ஒப்பந்ததாரர்கள், பராமரிப்பு இல்லாததே காரணம் என பொதுமக்கள் குற்றம் சாட்டுகின்றனர். 47வது வார்டு உறுப்பினர் பிரபாகரன், வார்டு மக்கள் தன்னிடம் போன் செய்து கேட்பதாகவும், இதற்கு நிரந்தர தீர்வு வேண்டும் என்றும் கூறினார். 48வது வார்டு கவுன்சிலர் பிரபா, தெருவிளக்கு பற்றி கூட்டத்தில் பேசியதால் பராமரிப்பு நிறுவனத்தினர் தன்னை அழைத்து மிரட்டுவதாகத் தெரிவித்தார். நிறுவனப் பிரதிநிதிகள், தேவையான பிட்டிங்ஸ் மற்றும் பல்புகள் கிடைத்தால் உடனடியாக சீரமைக்கப்படும் என்றனர். விரைவில் 1,200 பிட்டிங்ஸ் சப்ளை செய்வதாகவும் தெரிவித்தனர். எந்தெந்த வார்டுகளில் எத்தனை விளக்குகள் எரியவில்லை என்ற பட்டியலை அடுத்த வாரம் சமர்ப்பிக்க உதவி கமிஷனர் உத்தரவிட்டார். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "💡 கோவை மத்திய மண்டலத்தில் 2,000 தெருவிளக்குகள் எரியவில்லை\n\n📰 முழு விவரம்:\nகோவை மாநகரின் பல பகுதிகளில் தெருவிளக்குகள் சரியாக எரிவதில்லை. சில வீதிகளில் 10 விளக்குகளில் 3 மட்டுமே எரிகின்றன; சில வீதிகளில் ஒன்றுகூட எரிவதில்லை. தரமற்ற பல்புகள் பயன்படுத்தும் ஒப்பந்ததாரர்கள், பராமரிப்பு இல்லாமையே காரணம் என பொதுமக்கள் குற்றம் சாட்டுகின்றனர்.\nஇரு நாட்களுக்கு முன் நடந்த மாநகராட்சி மத்திய மண்டலக் கூட்டத்திலும் இந்தப் புகார் எதிரொலித்தது. மத்திய மண்டலத்தில் மட்டும் 2,000 தெருவிளக்குகள் எரியவில்லை என 47வது வார்டு உறுப்பினர் பிரபாகரன் தெரிவித்தார். இதை ஆமோதித்த 48வது வார்டு கவுன்சிலர் பிரபா, பராமரிப்பு நிறுவனத்தினர் தன்னை மிரட்டுவதாகக் கூறினார்.\nநிறுவனப் பிரதிநிதிகள், தேவையான பிட்டிங்ஸ், பல்புகள் சப்ளை செய்தால் உடனடியாக சீரமைக்கப்படும் என்றனர். விரைவில் 1,200 பிட்டிங்ஸ் சப்ளை செய்வதாகவும் கூறினர். எந்தெந்த வார்டுகளில் எத்தனை விளக்குகள் எரியவில்லை என்ற பட்டியலை அடுத்த வாரம் சமர்ப்பிக்க உதவி கமிஷனர் அறிவுறுத்தினார்; பராமரிப்பு நிறுவனத்தையும் அவர் கண்டித்தார்.\n\nCoimbatore 2,000 street lights not working central zone | Coimbatore news\n📍 கோவை மத்திய மண்டலம், கோவை மாவட்டம் | 20 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Coimbatore #தெருவிளக்கு #CoimbatoreNews",
-   "prompts": "A row of street light poles on a busy Coimbatore city road at dusk, with only one or two of the lamps glowing while most of the other lights remain dark. Several sets of lamps on tall concrete poles line the pavement, and a few two-wheelers and an autorickshaw pass by on the tarmac. Shops with closed shutters stand along the roadside, and a corporation worker in a plain uniform stands near the base of a pole, looking up at the unlit fixture. Dusk light fades into a dim blue sky, with the faint silhouette of distant hills at the edge of the city. The camera is at eye level, shot at 35 mm, wide enough to show the whole street and the contrast between lit and dark lamps. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a street light fixture on a concrete pole in a Coimbatore central zone street, with its bulb housing dark and the glass cover dusty. Beside it, a small cardboard box of replacement bulbs and fittings sits on the pavement, unopened, next to a bundle of electrical cables. Behind it, a worker in a khaki uniform stands partly out of focus, seen from behind, with an unlit street and a few parked two-wheelers in the background. Evening light is soft and dim, with the sky turning grey-blue. The camera is slightly high, at 35 mm, focusing on the dark fixture and the bulb box in the foreground. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/2000-street-lights-go-off-in-central-zone-councillors-accuse-municipal-corporation/4408860",
-   "published": "2026-12-20T21:16:03+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 67 ('இதன் பின் பேசிய வா.67 வித்யா, ‘‘ரங்கநாதபுரம் பள்ளியை சுத்தம்'); 32 ('வா.32 கவுன்சிலர் பார்த்திபன் பேசுகையில், ‘‘ரத்தினபுரி மருதாச'); 6 ('சூயஸ் நிறுவனத்துக்கு, மத்திய மண்டலத்தில் மட்டும் ரூ.6 லட்சம்')",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/2064989a83b4f363.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/b7c26ba9751eb900.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "போதைப் பழக்கத்தில் இருந்து மீட்க ‘ஒளிவிளக்கு’ திட்டம்: அரசுடன் இணைந்து செயல்படுத்த ஐ.எம்.ஏ. முடிவு",
-   "english_headline": "Coimbatore: IMA to launch 'Olivilakku' scheme with Tamil Nadu government to rescue youth from drug addiction through direct screening and rehabilitation",
-   "category": "Health",
-   "location": "Coimbatore, Coimbatore district",
+   "tamil_headline": "ஆழியாறு கவியருவி தற்காலிகமாக மூடல்: நீர் வரத்து குறைந்ததால் சுற்றுலா பயணியர் அனுமதி நிறுத்தம்",
+   "english_headline": "Aliyar Kaviyaruvi falls temporarily closed to tourists as water flow decreases after no rain",
+   "category": "Roads & Transport",
+   "location": "Aliyar Kaviyaruvi falls, Pollachi forest range, Pollachi, Coimbatore district",
    "importance": "Medium",
-   "scope": "district",
+   "scope": "local",
    "post_to": "Kovai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "போதை ஒழிப்பு",
-    "loc": "கோவை",
-    "hl1": "கோவையில் போதையில் இருந்து மீட்க",
-    "hl2": "ஐ.எம்.ஏ. - அரசு இணைந்து",
+    "cat": "சுற்றுலா அறிவிப்பு",
+    "loc": "ஆழியாறு, பொள்ளாச்சி",
+    "hl1": "ஆழியாறு கவியருவி தற்காலிக மூடல்",
+    "hl2": "நீர் வரத்து குறைவு",
     "slides": [
      {
-      "title": "புதிய திட்டம்",
+      "title": "என்ன நடந்தது?",
       "lines": [
-       "போதைப்பொருள் பழக்கத்தில் இருந்து இளைஞர்களை மீட்க",
-       "தமிழக அரசுடன் இணைந்து இந்திய மருத்துவர்கள் சங்கம்",
-       "விரைவில் அரசுடன் புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தாகிறது"
+       "ஆழியாறு கவியருவியில் போதிய நீர் வரத்து இல்லை",
+       "கவியருவி தற்காலிகமாக மூடப்பட்டுள்ளது",
+       "வனத்துறையினர் தகவல் தெரிவித்தனர்"
       ]
      },
      {
-      "title": "நேரடி ஆய்வு",
+      "title": "ஏன் மூடப்பட்டது?",
       "lines": [
-       "மாவட்ட போதை தடுப்பு குழுக்களுடன் இணைந்து மருத்துவர் குழு",
-       "பள்ளி, கல்லூரி, பணியிடங்களில் அடிமையானவர்களை அடையாளம் காணும்",
-       "விழிப்புணர்வு கூட்டங்கள் பாதிக்கப்பட்டவர்களை சென்றடைவதில்லை"
+       "மழை பெய்யாததால் நீர் வரத்து <b>குறைந்தது</b>",
+       "சுற்றுலா பயணியர் அதிகம் வந்து செல்லும் அருவி",
+       "அருவியில் இயற்கையாக நீர் கொட்டுகிறது"
       ]
      },
      {
-      "title": "சிகிச்சை",
+      "title": "முன்பு என்ன",
       "lines": [
-       "மனநல மருத்துவர், உளவியலாளர், நரம்பியல் நிபுணர்கள் மூலம்",
-       "அரசு அங்கீகாரம் பெற்ற மறுவாழ்வு மையங்களுக்கு சிகிச்சைக்கு",
-       "முழுமையாக மீட்கும் வழி செய்யப்படும்"
+       "கடந்த மார்ச் <b>13ம் தேதி</b> அனுமதி நிறுத்தம்",
+       "ஜூலை மாதம் முதல் மீண்டும் அனுமதி",
+       "பண்டிகை, விடுமுறை நாட்களில் கூட்டம்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கோவையில் இளைஞர்களை போதைப் பழக்கத்தில் இருந்து மீட்க ‘ஒளிவிளக்கு’ என்ற புதிய திட்டம் தொடங்கப்படுகிறது. இதற்கு இந்திய மருத்துவர்கள் சங்கம், தமிழக அரசுடன் இணைந்து செயல்படுத்த முடிவு செய்துள்ளது. ‘போதை இல்லா தமிழகம்’ திட்டத்தின் கீழ், பள்ளி, கல்லூரிகளில் போதைப்பொருள் ஒழிப்பு மன்றங்கள் அமைத்து விழிப்புணர்வு ஏற்படுத்தப்படுகிறது. மேலும், போலீசாரும் தனியார் விடுதிகளில் அவ்வப்போது சோதனை நடத்தி வருகின்றனர். ஆனால், விழிப்புணர்வு கூட்டங்கள் மட்டுமே போதாது என்பதால், மாவட்ட போதை ஒழிப்பு குழுக்களுடன் இணைந்து பணியாற்ற ஐ.எம்.ஏ. தமிழ்நாடு கிளையும் முன்வந்துள்ளது. சுகாதாரத்துறை அமைச்சர் அருண்ராஜ் ஆர்வம் காட்டியதையடுத்து, விரைவில் அரசுடன் புரிந்துணர்வு ஒப்பந்தம் கையெழுத்தாகவுள்ளதாக ஐ.எம்.ஏ. மாநிலத் தலைவர் டாக்டர் ரவிக்குமார் தெரிவித்துள்ளார். இதன்படி, போதைக்கு அடிமையானவர்களை அடையாளம் காண, மருத்துவர் குழு பள்ளி, கல்லூரி மற்றும் பணியிடங்களில் நேரடி ஆய்வு நடத்தும். அவர்களுக்கு மனநல மருத்துவர்கள், உளவியலாளர்கள் மற்றும் நரம்பியல் நிபுணர்கள் மூலம் சிறப்பு கவுன்சிலிங் வழங்கப்படும். பின்னர், அரசு அங்கீகாரம் பெற்ற மறுவாழ்வு மையங்களுக்கு சிகிச்சைக்காகப் பரிந்துரைக்கப்பட்டு, முழுமையாக மீட்க வழி செய்யப்படும். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🫶 கோவையில் போதையில் இருந்து இளைஞர்களை மீட்க ‘ஒளிவிளக்கு’ திட்டம்\n\n📰 முழு விவரம்:\nஇளைஞர்களிடையே அதிகரித்து வரும் போதைப்பொருள் பழக்கத்தில் இருந்து அவர்களை மீட்க, தமிழக அரசுடன் இணைந்து ‘ஒளிவிளக்கு’ என்ற புதிய திட்டத்தை இந்திய மருத்துவர்கள் சங்கம் (ஐ.எம்.ஏ.) தொடங்கவுள்ளது.\nபோதைப்பொருள் ஒழிப்பு குறித்த விழிப்புணர்வு கூட்டங்கள் பெரும்பாலும் மாணவர்களிடம் பேசுவதோடு முடிந்துவிடுகின்றன. போதைக்கு அடிமையானவர்கள் அந்தக் கூட்டங்களுக்கு வருவதில்லை என்பதால் அவர்களைச் சென்றடைவதில்லை.\n📍 இடம்: மாவட்ட போதை தடுப்பு குழுக்களுடன் இணைந்து பள்ளி, கல்லூரி மற்றும் பணியிடங்களில் நேரடி ஆய்வு\n🧠 சிகிச்சை: ஐ.எம்.ஏ. மனநல மருத்துவர்கள், உளவியலாளர்கள், நரம்பியல் நிபுணர்கள் மூலம் சிறப்பு கவுன்சிலிங்\n🏥 பரிந்துரை: அரசு அங்கீகாரம் பெற்ற மறுவாழ்வு மையங்களுக்கு சிகிச்சைக்காகப் பரிந்துரை\n📝 அரசுடன் புரிந்துணர்வு ஒப்பந்தம் விரைவில் கையெழுத்தாகவுள்ளதாக ஐ.எம்.ஏ. மாநிலத் தலைவர் டாக்டர் ரவிக்குமார் தெரிவித்துள்ளார்.\n\nCoimbatore Olivilakku drug rehab scheme with IMA | Coimbatore news\n📍 கோவை மாவட்டம் | 21 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #போதை #CoimbatoreNews #கோவை",
-   "prompts": "A group of doctors in white coats and a few youths sit around a long table inside a government hall in Coimbatore, where an official memorandum of understanding is being prepared for the Olivilakku scheme against drug addiction. The room has high ceilings, ceiling fans, a framed portrait-free wall and a stack of blank documents and pens on the table. Two or three men in shirts and trousers sit with their backs to the camera while a doctor in a white coat, seen slightly from behind, speaks to a small group of young people in plain shirts and jeans seated on a bench nearby. The scene is in daylight coming through tall windows, with the Coimbatore city morning light softening the room. Camera at eye level, 35 mm, wide enough to show the whole hall and the people's posture; figures are far enough away to be unidentifiable and no text or logos are visible. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of an open counselling file and a stethoscope resting on a wooden desk in a clinic-style room in Coimbatore, with a few stacked blank registration forms and a small pen beside them. In the blurred background, a young man in a plain shirt sits with his back to the camera, his head bowed, while a doctor's white coat sleeve is visible at the edge of the frame. Soft daylight falls across the desk from a window, showing the calm, quiet atmosphere of a counselling session. No readable text or labels are visible; the camera is slightly high, 35 mm, focused on the desk objects with the seated youth softly out of focus. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/awareness-not-enough-ima-plans-to-join-hands-with-direct-rescue-government/4408718",
-   "published": "2026-12-20T19:00:04+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b) - NOT CLEAN, held from posting - problems: reel_script copies the article word for word (15 words in a row, 13% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence",
-   "note": "free-model draft anthropic/claude-haiku-5-5 + proofread groq/qwen/qwen3.8-27b, 13 attempt(s), 1 validator problem(s)",
+   "reel_script": "ஆழியாறு கவியருவியில் நீர் வரத்து குறைந்ததால் அருவி தற்காலிகமாக மூடப்பட்டுள்ளது. பொள்ளாச்சி வனச்சரகத்துக்கு உட்பட்ட இந்த அருவிக்கு சுற்றுலா பயணியர் அதிகளவில் வந்து செல்கின்றனர். மழை பெய்யாததால் கவியருவிக்கு வரும் நீர் குறைந்துவிட்டது. இதனால் போதிய நீர் வரத்து இல்லாததால் அருவி மூடப்பட்டதாக வனத்துறையினர் தெரிவித்தனர். தண்ணீர் வரத்து குறைவு மற்றும் பராமரிப்புப் பணிகள் மேற்கொள்ள இருந்ததால், கடந்த மார்ச் 13ஆம் தேதி முதல் சுற்றுலா பயணியர் செல்ல அனுமதி நிறுத்தி வைக்கப்பட்டது. நீர் வரத்து அதிகரித்ததால் கடந்த ஜூலை மாதம் முதல் மீண்டும் அனுமதிக்கப்பட்டனர். பண்டிகை மற்றும் விடுமுறை நாட்களிலும் பயணியர் குடும்பத்துடன் வந்து அருவியில் குளித்து மகிழ்ந்தனர். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌊 ஆழியாறு கவியருவி தற்காலிகமாக மூடல்: நீர் வரத்து குறைவு\n\n📰 முழு விவரம்:\nபொள்ளாச்சி வனச்சரகத்துக்கு உட்பட்ட ஆழியாறு கவியருவியில் போதிய நீர் வரத்து இல்லாததால் அருவி தற்காலிகமாக மூடப்பட்டுள்ளது. இயற்கையாகக் கொட்டும் இந்த அருவிக்கு சுற்றுலா பயணியர் அதிகளவில் வந்து செல்கின்றனர். தண்ணீர் வரத்து குறைவு மற்றும் பராமரிப்புப் பணி மேற்கொள்ள இருந்ததால், கடந்த மார்ச் 13ஆம் தேதி முதல் அனுமதி நிறுத்தி வைக்கப்பட்டது. நீர் வரத்து அதிகரித்ததால் கடந்த ஜூலை மாதம் முதல் பயணியர் அனுமதிக்கப்பட்டனர். தற்போது மழை பெய்யாததால் நீர் வரத்து குறைந்து, கவியருவி மீண்டும் மூடப்பட்டுள்ளதாக வனத்துறையினர் தெரிவித்தனர்.\n📍 இடம்: ஆழியாறு கவியருவி, பொள்ளாச்சி வனச்சரகம்\n👮 நடவடிக்கை: வனத்துறையினர் அருவியை தற்காலிகமாக மூடியுள்ளனர்\nஅருவிக்குச் செல்ல திட்டமிட்டிருப்போர் இந்த தகவலை கவனத்தில் கொள்ளுங்கள். தேவைப்படுவோருக்கு Share செய்யுங்கள்.\n\nAliyar Kaviyaruvi falls temporarily closed | Pollachi news\n📍 ஆழியாறு, பொள்ளாச்சி, கோவை மாவட்டம் | 21 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Pollachi #ஆழியாறு #CoimbatoreNews",
+   "prompts": "A forest department staff member in khaki uniform stands beside a wooden barrier blocking the path to the Kaviyaruvi falls at Aliyar in Pollachi forest range, where a few tourists in casual clothes and sarees are turned back at a distance. The place is a forested hill trail near the Aliyar dam area, with tall green trees, rocky slopes and the Western Ghats hills in the far background under a clear, dry sky. Behind the barrier the falls can be seen as a thin, weak trickle of water down a dark rock face, showing the low water flow. Two-wheelers are parked at the forest gate and a few tourists stand in small groups seen from behind, some with bags and umbrellas. It is bright daylight with no rain, and the scene feels quiet and empty of bathers. Shot at eye level from a slight distance with a 35 mm lens, wide enough to show the barrier, the trail, the dry rock face and the surrounding forest. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a wooden barrier gate with a metal chain across a forest path leading to the Kaviyaruvi falls at Aliyar, with dry leaves and damp stones on the ground. Beyond the barrier, the rock face of the falls shows only a thin, weak trickle of water instead of a strong cascade, making the low flow clear. The surroundings are dry forest vegetation and rocks with no rain puddles, in bright daylight. A forest department staff member in khaki stands out of focus at the edge of the frame, seen from behind. The camera is at ground level, slightly angled, with a 35 mm lens focused on the barrier and the trickling water in the background. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/closure-of-aliyar-reservoir-due-to-non-availability-of-water/4408880",
+   "published": "2026-12-20T21:22:05+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: fact-check: The article gives no date for when the falls were closed to tourists in March; the draft's 'கடந்த மார்ச் 13ஆம் தேதி' is a date the article states, so that is fine, but the caption adds '👮 நடவடிக்கை: வனத்துறையினர் அருவியை தற்காலிகமாக மூடியுள்ளனர்' which is a reasonable restatement; however the caption says 'மீண்டும் மூடப்பட்டுள்ளதாக' - acceptable. Main issue: the reel_script says 'மழை பெய்யாததால்... போதிய நீர் வரத்து இல்லாததால் அருவி மூடப்பட்டதாக' presents the cause twice in one place, and 'பராமரிப்புப் பணிகள்' is an added cause not clearly in the article (article says 'பராமரிப்பு பணி மேற்கொள்ள இருந்ததால்' - it is in the article, so this is fine). The reel_script also says 'அருவியில் குளித்து மகிழ்ந்தனர்' which the article supports. The caption's 'அருவியை தற்காலிகமாக மூடியுள்ளனர்' as a 'நடவடிக்கை' by the forest department is supported. Re-evaluating strictly: the draft's content is accurate, so no substantive factual problems were found.",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 13 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/51518396b0476fa6.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/a2ddd5c77be0eda3.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/754d147e1c7d42ec.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/15f6b6c4999ababe.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "வால்பாறை தாவரவியல் பூங்கா புதர் சூழ்ந்து பாழடைந்தது: பயணியர் அதிருப்தி",
+   "english_headline": "Valparai botanical garden overgrown with bushes; tourists unhappy",
+   "category": "Civic Issues",
+   "location": "Valparai, Coimbatore district",
+   "importance": "Medium",
+   "scope": "local",
+   "post_to": "Kovai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "பொதுமக்கள் புகார்",
+    "loc": "வால்பாறை",
+    "hl1": "வால்பாறை தாவரவியல் பூங்கா புதர்",
+    "hl2": "ஒரு ஆண்டுக்கு மேல்",
+    "slides": [
+     {
+      "title": "பூங்கா நிலை",
+      "lines": [
+       "வால்பாறையில் தாவரவியல் பூங்கா புதர் சூழ்ந்து காணப்படுகிறது",
+       "சுற்றுலா பயணியர் கடும் அதிருப்தியில் உள்ளனர்",
+       "கடந்த <b>ஒரு ஆண்டுக்கு மேல்</b> பராமரிப்பு இல்லை"
+      ]
+     },
+     {
+      "title": "பின்னணி",
+      "lines": [
+       "ஆறு ஆண்டுகளுக்கு முன் <b>5.6 கோடி ரூபாய்</b> மதிப்பீட்டில்",
+       "வால்பாறை நகராட்சி சார்பில் அமைக்கப்பட்ட பூங்கா",
+       "நுழைவு கட்டணம் <b>ரூ.20</b>"
+      ]
+     },
+     {
+      "title": "மக்கள் புகார்",
+      "lines": [
+       "பூங்காவின் கேண்டீன் திறக்கப்படுவதில்லை",
+       "பகலில் பாம்புகளும், மாலையில் சிறுத்தையும் காணப்படுகின்றன",
+       "புதரை அகற்றக் கோரி பலமுறை புகார் அளிக்கப்பட்டது"
+      ]
+     },
+     {
+      "title": "அதிகாரிகள் பதில்",
+      "lines": [
+       "நகராட்சி பொறியாளர் ஆறுமுகம் பதில் அளித்தார்",
+       "புதர்களை அகற்ற விரைவில் டெண்டர் விடப்படும்",
+       "அரசின் அனுமதி பெற்ற பின் அழகுபடுத்தும் பணி தொடங்கும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "வால்பாறை தாவரவியல் பூங்கா புதர் சூழ்ந்து பாழடைந்து கிடக்கிறது. ஆறு ஆண்டுகளுக்கு முன் 5.6 கோடி ரூபாய் மதிப்பீட்டில் வால்பாறை நகராட்சி சார்பில் இந்தப் பூங்கா அமைக்கப்பட்டது. பூங்காவில் நுழைவு கட்டணமாக ரூ.20 வசூலிக்கப்படுகிறது. ஆரம்பத்தில் உள்ளூர் மக்களும், சுற்றுலா பயணியரும் ஆர்வத்துடன் பூங்காவைக் கண்டு ரசித்தனர். ஆனால் கடந்த ஒரு ஆண்டுக்கு மேலாக பூங்காவில் எவ்வித பராமரிப்பும் செய்யப்படவில்லை. பூங்காவின் கேண்டீன் திறக்கப்படுவதில்லை. புதர் சூழ்ந்துள்ளதால் பகலில் பாம்புகளும், மாலையில் சிறுத்தையும் காணப்படுவதாகப் பொதுமக்கள் தெரிவிக்கின்றனர். புதரை அகற்றக் கோரி பலமுறை புகார் அளித்தும் நகராட்சி அதிகாரிகள் நடவடிக்கை எடுக்கவில்லை. நகராட்சி பொறியாளர் ஆறுமுகம், சுற்றுலா பயணியர் நலன் கருதி புதர்களை அகற்றவும் அடிப்படை வசதிகள் செய்யவும் விரைவில் டெண்டர் விடப்படும் என்று தெரிவித்துள்ளார். அரசின் அனுமதி பெற்ற பின் அழகுபடுத்தும் பணி தொடங்கப்படும். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🌿 வால்பாறை தாவரவியல் பூங்கா புதர் சூழ்ந்து பாழடைந்தது\n\n📰 முழு விவரம்:\nவால்பாறையில் நகராட்சி சார்பில் ஆறு ஆண்டுகளுக்கு முன் 5.6 கோடி ரூபாய் மதிப்பீட்டில் அமைக்கப்பட்ட தாவரவியல் பூங்கா புதர் சூழ்ந்து காணப்படுகிறது. கடந்த ஒரு ஆண்டுக்கு மேலாக எவ்வித பராமரிப்பும் இல்லை. பூங்காவின் கேண்டீன் திறக்கப்படுவதில்லை. பகலில் பாம்புகளும், மாலையில் சிறுத்தையும் காணப்படுவதாக மக்கள் தெரிவிக்கின்றனர். புதரை அகற்றக் கோரி பலமுறை புகார் அளித்தும் நடவடிக்கை இல்லை என்பதால் சுற்றுலா பயணியர் அதிருப்தியடைந்துள்ளனர். நகராட்சி பொறியாளர் ஆறுமுகம், விரைவில் டெண்டர் விடப்படும் என்றும், அரசின் அனுமதிக்குப் பின் அழகுபடுத்தும் பணி தொடங்கும் என்றும் தெரிவித்துள்ளார்.\n🎟️ நுழைவு கட்டணம்: ரூ.20\n\nValparai botanical garden overgrown with bushes | Coimbatore news\n📍 வால்பாறை, கோவை மாவட்டம் | 20 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Valparai #CoimbatoreNews #கோவை",
+   "prompts": "A few visitors stand on an overgrown footpath inside a municipal botanical garden in Valparai hill town, looking at dense, unkempt bushes and tall weeds that have swallowed the flower beds and benches. Seen from behind at a distance, a man in a shirt and trousers and a woman in a salwar suit stand near a closed, shuttered canteen counter with faded shutters and a rusted metal gate. Behind them the green wall of the Western Ghats rises under soft grey monsoon-style daylight, with mist hanging over the distant forest slopes. The garden's boundary wall and a small concrete entry gate with an empty ticket booth are visible on one side. Eye-level camera, 35 mm, wide enough to show the neglected garden and the surrounding hills. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a neglected garden bench and a cracked concrete pathway swallowed by thick, tangled bushes and dry grass inside the Valparai botanical garden. Dead leaves and debris lie on the path, a rusted iron railing is half hidden by overgrowth, and a few overgrown shrubs press against the edge of the walkway. In the soft, overcast daylight, the scene shows the wild, unmaintained state of the park, with a faint suggestion of a visitor's shoe at the frame edge. No people are clearly visible, and the detail conveys the lack of upkeep. Camera slightly high, 50 mm, shallow depth of field focusing on the bush-covered bench. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/tourist-disgruntled-at-bustling-botanical-garden/4408878",
+   "published": "2026-12-20T21:22:05+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 0 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/f5533302ead84c07.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261221/d28a97d409578a65.jpg"
    ]
   }
  ]

@@ -1,6 +1,56 @@
-09:05:08 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
-09:05:17 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-09:05:27 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-09:05:30 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
-09:05:36 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
-09:05:57 0 held news to fix: []
+13:05:56 hold lifted: RN-20 - not grounded: location 'நகரம்' is not in the article - the location IS in the article (checked again)
+13:06:05 hold lifted: RN-63 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+13:06:14 hold lifted: RN-166 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+13:06:17 hold lifted: RN-185 - not grounded: location 'ரோடு' is not in the article - the location IS in the article (checked again)
+13:06:23 hold lifted: RN-213 - not grounded: location 'சாலை' is not in the article - the location IS in the article (checked again)
+13:06:42 1 held news to fix: ['RN-880']
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The draft's caption calls the closure '👮 நடவடிக்கை' (enforcement action) by the forest department, but the article only says the forest department informed that the falls were closed temporarily due to low water flow; it does not describe an enforcement action.
+  The slide 'இப்போது' line 'சுற்றுலா பயணியர் அருவிக்கு செல்ல அனுமதி இல்லை' is consistent with the closure, but the slide 'பின்னணி' line 'பண்டிகை, விடுமுறை நாட்களில் கூட்டம் அதிகம்' is supported by the article; no issue there.
+  The caption says the closure is due to 'நீர் வரத்து இல்லை' (no water inflow at all), while the article says 'போதிய நீர் வரத்து இல்லாததால்' (insufficient water inflow) - an overstatement of the article's claim.
+  The reel_script states the March 13 suspension was due to 'தண்ணீர் வரத்து குறைவு மற்றும் பராமரிப்புப் பணி', which matches the article; however the caption claims the same, fine. The slide 'மார்ச் 13ஆம் தேதி அனுமதி நிறுத்தப்பட்டது' omits that the article says 'கடந்த மார்ச் மாதம், 13ம் தேதி' - consistent.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The draft's caption calls the closure '👮 நடவடிக்கை' (enforcement action) by the forest department, but the article only says the forest department informed that the falls were closed temporarily due to low water flow; it does not describe an enforcement action.
+  fact-check: The slide 'இப்போது' line 'சுற்றுலா பயணியர் அருவிக்கு செல்ல அனுமதி இல்லை' is consistent with the closure, but the slide 'பின்னணி' line 'பண்டிகை, விடுமுறை நாட்களில் கூட்டம் அதிகம்' is supported by the article; no issue there.
+  fact-check: The caption says the closure is due to 'நீர் வரத்து இல்லை' (no water inflow at all), while the article says 'போதிய நீர் வரத்து இல்லாததால்' (insufficient water inflow) - an overstatement of the article's claim.
+  fact-check: The reel_script states the March 13 suspension was due to 'தண்ணீர் வரத்து குறைவு மற்றும் பராமரிப்புப் பணி', which matches the article; however the caption claims the same, fine. The slide 'மார்ச் 13ஆம் தேதி அனுமதி நிறுத்தப்பட்டது' omits that the article says 'கடந்த மார்ச் மாதம், 13ம் தேதி' - consistent.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  known issue meta_article: caption talks about the article instead of the news ('தகவல் வெளியிடப்படவில்லை') - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  hl1 (the first headline on screen) must name the place 'பொள்ளாச்சி', e.g. 'பொள்ளாச்சி: ...' or 'பொள்ளாச்சி-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 13 ('தண்ணீர் வரத்து குறைவு மற்றும் பராமரிப்பு பணி மேற்கொள்ள இருந்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1646. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+13:07:11 RN-880 FIXED - posts with the corrected text: ஆழியாறு கவியருவி தற்காலிகமாக மூடல்: நீர் வரத்து குறைவால் சுற்றுலா பயணியர் அனுமதி
