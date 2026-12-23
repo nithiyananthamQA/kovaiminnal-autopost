@@ -12462,3 +12462,103 @@ filed: 0 Coimbatore district stories (target 1), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":1,"updated":0} 
 stories: 0
+writing [N]: கோயம்புத்தூர் மாவட்டத்தில் நாளை மின்தடை: (காலை 10:00 முதல் ம
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 10 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3-flash-preview (12s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  slides_spec.loc 'கோவை மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 110 ('கோயம்புத்தூர் மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: (காலை 10'); 22 ('கோயம்புத்தூர் மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: (காலை 10'); 110 ('பட்டி, செட்டிபாளையம்.பீடம்பள்ளி (PEEDAMPALLY 110 KV) துணை மி'); 11 ('பட்டி, செட்டிபாளையம்.பீடம்பள்ளி (PEEDAMPALLY 110 KV) துணை மி'); 110 ('(110 kV உள்வரும் சுவிட்சுகள் பராமரிப்பு, எர்த் பிட் போல்ட்-ந'); 110 ('கோயம்புத்தூர் மாவட்டத்தில் நாளை மின்தடை: (காலை 10:00 முதல் ம')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (12s)
+attempt 2 gemini/gemini-3-flash-preview: 2 problems
+  caption needs 5 hashtags (Instagram max), has 6
+  hl1 (the first headline on screen) must name the place 'அரிசிபாளையம்', e.g. 'அரிசிபாளையம்: ...' or 'அரிசிபாளையம்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (12s)
+attempt 3 gemini/gemini-3-flash-preview: 2 problems
+  reel_script sentence 1 (heard in the first 3 seconds) must name the place 'அரிசிபாளையம்' and the news itself, e.g. 'அரிசிபாளையம்-இல் ... 3 பேர் கைது.' - viewers decide in 3 seconds whether the news is about their area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 110 ('கோயம்புத்தூர் மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: (காலை 10'); 22 ('கோயம்புத்தூர் மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: (காலை 10'); 110 ('பட்டி, செட்டிபாளையம்.பீடம்பள்ளி (PEEDAMPALLY 110 KV) துணை மி'); 11 ('பட்டி, செட்டிபாளையம்.பீடம்பள்ளி (PEEDAMPALLY 110 KV) துணை மி'); 110 ('(110 kV உள்வரும் சுவிட்சுகள் பராமரிப்பு, எர்த் பிட் போல்ட்-ந'); 110 ('கோயம்புத்தூர் மாவட்டத்தில் நாளை மின்தடை: (காலை 10:00 முதல் ம')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3-flash-preview (12s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3-flash-preview (9s)
+factcheck by gemini/gemini-3-flash-preview: 1 problems
+  The article does not mention the date 'December 24' or the day 'Thursday' mentioned in the reel_script, slides, and caption.
+attempt 4 gemini/gemini-3-flash-preview: 1 problems
+  fact-check: The article does not mention the date 'December 24' or the day 'Thursday' mentioned in the reel_script, slides, and caption.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (4s)
+attempt 5 groq/openai/gpt-oss-120b: 3 problems
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+dead for this round: groq/openai/gpt-oss-120b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  reel_script must end with exactly: மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  slides_spec.loc 'கோயம்புத்தூர் மாவட்டம்' is only the district: write the town / village / area the article names (people share news of their own area)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('கோயம்புத்தூர் மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: (காலை 10'); 11 ('பட்டி, செட்டிபாளையம்.பீடம்பள்ளி (PEEDAMPALLY 110 KV) துணை மி'); கவுண்டம்பாளையம் ('பட்டி, செட்டிபாளையம்.பீடம்பள்ளி (PEEDAMPALLY 110 KV) துணை மி'); 22 ('கோயம்புத்தூர் மாவட்டத்தில் நாளை மின்தடை: (காலை 10:00 முதல் ம')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 4 problems
+  reel_script has English words (kV) - the voice cannot read them; write them in Tamil letters
+  reel_script must have no English letters (write English words and abbreviations in Tamil script)
+  hl1 (the first headline on screen) must name the place 'ஓக்மண்டபம்', e.g. 'ஓக்மண்டபம்: ...' or 'ஓக்மண்டபம்-இல் ...' - viewers share news of their own area
+  known issue english_in_voice: voice script has English words the voice skips (kV) - rewrite so it does not happen again
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 22 ('கோயம்புத்தூர் மாவட்டம் - மின்தடை ஏற்படும் பகுதிகள்: (காலை 10'); 11 ('பட்டி, செட்டிபாளையம்.பீடம்பள்ளி (PEEDAMPALLY 110 KV) துணை மி'); 22 ('கோயம்புத்தூர் மாவட்டத்தில் நாளை மின்தடை: (காலை 10:00 முதல் ம')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (4s)
+proofread by groq/qwen/qwen3.8-27b: 1 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+ok anthropic/claude-haiku-5-5
+earlier stories still waiting for images: []
+instagram check: 50 recent posts read from the page
+pick round: only the picked links are written (research_free/pick.py)
+manual link added: https://tamil.samayam.com/tamil-nadu/news/power-outage-across-tamilnadu-on-december-24-2026-due-to-maintenance-work/articleshow/136973232.cms#district-section
+candidate filter: collected=1
+to write: 1 Coimbatore district candidates (max 1 stories)
+round: top 1 of 1 candidates
+candidates waiting: 1 Coimbatore; time left 39 min
+try (N) manual=True: https://tamil.samayam.com/tamil-nadu/news/power-outage-acros
+NOT filed (N) கோயம்புத்தூர் மாவட்டத்தில் நாளை மின்தடை: (காலை 10:: duplicate after write
+candidate loop ended: left 0, tried={'N': 1}, done={'N': 0}, time left 36 min
+filed: 0 Coimbatore district stories (target 1), reels only
+queue: 0 news waiting to be written
+All News sheet: {"ok":true,"added":0,"updated":1} 
+stories: 0
