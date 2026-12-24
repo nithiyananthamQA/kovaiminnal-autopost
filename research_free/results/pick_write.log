@@ -1,9 +1,9 @@
-writing [N]: கோவை இளம்பெண் படுகொலை: குற்றவாளிகளை உடனடியாக கைது செய்ய வேண்
-writing [N]: கோவையில் பெண் ஐ.டி. ஊழியர் கொலை: சிங்கப்பெண் படை, காவலன் செய
+writing [N]: தொடா் விடுமுறை: ரயில் மற்றும் பேருந்து நிலையங்களில் அலைமோதிய
+writing [N]: கோவையில் ஐடி பெண் ஊழியர் தலை துண்டிக்கப்பட்டு கொடூர கொலை: 4 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -29,194 +29,271 @@ fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-writing [N]: மலைப்பாதையில் கவிழ்ந்த வேன் அதிர்ஷ்டவசமாக தப்பிய டிரைவர்
+writing [N]: கோவையில் ஐடி பெண் ஊழியர் கொடூர கொலை; குற்றவாளிகள் மீது  நடவட
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+ok groq/openai/gpt-oss-120b (5s)
+attempt 1 groq/openai/gpt-oss-120b: 3 problems
+  missing key: reel_script
+  missing key: caption
+  missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok groq/openai/gpt-oss-120b (4s)
-attempt 1 groq/openai/gpt-oss-120b: 1 problems
-  reel_script has 62 words; need 68-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok gemini/gemini-3-flash-preview (12s)
-attempt 1 gemini/gemini-3-flash-preview: 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 1 problems
   hl1 (the first headline on screen) must name the place 'கோயம்புத்தூர்', e.g. 'கோயம்புத்தூர்: ...' or 'கோயம்புத்தூர்-இல் ...' - viewers share news of their own area
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
 switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 58 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4411273 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 441127320261223232403 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 23 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok anthropic/claude-haiku-5-5
+  reel_script has 79 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4412106 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 441210620261224175537 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 1, ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
+ok groq/qwen/qwen3.8-27b (3s)
+attempt 2 groq/qwen/qwen3.8-27b: 1 problems
+  caption copies the article word for word (22 words in a row, 33% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/qwen/qwen3.8-27b (0s)
-factcheck by groq/qwen/qwen3.8-27b: 3 problems
-  Slide 1, line 2 contains a grammatical error/typo: 'தெரிவித்துள்ளார' is missing the final letter 'ர்' (should be 'தெரிவித்துள்ளார்').
-  Slide 2, title 'கனிமொழியின்' is incomplete and lacks a clear meaning in Tamil (it means 'Kanimozhi's' but has no noun to modify).
-  Slide 3, title 'அவரது' is incomplete and lacks a clear meaning in Tamil (it means 'Her/His' but has no noun to modify).
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: Slide 1, line 2 contains a grammatical error/typo: 'தெரிவித்துள்ளார' is missing the final letter 'ர்' (should be 'தெரிவித்துள்ளார்').
-  fact-check: Slide 2, title 'கனிமொழியின்' is incomplete and lacks a clear meaning in Tamil (it means 'Kanimozhi's' but has no noun to modify).
-  fact-check: Slide 3, title 'அவரது' is incomplete and lacks a clear meaning in Tamil (it means 'Her/His' but has no noun to modify).
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 55 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4411273 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 441127320261223232403 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 23 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 284, ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 4411273 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 441127320261223232403 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 23 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'சிவகங்கை', 'maincati')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script must have no English letters (write English words and abbreviations in Tamil script)
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1613. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
-
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok groq/qwen/qwen3.8-27b (1s)
-real photo step skipped for 'Vegetable mini-lorry overturns on Valpar': real photos switched off
-ok groq/qwen/qwen3.8-27b (1s)
-factcheck by groq/qwen/qwen3.8-27b: 5 problems
-  Missing important fact: The article states the victim was killed by her lover (காதலனாலேயே), but the reel_script and slides only mention the murder or the lover's role in a way that doesn't explicitly state the cause/agent as clearly as the article's core fact, or rather, the draft misses the explicit statement that the lover committed the murder in the main narrative flow, though it is implied. However, a more critical issue is the missing detail about the specific demand regarding the 'Singappen Padai' and 'Kavalan App' being mere announcements, which is a key part of the critique.
-  Invented detail/Inaccurate phrasing: The caption footer includes 'Coimbatore IT employee murder, Annamalai demands action | Coimbatore news' which is fine, but the line '👮 நடவடிக்கை: குற்றவாளியின் பெற்றோர் காவல்துறையில் பணியில் இருப்பது குறிப்பிடத்தக்கது' is labeled as 'Action' (நடவடிக்கை) which is misleading; the article describes this as a notable fact (குறிப்பிடத்தக்கது), not an action taken by the police or government in response to the crime.
-  Ungrammatical/Incomplete sentence: In slides_spec, slide 2, line 2 ends abruptly with '<b>10 முதல் 15' without completing the sentence (missing 'நிமிடங்களுக்குள்...').
-  Ungrammatical/Incomplete sentence: In slides_spec, slide 4, line 3 ends abruptly with 'சார்பு' (Assistant) without completing the sentence (missing 'ஆய்வாளர்களாகப் பணியில் உள்ளனர்' or similar).
-  Missing important fact: The reel_script does not explicitly mention that the victim was an IT employee in the first sentence, it says '24 வயது பெண் ஐ டி ஊழியர்' which is correct, but the headline and caption are consistent. However, the reel_script misses the specific point that Annamalai questioned the *utility* (பயன்) of the Singappen Padai and Kavalan App, framing them as mere publicity, which is a central part of the article's title and body.
-claude rewrite 1 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: Missing important fact: The article states the victim was killed by her lover (காதலனாலேயே), but the reel_script and slides only mention the murder or the lover's role in a way that doesn't explicitly state the cause/agent as clearly as the article's core fact, or rather, the draft misses the explicit statement that the lover committed the murder in the main narrative flow, though it is implied. However, a more critical issue is the missing detail about the specific demand regarding the 'Singappen Padai' and 'Kavalan App' being mere announcements, which is a key part of the critique.
-  fact-check: Invented detail/Inaccurate phrasing: The caption footer includes 'Coimbatore IT employee murder, Annamalai demands action | Coimbatore news' which is fine, but the line '👮 நடவடிக்கை: குற்றவாளியின் பெற்றோர் காவல்துறையில் பணியில் இருப்பது குறிப்பிடத்தக்கது' is labeled as 'Action' (நடவடிக்கை) which is misleading; the article describes this as a notable fact (குறிப்பிடத்தக்கது), not an action taken by the police or government in response to the crime.
-  fact-check: Ungrammatical/Incomplete sentence: In slides_spec, slide 2, line 2 ends abruptly with '<b>10 முதல் 15' without completing the sentence (missing 'நிமிடங்களுக்குள்...').
-  fact-check: Ungrammatical/Incomplete sentence: In slides_spec, slide 4, line 3 ends abruptly with 'சார்பு' (Assistant) without completing the sentence (missing 'ஆய்வாளர்களாகப் பணியில் உள்ளனர்' or similar).
-  fact-check: Missing important fact: The reel_script does not explicitly mention that the victim was an IT employee in the first sentence, it says '24 வயது பெண் ஐ டி ஊழியர்' which is correct, but the headline and caption are consistent. However, the reel_script misses the specific point that Annamalai questioned the *utility* (பயன்) of the Singappen Padai and Kavalan App, framing them as mere publicity, which is a central part of the article's title and body.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 67 words; need 68-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption copies the article word for word (15 words in a row, 20% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-images made: 2 for 'Vegetable mini-lorry overturns on Valpar'
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0104","first":"RN-948"}
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-posting job started at once
 ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The draft names the accused as 'சஞ்சய்' (Sanjay) in the caption and in the slide text ('குற்றவாளி சஞ்சயின் பெற்றோர்'). The article does name him ('குற்றவாளியான சஞ்சயின்'), but the victim's identity is not given; no check is needed on the accused since the article names him. (Not a problem for the accused name itself.)
-  The draft says the victim was killed 'காதலனால்' (by her boyfriend) as an established fact in the headline; the article states this, so this is fine.
-  reel_script says the crime was in 'கொடூரமான முறையில்' — the article supports this wording, so no issue.
-  The slides_spec line 'இவை வெறும் அறிவிப்புகளாக மட்டும் இருப்பதாக அவர்' is truncated and ungrammatical; it ends without a verb (should be 'விமர்சித்தார்' or similar) and has no clear meaning in Tamil.
-  The reel_script omits the article's key point that the accused's parents are police sub-inspectors being mentioned as the notable context; it is included, so this is not missing. However the caption states the accused is 'சஞ்சய்' and his parents are police officers, consistent with article.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The draft names the accused as 'சஞ்சய்' (Sanjay) in the caption and in the slide text ('குற்றவாளி சஞ்சயின் பெற்றோர்'). The article does name him ('குற்றவாளியான சஞ்சயின்'), but the victim's identity is not given; no check is needed on the accused since the article names him. (Not a problem for the accused name itself.)
-  fact-check: The draft says the victim was killed 'காதலனால்' (by her boyfriend) as an established fact in the headline; the article states this, so this is fine.
-  fact-check: reel_script says the crime was in 'கொடூரமான முறையில்' — the article supports this wording, so no issue.
-  fact-check: The slides_spec line 'இவை வெறும் அறிவிப்புகளாக மட்டும் இருப்பதாக அவர்' is truncated and ungrammatical; it ends without a verb (should be 'விமர்சித்தார்' or similar) and has no clear meaning in Tamil.
-  fact-check: The reel_script omits the article's key point that the accused's parents are police sub-inspectors being mentioned as the notable context; it is included, so this is not missing. However the caption states the accused is 'சஞ்சய்' and his parents are police officers, consistent with article.
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The victim's name 'சுவாதி' (Swathi) is given in the draft (reel_script, slides_spec, caption) but the article does not name her in a way that clearly establishes it; more importantly, the article does say the name came from the phone, so the name is in the article — however, the victim of a murder with dismembered body is not a rape/sexual offence case, so naming is permissible; no minor is involved. Reconsidered: no name problem.
+  The reel_script says a 'ஹெல்மெட், செல்போன்' were found near the body, but the article says a helmet and a 'வெட்டப்பட்ட கேக்' (cut cake-like objects) were scattered, and a phone was found; the draft omits the scattered items and misstates them as a helmet and phone only.
+  The caption says 'சம்பவ இடத்தில் 2 கத்திகள் மீட்பு' (2 knives recovered at the scene), but the article says the knives were recovered from near the area where the body was found, not at the scene itself.
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The victim's name 'சுவாதி' (Swathi) is given in the draft (reel_script, slides_spec, caption) but the article does not name her in a way that clearly establishes it; more importantly, the article does say the name came from the phone, so the name is in the article — however, the victim of a murder with dismembered body is not a rape/sexual offence case, so naming is permissible; no minor is involved. Reconsidered: no name problem.
+  fact-check: The reel_script says a 'ஹெல்மெட், செல்போன்' were found near the body, but the article says a helmet and a 'வெட்டப்பட்ட கேக்' (cut cake-like objects) were scattered, and a phone was found; the draft omits the scattered items and misstates them as a helmet and phone only.
+  fact-check: The caption says 'சம்பவ இடத்தில் 2 கத்திகள் மீட்பு' (2 knives recovered at the scene), but the article says the knives were recovered from near the area where the body was found, not at the scene itself.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 96 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 28 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 6253 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 2117 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 4 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 5 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 4 problems
+  The slides_spec 'எப்போது?' slide and caption state the event is on 'டிசம்பர் 25' and the caption gives the date as 'டிசம்பர் 25, 2026', but the article only mentions Christmas on December 25 without a year; the year 2026 is an invented detail.
+  The reel_script and caption say the crowd is at 'சிங்காநல்லூர்' bus stand, which matches the article, but the slides_spec 'பயணிகள் உடைமைகளை பத்திரமாக வைத்துக்கொள்ளுங்கள்' advice is an invented detail not in the article.
+  The slides_spec 'ரயில், பேருந்து நிலையங்களில் பாதுகாப்புப் பணி' line is an embellishment beyond the article, which only says police were on 'தீவிர கண்காணிப்புப் பணி'.
+  The slides_spec 'கிறிஸ்தவர்கள் பயணம்' and 'வெளியூர் மக்கள்' are presented as the group of people traveling, which is consistent, but the caption's 'வியாழக்கிழமை மாலை முதல் தங்கியிருக்கும் வெளியூர்வாசிகள்' rewords the article's claim that Coimbatore-residing outsiders began travelling, adding 'தங்கியிருக்கும' which is a minor paraphrase; no major issue.
+claude rewrite 1 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: The slides_spec 'எப்போது?' slide and caption state the event is on 'டிசம்பர் 25' and the caption gives the date as 'டிசம்பர் 25, 2026', but the article only mentions Christmas on December 25 without a year; the year 2026 is an invented detail.
+  fact-check: The reel_script and caption say the crowd is at 'சிங்காநல்லூர்' bus stand, which matches the article, but the slides_spec 'பயணிகள் உடைமைகளை பத்திரமாக வைத்துக்கொள்ளுங்கள்' advice is an invented detail not in the article.
+  fact-check: The slides_spec 'ரயில், பேருந்து நிலையங்களில் பாதுகாப்புப் பணி' line is an embellishment beyond the article, which only says police were on 'தீவிர கண்காணிப்புப் பணி'.
+  fact-check: The slides_spec 'கிறிஸ்தவர்கள் பயணம்' and 'வெளியூர் மக்கள்' are presented as the group of people traveling, which is consistent, but the caption's 'வியாழக்கிழமை மாலை முதல் தங்கியிருக்கும் வெளியூர்வாசிகள்' rewords the article's claim that Coimbatore-residing outsiders began travelling, adding 'தங்கியிருக்கும' which is a minor paraphrase; no major issue.
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 2 problems
+  The draft names the victim as 'சுவாதி' (Swathi) in the reel_script, slides_spec and caption. The article does name her, but this is a murder/sexual-offence-adjacent case where the victim's name should not be published; the article's name use is not a justification for the draft to repeat it, so the victim is identified by name in violation of the victim-identification rule.
+  The draft says the body was sent for post-mortem to 'கோவை இ எஸ் ஐ மருத்துவமனை' and 'Caption says 'பிரேதப் பரிசோதனைக்காக ... அனுப்பி வைப்பு' - consistent with article, no issue; however the reel_script omits nothing critical.
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: The draft names the victim as 'சுவாதி' (Swathi) in the reel_script, slides_spec and caption. The article does name her, but this is a murder/sexual-offence-adjacent case where the victim's name should not be published; the article's name use is not a justification for the draft to repeat it, so the victim is identified by name in violation of the victim-identification rule.
+  fact-check: The draft says the body was sent for post-mortem to 'கோவை இ எஸ் ஐ மருத்துவமனை' and 'Caption says 'பிரேதப் பரிசோதனைக்காக ... அனுப்பி வைப்பு' - consistent with article, no issue; however the reel_script omits nothing critical.
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 90 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 28 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 6253 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 2117 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 4 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide'); 5 ('https://static.vidgyor.com/player/vod/html/indexv2.html?vide')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 639, Requested 506. Please try again in 8.7s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  slide 4 must have 2-3 lines
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 0 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1422. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'IT woman employee found murdered near Si': real photos switched off
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1571. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'IT woman employee found murdered near Si'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0506","first":"RN-951"}
+posting job started at once
+writing [N]: மின்சாரம் பாய்ந்து தனியாா் நிறுவன விற்பனை பிரதிநிதி உயிரிழப்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 3 problems
+  The draft says the crowd gathered 'வியாழக்கிழமை' in the reel_script, which matches the article, but the slides_spec 'லோக்' field 'கோவை ரயில் நிலையம், சிங்காநல்லூர்' is fine; however the slide 'போலீஸ் கண்காணிப்பு' adds an invented safety instruction 'பயணிகள் உடைமைகளை கவனமாக வைத்துக்கொள்ளுங்கள்' (passengers should keep belongings safe) that is not in the article
+  The caption adds an invented advisory 'மக்கள் கவனத்திற்கு: பயணிகள் தங்கள் உடைமைகளை கவனமாக வைத்துக்கொள்ளுங்கள்' that is not stated in the article
+  The reel_script states 'டிசம்பர் 25ஆம் தேதி கிறிஸ்துமஸ் பண்டிகை வருவதால் தொடர் விடுமுறை நாள்கள் அமைந்துள்ளன' which reverses the article's causal logic slightly (article says the Christmas date and school holiday together create consecutive holidays), and the slides say 'ரயில், பேருந்து நிலையங்களில் பாதுகாப்புப் பணி' which goes beyond the article's 'தீவிர கண்காணிப்புப் பணி'
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  fact-check: The draft says the crowd gathered 'வியாழக்கிழமை' in the reel_script, which matches the article, but the slides_spec 'லோக்' field 'கோவை ரயில் நிலையம், சிங்காநல்லூர்' is fine; however the slide 'போலீஸ் கண்காணிப்பு' adds an invented safety instruction 'பயணிகள் உடைமைகளை கவனமாக வைத்துக்கொள்ளுங்கள்' (passengers should keep belongings safe) that is not in the article
+  fact-check: The caption adds an invented advisory 'மக்கள் கவனத்திற்கு: பயணிகள் தங்கள் உடைமைகளை கவனமாக வைத்துக்கொள்ளுங்கள்' that is not stated in the article
+  fact-check: The reel_script states 'டிசம்பர் 25ஆம் தேதி கிறிஸ்துமஸ் பண்டிகை வருவதால் தொடர் விடுமுறை நாள்கள் அமைந்துள்ளன' which reverses the article's causal logic slightly (article says the Christmas date and school holiday together create consecutive holidays), and the slides say 'ரயில், பேருந்து நிலையங்களில் பாதுகாப்புப் பணி' which goes beyond the article's 'தீவிர கண்காணிப்புப் பணி'
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1422. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Long holiday rush: crowds surge at Coimb': real photos switched off
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Long holiday rush: crowds surge at Coimb'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0506","first":"RN-952"}
+real photo step skipped for 'IT woman employee murdered in Coimbatore': real photos switched off
+writing [N]: திருச்சி வழியாக கோவைக்கு கடத்த முயன்ற
+161 மது பாட்டில்கள் பற
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  slide 1 line 2 longer than 60 characters
+  slide 3 line 3 longer than 60 characters
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'IT woman employee murdered in Coimbatore'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0506","first":"RN-953"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
+  stray Tamil sign '்' after 'ா' in « சங்கா், அ»
+  stray Tamil sign '்' after 'ா' in « சங்கா், அ»
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('போலீஸாரை பாா்த்ததும் லாரியில் இருந்த 3 பேரில் இருவா் தப்பியோ'); 100 ('இதில், 100-க்கும் மேற்பட்ட மதுபாட்டில்கள் இருந்தது தெரியவந்த'); 3 ('இதில், 100-க்கும் மேற்பட்ட மதுபாட்டில்கள் இருந்தது தெரியவந்த'); 26 ('இதையடுத்து, பிச்சமுத்துவை கைது செய்த போலீஸாா், கண்டெய்னா் லா')
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+ok anthropic/claude-haiku-5-5
+factcheck by anthropic/claude-haiku-5-5: 6 problems
+  The reel_script states 'ஹரிதாஸ் (49 வயது)' and 'ஸ்ரீ லட்சுமி (39 வயது)' — the article gives only ages in parentheses without 'வயது' but this matches; no issue there. However, the slides_spec line 'சலவை இயந்திரத்தில் இருந்து மின்சாரம் பாய்ந்தது' is fine; the real problem is that the reel_script and caption say 'மின்சாரம் பாய்ந்து ... உயிரிழப்பு' while the article's deceased person's name and role appear correctly.
+  The reel_script calls Abhinav 'அவரது மகன்' and the caption names the son as 'மகன் அபினவ்' — these are consistent with the article, so no problem there.
+  The reel_script states 'மனைவி ஸ்ரீ லட்சுமி (39 வயது)' — the article names her as the complainant; naming her is an adult, so acceptable.
+  The reel_script says 'இயந்திரத்தை அணைத்துவிட்டு' which matches the article; however the reel_script says 'ஹரிதாஸை கோவை 100 அடி சாலையில் உள்ள தனியார் மருத்துவமனைக்கு அழைத்துச் சென்றார்' which matches; no issue.
+  The slides_spec slide 3 line 'ரத்தினபுரி போலீசார் விசாரித்து வருகின்றனர்' matches the article; no invented claim found.
+  Reel_script omits nothing essential; no problem with 'குளித்துவிட்டு வந்தபோது' versus article 'குளிப்பதற்காக குளியலறைக்கு சென்றுள்ளாா். திரும்பி வந்தபோது' — consistent.
+claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
+  fact-check: The reel_script states 'ஹரிதாஸ் (49 வயது)' and 'ஸ்ரீ லட்சுமி (39 வயது)' — the article gives only ages in parentheses without 'வயது' but this matches; no issue there. However, the slides_spec line 'சலவை இயந்திரத்தில் இருந்து மின்சாரம் பாய்ந்தது' is fine; the real problem is that the reel_script and caption say 'மின்சாரம் பாய்ந்து ... உயிரிழப்பு' while the article's deceased person's name and role appear correctly.
+  fact-check: The reel_script calls Abhinav 'அவரது மகன்' and the caption names the son as 'மகன் அபினவ்' — these are consistent with the article, so no problem there.
+  fact-check: The reel_script states 'மனைவி ஸ்ரீ லட்சுமி (39 வயது)' — the article names her as the complainant; naming her is an adult, so acceptable.
+  fact-check: The reel_script says 'இயந்திரத்தை அணைத்துவிட்டு' which matches the article; however the reel_script says 'ஹரிதாஸை கோவை 100 அடி சாலையில் உள்ள தனியார் மருத்துவமனைக்கு அழைத்துச் சென்றார்' which matches; no issue.
+  fact-check: The slides_spec slide 3 line 'ரத்தினபுரி போலீசார் விசாரித்து வருகின்றனர்' matches the article; no invented claim found.
+  fact-check: Reel_script omits nothing essential; no problem with 'குளித்துவிட்டு வந்தபோது' versus article 'குளிப்பதற்காக குளியலறைக்கு சென்றுள்ளாா். திரும்பி வந்தபோது' — consistent.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1071. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Sales representative dies after electric': real photos switched off
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  hl1 (the first headline on screen) must name the place 'திருச்சி', e.g. 'திருச்சி: ...' or 'திருச்சி-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 26 ('இதையடுத்து, பிச்சமுத்துவை கைது செய்த போலீஸாா், கண்டெய்னா் லா')
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Sales representative dies after electric'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0506","first":"RN-954"}
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  stray Tamil sign '்' after 'ா' in « சங்கா், அ»
+  stray Tamil sign '்' after 'ா' in « சங்கா், அ»
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 3 ('போலீஸாரை பாா்த்ததும் லாரியில் இருந்த 3 பேரில் இருவா் தப்பியோ'); 3 ('இதில், 100-க்கும் மேற்பட்ட மதுபாட்டில்கள் இருந்தது தெரியவந்த'); 26 ('இதையடுத்து, பிச்சமுத்துவை கைது செய்த போலீஸாா், கண்டெய்னா் லா')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 12 problems
-  The draft names the accused 'சஞ்சய்' (Sanjay), but the article never gives the accused's name; it only says 'குற்றவாளியான சஞ்சய்' - actually the article does name Sanjay as the accused, so this is supported (no problem). However, the victim's gender-identifying details are not in question; no issue here.
-  The reel_script and caption say the victim was killed by her boyfriend ('காதலனாலேயே'), which matches the article; no problem.
-  The reel_script omits that the article describes the killing as brutal/cruel only indirectly, but it is mentioned in slides; no problem.
-  The reel_script and slides say the 'காவல் உதவி' app was 'the previous government's' initiative - the article says 'கடந்த ஆட்சியில்', which is consistent; no problem.
-  The caption says Annamalai 'வலியுறுத்தியுள்ளார்' and the article supports this; no problem.
-  Slide 1 says '24 வயது பெண் ஐ.டி. ஊழியர் கொல்லப்பட்டார்' then 'அவரது காதலனாலேயே கொல்லப்பட்டார்' - the article says she was killed by her boyfriend; repeated but not a factual error.
-  The slide 2 line 'ஆபத்தில் இருக்கும் பெண்களுக்கு 10 முதல் 15 நிமிடங்களில்' is an incomplete sentence with no clear meaning in Tamil (missing the verb such as 'உதவி கிடைக்க வேண்டும்'), making it ungrammatical/unclear.
-  Slide 4 line 'குற்றவாளி சஞ்சயின் பெற்றோர் இருவரும் காவல்துறையில் சார்பு' is cut off (missing 'ஆய்வாளர்களாக பணியில் உள்ளனர்'), an ungrammatical, incomplete sentence.
-  The reel_script says Annamalai 'இது மிகுந்த அதிர்ச்சியளிப்பதாக' and that the government should act; the article supports this, so no problem.
-  The tamil_headline says 'அண்ணாமலை அரசை கண்டித்து உறுதியான நடவடிக்கை கோரல்'; the article shows he demanded action and criticised the government's failure, so this is acceptable.
-  The reel_script states the victim was killed by her boyfriend, but the reel_script also says Annamalai is the leader of 'வீ தி லீடர்ஸ்' which matches the article; no problem.
-  The slides_spec 'hl2' 'அரசு உடனடி நடவடிக்கை' and caption are consistent with the article; no problem.
-claude rewrite 3 anthropic/claude-haiku-5-5: 12 problems
-  fact-check: The draft names the accused 'சஞ்சய்' (Sanjay), but the article never gives the accused's name; it only says 'குற்றவாளியான சஞ்சய்' - actually the article does name Sanjay as the accused, so this is supported (no problem). However, the victim's gender-identifying details are not in question; no issue here.
-  fact-check: The reel_script and caption say the victim was killed by her boyfriend ('காதலனாலேயே'), which matches the article; no problem.
-  fact-check: The reel_script omits that the article describes the killing as brutal/cruel only indirectly, but it is mentioned in slides; no problem.
-  fact-check: The reel_script and slides say the 'காவல் உதவி' app was 'the previous government's' initiative - the article says 'கடந்த ஆட்சியில்', which is consistent; no problem.
-  fact-check: The caption says Annamalai 'வலியுறுத்தியுள்ளார்' and the article supports this; no problem.
-  fact-check: Slide 1 says '24 வயது பெண் ஐ.டி. ஊழியர் கொல்லப்பட்டார்' then 'அவரது காதலனாலேயே கொல்லப்பட்டார்' - the article says she was killed by her boyfriend; repeated but not a factual error.
-  fact-check: The slide 2 line 'ஆபத்தில் இருக்கும் பெண்களுக்கு 10 முதல் 15 நிமிடங்களில்' is an incomplete sentence with no clear meaning in Tamil (missing the verb such as 'உதவி கிடைக்க வேண்டும்'), making it ungrammatical/unclear.
-  fact-check: Slide 4 line 'குற்றவாளி சஞ்சயின் பெற்றோர் இருவரும் காவல்துறையில் சார்பு' is cut off (missing 'ஆய்வாளர்களாக பணியில் உள்ளனர்'), an ungrammatical, incomplete sentence.
-  fact-check: The reel_script says Annamalai 'இது மிகுந்த அதிர்ச்சியளிப்பதாக' and that the government should act; the article supports this, so no problem.
-  fact-check: The tamil_headline says 'அண்ணாமலை அரசை கண்டித்து உறுதியான நடவடிக்கை கோரல்'; the article shows he demanded action and criticised the government's failure, so this is acceptable.
-  fact-check: The reel_script states the victim was killed by her boyfriend, but the reel_script also says Annamalai is the leader of 'வீ தி லீடர்ஸ்' which matches the article; no problem.
-  fact-check: The slides_spec 'hl2' 'அரசு உடனடி நடவடிக்கை' and caption are consistent with the article; no problem.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-proofread skipped: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1071. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Coimbatore young woman murder: Kanimozhi': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-images made: 2 for 'Coimbatore young woman murder: Kanimozhi'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0105","first":"RN-949"}
-real photo step skipped for 'IT employee murdered in Coimbatore: Anna': real photos switched off
+ok groq/qwen/qwen3.8-27b (1s)
+real photo step skipped for '161 liquor bottles seized in Trichy whil': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'IT employee murdered in Coimbatore: Anna'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0105","first":"RN-950"}
+images made: 2 for '161 liquor bottles seized in Trichy whil'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-0507","first":"RN-955"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/driver-escapes-unhurt-as-van-falls-into-gorge/4412598
-manual link added: https://www.maalaimalar.com/news/tamilnadu/murder-of-a-young-female-it-employee-in-coimbatore-what-is-the-use-of-the-singappenn-padai-lioness-squad-and-the-kaavalan-app-annamalai-questions
-manual link added: https://www.dailythanthi.com/news/tamilnadu/murder-of-a-young-woman-in-coimbatore-perpetrators-must-be-arrested-immediately-kanimozhi
-candidate filter: collected=3
-to write: 3 Coimbatore district candidates (max 3 stories)
-round: top 3 of 3 candidates
-candidates waiting: 3 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/murder-of-a-youn
-try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/murder-of-a-young
-try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
+manual link added: https://www.dinamani.com/all-editions/edition-trichy/trichy/2026/Dec/24/161-liquor-bottles-being-smuggled-to-coimbatore-via-trichy-seized-one-person-arrested
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/24/மின்சாரம்-பாய்ந்து-தனியாா்-நிறுவன-விற்பனை-பிரதிநிதி-உயிரிழப்பு
+manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/24/extended-holidays-crowds-thronged-railway-and-bus-stations
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/it-woman-employee-brutally-murdered-in-coimbatore-eps-annamalai-demands-action-against-the-culprits/4412131
+manual link added: https://www.hindutamil.in/news/crime/it-woman-employee-beheaded-in-coimbatore-police-form-4-special-teams-to-investigate-brutal-murder
+candidate filter: collected=5
+to write: 5 Coimbatore district candidates (max 5 stories)
+round: top 5 of 5 candidates
+candidates waiting: 5 Coimbatore; time left 79 min
+try (N) manual=True: https://www.hindutamil.in/news/crime/it-woman-employee-behea
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/it-woman-empl
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
+try (N) manual=True: https://www.dinamani.com/all-editions/edition-trichy/trichy/
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Coimbatore district stories (target 3), reels only
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})
+auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 10})
+candidate loop ended: left 0, tried={'N': 5}, done={'N': 5}, time left 77 min
+filed: 5 Coimbatore district stories (target 5), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+All News sheet: {"ok":true,"added":5,"updated":0} 
+stories: 5
