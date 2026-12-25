@@ -3,21 +3,21 @@
   "earlier stories still waiting for images: []",
   "instagram check: 50 recent posts read from the page",
   "pick round: only the picked links are written (research_free/pick.py)",
-  "manual link added: https://www.dinakaran.com/news/coimbatore-murder-it-employee-swathi/amp",
-  "manual link added: https://www.dinakaran.com/news/coimbatore-kanyakumari-beheading-murder-udhayanidhi-stalin",
-  "manual link added: https://www.dinakaran.com/news/coimbatore-murdered-swathi/amp",
+  "manual link added: https://www.maalaimalar.com/news/tamilnadu/coimbatore-shocking-murder-it-employee-beheaded-by-boyfriend-over-breakup-during-birthday-celebration",
+  "manual link added: https://www.hindutamil.in/news/tamilnadu/there-is-limit-to-patience-of-tamil-nadu-people-dr-krishnasamy",
+  "manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/thondamuthur-stuck-in-garbage-dump/4412481",
   "candidate filter: collected=3",
   "to write: 3 Coimbatore district candidates (max 3 stories)",
   "round: top 3 of 3 candidates",
   "candidates waiting: 3 Coimbatore; time left 79 min",
-  "try (N) manual=True: https://www.dinakaran.com/news/coimbatore-murdered-swathi/am",
-  "try (N) manual=True: https://www.dinakaran.com/news/coimbatore-kanyakumari-behead",
-  "try (N) manual=True: https://www.dinakaran.com/news/coimbatore-murder-it-employee",
+  "try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim",
+  "try (N) manual=True: https://www.hindutamil.in/news/tamilnadu/there-is-limit-to-p",
+  "try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/coimbatore-shocki",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})",
   "posting job started at once",
-  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})",
   "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})",
-  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min",
+  "auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 8})",
+  "candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 73 min",
   "filed: 3 Coimbatore district stories (target 3), reels only",
   "queue: 0 news waiting to be written",
   "All News sheet: {\"ok\":true,\"added\":3,\"updated\":0}"
@@ -25,233 +25,269 @@
  "llm": [
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.6-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
-  "fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please che",
-  "dead for this round: gemini/gemini-3.5-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high d",
+  "switching away from gemini/gemini-3.6-flash for 10 min",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.6-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.6-flash",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3.5-flash (35s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "ok gemini/gemini-3-flash-preview (13s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
+  "fail gemini/gemini-3.5-flash: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)",
+  "poor answer - skipped for 30 min: gemini/gemini-3.5-flash",
+  "ok gemini/gemini-3-flash-preview (10s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "ok gemini/gemini-3-flash-preview (18s)",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
   "fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, plea",
   "dead for this round: gemini/gemini-3-flash-preview",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed_gener",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
-  "ok gemini/gemini-3-flash-preview (9s)",
+  "ok gemini/gemini-3-flash-preview (18s)",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "ok gemini/gemini-3-flash-preview (17s)",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
   "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "ok groq/openai/gpt-oss-120b (2s)",
-  "ok groq/qwen/qwen3.8-27b (3s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `o",
-  "switching away from groq/openai/gpt-oss-120b for 10 min",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
-  "switching away from groq/qwen/qwen3.8-27b for 10 min",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in organization `or",
   "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
-  "ok groq/qwen/qwen3.8-27b (0s)",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "ok anthropic/claude-haiku-5-5",
-  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
-  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
   "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m",
+  "ok anthropic/claude-haiku-5-5",
   "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
   "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "ok anthropic/claude-haiku-5-5",
+  "ok anthropic/claude-haiku-5-5",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "ok anthropic/claude-haiku-5-5",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
+  "gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash",
+  "groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b",
+  "fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {\"error\":{\"message\":\"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6",
   "ok anthropic/claude-haiku-5-5"
  ],
  "stories": [
   {
-   "tamil_headline": "கோவை சிங்காநல்லூரில் இளம்பெண் கொலை: 2-வது நாளாக தலை தேடும் பணி; சஞ்சய்க்கு 7 தனிப்படை வலை",
-   "english_headline": "Coimbatore Singanallur: 2nd day of search for the victim's head; 7 special police teams hunt suspect Sanjay",
-   "category": "Crime & Safety",
-   "location": "Singanallur, Ramanujam Nagar area, Coimbatore city, Coimbatore district",
-   "importance": "High",
+   "tamil_headline": "தொண்டாமுத்தூரில் குப்பை குவியல்: வேடபட்டி சாலை நாகராஜபுரம் மெயின் ரோட்டில் புதர், தேங்கிய குப்பை",
+   "english_headline": "Garbage piles up on Nagarajapuram main road in Thondamuthur, Vedapatti road; bushes overgrown and dumped waste left on the road",
+   "category": "Civic Issues",
+   "location": "Nagarajapuram main road, Vedapatti road, Thondamuthur, Coimbatore district",
+   "importance": "Medium",
    "scope": "local",
    "post_to": "Kovai Minnal",
    "slides_spec": {
     "v": 3,
-    "cat": "குற்றச் செய்தி",
-    "loc": "சிங்காநல்லூர், கோவை",
-    "hl1": "சிங்காநல்லூரில் இளம்பெண் கொலை வழக்கு",
-    "hl2": "7 தனிப்படைகளுடன் தேடுதல்",
+    "cat": "குப்பை பிரச்சினை",
+    "loc": "தொண்டாமுத்தூர்",
+    "hl1": "தொண்டாமுத்தூரில் குப்பை குவியல்",
+    "hl2": "வேடபட்டி சாலையில் தேக்கம்",
+    "slides": [
+     {
+      "title": "எங்கே?",
+      "lines": [
+       "தொண்டாமுத்தூர், வேடபட்டி சாலை",
+       "நாகராஜபுரம் மெயின் ரோடு",
+       "பொதுமக்களின் புகார்"
+      ]
+     },
+     {
+      "title": "என்ன நிலை?",
+      "lines": [
+       "சாலையில் புதர்களும் செடிகளும் வளர்ந்துள்ளன",
+       "பொதுமக்கள் கொட்டும் குப்பை சாலையில் தேங்கியுள்ளது",
+       "புகார் தெரிவித்தவர்: உன்னிகிருஷ்ணன்"
+      ]
+     },
+     {
+      "title": "மக்கள் கவனத்திற்கு",
+      "lines": [
+       "குப்பையை குறிப்பிட்ட இடத்தில் மட்டும் கொட்டுங்கள்",
+       "தொண்டாமுத்தூர் பகுதி மக்கள் ஒத்துழைக்க வேண்டும்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "தொண்டாமுத்தூரில் வேடபட்டி சாலையில் குப்பை குவியல் தேங்கிக் கிடக்கிறது. நாகராஜபுரம் மெயின் ரோடு பகுதியில் புதர்களும் செடிகளும் அடர்ந்து வளர்ந்துள்ளன. பொதுமக்கள் கொட்டும் குப்பைகள் சாலையிலேயே தேங்கிக் கிடக்கின்றன. இதனால் அந்தப் பகுதி சுகாதாரக் கேடாக மாறியுள்ளது. இந்தப் பிரச்சினை குறித்து தொண்டாமுத்தூரைச் சேர்ந்த உன்னிகிருஷ்ணன் புகார் தெரிவித்துள்ளார். குப்பைகளை குறிப்பிட்ட இடத்தில் மட்டும் கொட்ட வேண்டும் என்றும், சாலையில் கொட்டுவதைத் தவிர்க்க வேண்டும் என்றும் பொதுமக்கள் கேட்டுக்கொள்ளப்படுகின்றனர். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🗑️ தொண்டாமுத்தூரில் வேடபட்டி சாலையில் குப்பை குவியல் தேக்கம்\n\n📰 முழு விவரம்:\nதொண்டாமுத்தூர், வேடபட்டி சாலை நாகராஜபுரம் மெயின் ரோடு பகுதியில் புதர்களும் செடிகளும் அடர்ந்து வளர்ந்துள்ளன. பொதுமக்கள் கொட்டிய குப்பைகள் சாலையிலேயே தேங்கிக் கிடக்கின்றன. இது குறித்து உன்னிகிருஷ்ணன் புகார் தெரிவித்துள்ளார்.\n📍 இடம்: தொண்டாமுத்தூர், வேடபட்டி சாலை, நாகராஜபுரம் மெயின் ரோடு\nℹ️ மக்கள் கவனத்திற்கு: குப்பைகளை குறிப்பிட்ட இடத்தில் மட்டும் கொட்ட வேண்டும்.\n\nThondamuthur garbage pile on Vedapatti road | Coimbatore news\n📍 தொண்டாமுத்தூர், கோவை மாவட்டம் | 25 டிசம்பர் 2026\n\nதேவைப்படுவோருக்கு Share செய்யுங்கள்.\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Thondamuthur #CoimbatoreNews #கோவை",
+   "prompts": "A heap of mixed household garbage lies piled up on the roadside of the Nagarajapuram main road in Thondamuthur, with tall overgrown bushes and weeds rising behind it. The road is a narrow semi-rural tar road running along Vedapatti road on the outskirts of Coimbatore district, lined with low houses, compound walls and a few trees rather than tall city buildings. Two or three residents walk far down the road from behind, one wearing a shirt and veshti and another in a saree, and a single two-wheeler is parked at the edge of the garbage. Scattered rubbish has spilled onto the tarmac, and the dense green shrubs have grown over the roadside. The scene is lit by flat daylight under an overcast sky, with the Western Ghats faintly visible in the far background. Shot at eye level on a 35 mm lens, wide enough to show the whole road and the garbage heap. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nClose-up of a heap of dumped garbage on the edge of the road in Thondamuthur, with plastic bags, dry leaves and loose waste spilling onto the cracked tarmac. Behind the pile, thick overgrown bushes and unkempt weeds fill the frame, showing that the roadside has been neglected for a long time. Part of a low compound wall of a house is visible at the edge, and the ground is dusty with a few scattered loose stones. The light is soft daylight, with no people in sharp focus, only a blurred figure far back on the road. Shot at slightly high angle on a 35 mm lens to emphasise the garbage pile and the overgrowth. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/thondamuthur-stuck-in-garbage-dump/4412481",
+   "published": "2026-12-24T19:38:04+05:30",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 55 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/0eb6febc500069db.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/dd5fd6d3ec9e334e.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "கோவை இளம்பெண் கொலைக்கு கிருஷ்ணசாமி கண்டனம்: அரசு உறங்கக்கூடாது",
+   "english_headline": "Krishnasamy condemns Coimbatore young woman's murder, says government must not sleep as crimes rise",
+   "category": "Crime & Safety",
+   "location": "Coimbatore city, Coimbatore district",
+   "importance": "High",
+   "scope": "",
+   "post_to": "Kovai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "குற்றம்",
+    "loc": "கோவை",
+    "hl1": "கோவையில் இளம்பெண் கொலை: கிருஷ்ணசாமி",
+    "hl2": "அரசு உறங்கக்கூடாது என",
     "slides": [
      {
       "title": "என்ன நடந்தது?",
       "lines": [
-       "சிங்காநல்லூர் ராமானுஜம் நகரில் இளம்பெண் சடலம் மீட்பு",
-       "ஐடி நிறுவனத்தில் பணியாற்றிய <b>சுவாதி</b>, தலை",
-       "இந்தச் சம்பவம் பெரும் அதிர்ச்சியை ஏற்படுத்தியது"
+       "கோவையைச் சேர்ந்த சுவாதி என்ற இளம்பெண் தலை துண்டிக்கப்பட்டு",
+       "தன்னை விரும்பிய ஒருவனாலேயே கொலை செய்யப்பட்டார்",
+       "இது குறித்து புதிய தமிழகம் கட்சித் தலைவர் கிருஷ்ணசாமி"
+      ]
+     },
+     {
+      "title": "என்ன சொன்னார்?",
+      "lines": [
+       "ஆட்சியாளர்களின் அலட்சியத்தால் குற்றங்கள் அதிகரிப்பு",
+       "பாலியல் பலாத்காரம், கொலை, கொள்ளை, சிறுமிகள் கடத்தல் தினமும்",
+       "தமிழக மக்களின் பொறுமைக்கும் எல்லை உண்டு"
+      ]
+     },
+     {
+      "title": "அரசுக்கு",
+      "lines": [
+       "தலைமைப் பொறுப்பில் உள்ளவர்கள் செயலாற்ற வேண்டும்",
+       "குற்றம் செய்தால் தண்டனை என்ற அச்சம் ஊட்டப்பட வேண்டும்",
+       "உயிரிழந்த சுவாதிக்கு குடும்பத்தினர் அஞ்சலி செலுத்தினார்"
+      ]
+     }
+    ],
+    "carousel": false
+   },
+   "reel_script": "கோவையைச் சேர்ந்த சுவாதி என்ற இளம்பெண் தன்னை விரும்பிய ஒருவனாலேயே தலை துண்டிக்கப்பட்டுக் கொல்லப்பட்டார். நேற்று முன்தினம் நடந்த இந்தச் சம்பவத்துக்குப் புதிய தமிழகம் கட்சித் தலைவர் கிருஷ்ணசாமி கடும் கண்டனம் தெரிவித்துள்ளார். ஐந்து ஆண்டுகள் பழகிய பெண், திருமணத்துக்கு மறுப்பு தெரிவித்ததால் இந்தக் கொடூரம் நடந்துள்ளதாக அவர் கூறினார். ஆட்சியாளர்களின் அலட்சியத்தால் பாலியல் பலாத்காரம், கொலை, கொள்ளை, சிறுமிகள் கடத்தல் தினமும் அதிகரிப்பதாக அவர் குற்றம் சாட்டினார். கொலை, கொள்ளை, பாலியல் பலாத்காரம் செய்பவர்கள் அரசு தண்டிக்கும் என்ற அச்சம் ஏற்படுத்தப்பட வேண்டும் என்று அவர் வலியுறுத்தினார். அரசு உறங்கிக் கொண்டிருந்தால் சமூகம் காட்டாட்சி நிலைக்குத் தள்ளப்படும் என்று எச்சரித்தார். தலைமைப் பொறுப்பில் உள்ளவர்கள் உடனடியாகச் செயலாற்ற வேண்டும் என்றும், தமிழக மக்களின் பொறுமைக்கும் எல்லை உண்டு என்றும் கிருஷ்ணசாமி கூறியுள்ளார். உயிரிழந்த சுவாதிக்குக் குடும்பத்தினர் ஆழ்ந்த அஞ்சலி தெரிவிக்கப்பட்டுள்ளது. மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 கோவையில் இளம்பெண் கொலை: கிருஷ்ணசாமி கண்டனம், அரசு உறங்கக்கூடாது என எச்சரிக்கை\n\n📰 முழு விவரம்:\nகோவையைச் சேர்ந்த சுவாதி என்ற இளம்பெண், தன்னை விரும்பிய ஒருவனாலேயே தலை துண்டிக்கப்பட்டுக் கொல்லப்பட்டார். ஐந்து ஆண்டுகள் பழகிய நிலையில், திருமணத்துக்கு மறுப்பு தெரிவித்ததால் இந்தக் கொலை நடந்ததாக கிருஷ்ணசாமி தெரிவித்துள்ளார்.\n👮 நடவடிக்கை: ஆட்சியாளர்களின் அலட்சியத்தால் பாலியல் பலாத்காரம், கொலை, கொள்ளை, சிறுமிகள் கடத்தல் அதிகரிப்பதாக கிருஷ்ணசாமி கண்டனம் தெரிவித்துள்ளார்.\n🗣️ கிருஷ்ணசாமியின் கருத்து: குற்றம் செய்பவர்களுக்குத் தண்டனை உண்டு என்ற அச்சம் ஏற்படுத்தப்பட வேண்டும். அரசு உறங்கிக் கொண்டிருந்தால் சமூகம் காட்டாட்சி நிலைக்குத் தள்ளப்படும் என்று எச்சரித்துள்ளார்.\nℹ️ மக்கள் கவனத்திற்கு: தலைமைப் பொறுப்பில் உள்ளவர்கள் செயலாற்ற வேண்டும்; தமிழக மக்களின் பொறுமைக்கும் எல்லை உண்டு என அவர் தெரிவித்துள்ளார்.\n\nKrishnasamy condemns Coimbatore young woman murder | Coimbatore news\n📍 கோவை | 25 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #CoimbatoreNews #கோவை #கொலை",
+   "prompts": "A row of Tamil Nadu police in khaki stand guard at the gate of a residential house in a quiet lane in Coimbatore city, with a single blue-and-white police jeep parked at the kerb and a small crowd of neighbours standing at a distance, seen from behind. Two-wheelers are parked along the narrow road and a few tiled-roof houses line the street. The people are shown far away or from behind, faces not visible. It is daytime under a flat grey afternoon sky with the Western Ghats faintly visible in the far background. The camera is at eye level, 35 mm, wide enough to show the whole lane and the police presence, conveying a sense of a serious crime scene without showing any injury, body or weapon. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a birthday cake on a plain table inside a small home, with a knife resting beside it and a few unlit candles stuck in the frosting, the cake partly cut. The table sits in a dim room with a plastic chair and a wall calendar blurred in the background. Light comes from a single window in soft daylight. No faces, no text, no labels are visible. The camera is slightly high, 35 mm, shallow depth of field keeping the cake and knife sharp while the background softens, hinting at the birthday celebration that preceded the crime in the story. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.hindutamil.in/news/tamilnadu/there-is-limit-to-patience-of-tamil-nadu-people-dr-krishnasamy",
+   "published": "2026-12-25T09:49:35Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: reel_script has 99 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 1 validator problem(s)",
+   "post_time": "right after your reply, same day",
+   "_area": "N",
+   "_score": 999,
+   "images": [
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/096ce2bb9a029603.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/4f336db8658b58e7.jpg"
+   ]
+  },
+  {
+   "tamil_headline": "கோவையில் ஐ.டி. பெண் ஊழியர் கொலை: தலைமறைவான காதலனை 10 தனிப்படைகள் தேடுகின்றன",
+   "english_headline": "IT woman employee beheaded in Coimbatore; police form 10 teams to trace the fleeing boyfriend who took her head",
+   "category": "Crime & Safety",
+   "location": "Kalapatti and Singanallur, Coimbatore city, Coimbatore district",
+   "importance": "High",
+   "scope": "",
+   "post_to": "Kovai Minnal",
+   "slides_spec": {
+    "v": 3,
+    "cat": "குற்றம்",
+    "loc": "கோவை",
+    "hl1": "கோவையில் ஐ.டி. பெண் ஊழியர் கொலை",
+    "hl2": "10 தனிப்படைகள் தேடுதல்",
+    "slides": [
+     {
+      "title": "என்ன நடந்தது?",
+      "lines": [
+       "காதலை முறித்ததால் ஆத்திரம்; <b>24 வயது</b> சுவாதி கொலை",
+       "பிறந்தநாள் கேக் வெட்ட அழைத்துச் சென்று வெட்டப்பட்டார்",
+       "காதலன் சஞ்சய் தலையை எடுத்துக்கொண்டு தப்பினார்"
+      ]
+     },
+     {
+      "title": "எங்கே நடந்தது?",
+      "lines": [
+       "சிங்காநல்லூர் ராமானுஜம் நகர் மின் மயானம் அருகே",
+       "சுவாதி கோவை காளப்பட்டியில் குடும்பத்துடன் வசித்தார்",
+       "சென்னையில் ஐ.டி. நிறுவனத்தில் பணியாற்றினார்"
+      ]
+     },
+     {
+      "title": "துப்பு எப்படி?",
+      "lines": [
+       "சம்பவ இடத்தில் பாதி வெட்டப்பட்ட கேக், செல்போன்",
+       "100-க்கும் மேற்பட்ட சிசிடிவி கேமராக்கள் ஆய்வு",
+       "ரயில் தண்டவாளம் வழியாக நடந்து சென்றது தெரிந்தது"
       ]
      },
      {
       "title": "தேடுதல் நிலவரம்",
       "lines": [
-       "<b>50-க்கும் மேற்பட்ட</b> போலீசார் இரண்டாவது நாளாக",
-       "வாளாங்குளம் பகுதியில் தலை வீசப்பட்டிருக்கலாம் என சந்தேகம்",
-       "தீயணைப்புத் துறை, மீட்புப் படையினர் தேடுதலில் ஈடுபாடு"
-      ]
-     },
-     {
-      "title": "குற்றவாளி யார்?",
-      "lines": [
-       "சுவாதியின் ஆண் நண்பர் <b>சஞ்சய்</b> தேடப்படுகிறார்",
-       "<b>7 தனிப்படைகள்</b> அமைத்து விசாரணை தீவிரம்",
-       "சஞ்சயின் தந்தை, தாயிடமும் போலீசார் விசாரணை"
+       "ஈரோடு, தர்மபுரி, கேரளாவுக்கு தப்பியிருக்கலாம்",
+       "<b>10 தனிப்படைகள்</b> அமைத்து போலீசார் தீவிரத் தேடல்",
+       "சஞ்சய் தலைமறைவு; தலையும் போலீசார் தேடலில்"
       ]
      }
     ],
     "carousel": false
    },
-   "reel_script": "கோவை சிங்காநல்லூரில் இளம்பெண் ஒருவர் தலை துண்டிக்கப்பட்ட நிலையில் சடலமாக மீட்கப்பட்டார். ராமானுஜம் நகர் பகுதியில் ஐடி நிறுவனத்தில் பணியாற்றிய சுவாதி என்ற இளம்பெண் கொலை செய்யப்பட்டுள்ளார். இந்தச் சம்பவம் பெரும் அதிர்ச்சியை ஏற்படுத்தியுள்ளது. குற்றவாளியைக் கண்டறிய 7 தனிப்படைகள் அமைக்கப்பட்டு தீவிர விசாரணை நடைபெறுகிறது. கொலை நடந்த இடத்தில் 50-க்கும் மேற்பட்ட போலீசார் தொடர்ந்து இரண்டாவது நாளாக சுவாதியின் தலையைத் தேடுகின்றனர். வாளாங்குளம் பகுதியில் தலை வீசப்பட்டிருக்கலாம் என்ற சந்தேகத்தில் தீயணைப்புத் துறையினரும் மீட்புப் படையினரும் தேடுதலில் ஈடுபட்டுள்ளனர். சுவாதியின் செல்போன் பதிவுகள் மற்றும் சிசிடிவி காட்சிகளின் அடிப்படையில், அவரது ஆண் நண்பர் சஞ்சயை போலீசார் நேற்று காலையிலிருந்து தேடி வருகின்றனர். சஞ்சய், உதவி காவல் ஆய்வாளர் ராஜா லதா தம்பதியின் மகன் ஆவார். சுவாதியின் பெற்றோரிடமும், சஞ்சயின் தந்தை மற்றும் தாயிடமும் போலீசார் விசாரணை நடத்தியுள்ளனர். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 சிங்காநல்லூரில் இளம்பெண் கொலை: 2-வது நாளாக தலை தேடும் பணி, சஞ்சய்க்கு 7 தனிப்படை வலை\n\n📰 முழு விவரம்:\nசிங்காநல்லூர் ராமானுஜம் நகர் பகுதியில் ஐடி நிறுவனத்தில் பணியாற்றிய இளம்பெண் சுவாதி, தலை துண்டிக்கப்பட்ட நிலையில் சடலமாக மீட்கப்பட்டார். இந்தச் சம்பவம் பெரும் அதிர்ச்சியை ஏற்படுத்தியது.\nகுற்றவாளியைக் கண்டறிய 7 தனிப்படைகள் அமைக்கப்பட்டு தீவிர விசாரணை நடைபெறுகிறது.\nகொலை நடந்த இடத்தில் 50-க்கும் மேற்பட்ட போலீசார் தொடர்ந்து இரண்டாவது நாளாக சுவாதியின் தலையைத் தேடுகின்றனர். வாளாங்குளம் பகுதியில் தலை வீசப்பட்டிருக்கலாம் என்ற சந்தேகத்தில் தீயணைப்புத் துறையினர் மற்றும் மீட்புப் படையினர் தேடுதலில் ஈடுபட்டுள்ளனர்.\nசுவாதியின் செல்போன் பதிவுகள், சிசிடிவி காட்சிகளின் அடிப்படையில் அவரது ஆண் நண்பர் சஞ்சயை போலீசார் நேற்று காலை முதல் தேடி வருகின்றனர். சஞ்சய், உதவி காவல் ஆய்வாளர் ராஜா லதா தம்பதியின் மகன் ஆவார்.\nசுவாதியின் பெற்றோர், சஞ்சயின் தந்தை மற்றும் தாயிடமும் போலீசார் விசாரணை நடத்தியுள்ளனர்.\n\nCoimbatore Singanallur woman murder, head search 2nd day | Coimbatore news\n📍 சிங்காநல்லூர், கோவை | 25 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Singanallur #குற்றம் #CoimbatoreNews",
-   "prompts": "A line of khaki-uniformed Tamil Nadu police and fire and rescue personnel search the grassy bank and shallow water at the edge of Valankulam lake in Singanallur, Coimbatore, on the second day of a crime search. Around fifty officers are spread out along the muddy shore, some wading knee-deep, others walking with long sticks and torches in hand, while fire service workers in dark uniforms stand near a red fire tender parked on the lakeside road. Behind them lies the calm grey water of the lake with a few shops and houses of the Ramanujam Nagar colony visible across the road, a row of two-wheelers parked on the kerb and an autorickshaw passing slowly. Men are seen from behind or far away, with no faces visible. It is bright daylight with flat, hazy sunlight and a clear Coimbatore sky. The camera sits at eye level about thirty metres back, using a 35 mm lens wide enough to show the whole search line, the lake edge and the colony rooftops. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of the muddy lake embankment where search personnel sift through reeds, sludge and floating debris, with a long wooden stick and a pair of gloves resting on a damp concrete step at the water's edge. Two police boots in khaki-coloured trouser legs are partly visible at the frame's edge, and a fire service rescue worker's dark blue sleeve reaches into the frame holding a stick. The water is murky green-brown and disturbed, with a few plastic bags and dry leaves caught in the reeds. Behind the step, the blurred outline of the lake bund and a row of distant trees fade into soft haze under bright daylight. No injury, blood or body is visible and no faces are shown. The camera is at low eye level with a 35 mm lens, focusing sharply on the step, the stick and the shore while the background falls away. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/news/coimbatore-murder-it-employee-swathi/amp",
-   "published": "2026-12-25T11:32:08+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - fact-check: no problems found",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 0 validator problem(s)",
+   "reel_script": "கோவையில் காதலியைத் தலைதுண்டித்துக் கொலை செய்த காதலன் தலைமறைவாகி உள்ளார். சிங்காநல்லூர் ராமானுஜம் நகர் மின் மயானம் அருகே இந்தச் சம்பவம் நடந்தது. சென்னையில் ஐ டி நிறுவனத்தில் பணியாற்றிய 24 வயது சுவாதியை அவரது காதலன் சஞ்சய் கொலை செய்தார். காதலை முறித்துக்கொள்ள சுவாதி முடிவெடுத்ததால் சஞ்சய் ஆத்திரமடைந்தார். கிறிஸ்துமஸ் விடுமுறைக்காகவும் பிறந்தநாளுக்காகவும் சுவாதி கோவை வந்திருந்தார். பிறந்தநாள் கேக் வெட்டிக் கொண்டாடலாம் என்று கூறி சஞ்சய் சுவாதியை அழைத்துச் சென்றார். அங்கு இருவருக்கும் இடையே கடும் வாக்குவாதம் ஏற்பட்டது. அப்போது சஞ்சய் தான் மறைத்து வைத்திருந்த பட்டாக்கத்தியால் சுவாதியின் கழுத்தில் வெட்டினார். தலை துண்டாகி சுவாதி சம்பவ இடத்திலேயே உயிரிழந்தார். பின்னர் சஞ்சய் சுவாதியின் தலையை எடுத்துக்கொண்டு தப்பியோடினார். நேற்று காலை தலையின்றி பெண்ணின் உடல் கிடப்பதைப் பொதுமக்கள் பார்த்து தகவல் கொடுத்தனர். கேக், செல்போன் ஆகியவற்றைக் கொண்டு போலீசார் விசாரணையைத் தொடங்கினர். 100-க்கும் மேற்பட்ட சிசிடிவி கேமராக்களை ஆய்வு செய்ததில் இருவரும் ஒன்றாகச் சென்ற காட்சிகள் சிக்கின. சஞ்சய் தனது வாகனத்தையும் செல்போனையும் விட்டுவிட்டு ரயில் தண்டவாளம் வழியாக நடந்து சென்றது தெரியவந்தது. அவர் ஈரோடு, தர்மபுரி அல்லது கேரளாவுக்குத் தப்பியிருக்கலாம் என போலீசார் கருதுகின்றனர். 10 தனிப்படைகள் அமைக்கப்பட்டு அவரைத் தேடி வருகின்றனர். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
+   "caption": "🚨 கோவையில் காதலியைத் தலைதுண்டித்துக் கொலை: தலைமறைவான காதலனை 10 தனிப்படைகள் தேடுகின்றன\n\n📰 முழு விவரம்:\nசென்னை ஐ.டி. நிறுவனத்தில் பணியாற்றிய 24 வயது சுவாதியை அவரது காதலன் சஞ்சய் (25 வயது) கொலை செய்தார். நாமக்கல் மாவட்டம் திருச்செங்கோட்டைச் சேர்ந்த சுவாதி, கோவை காளப்பட்டியில் குடும்பத்துடன் வசித்தார். இருவரும் 5 ஆண்டுகளாகக் காதலித்து வந்தனர்.\nகாதல் முறிவை ஏற்க முடியாத சஞ்சய் பிறந்தநாள் கேக் வெட்டும் சாக்கில் சுவாதியை அவினாசி சாலை ஹோப் காலேஜ் பகுதியில் இருந்து அழைத்துச் சென்றார். சிங்காநல்லூர் ராமானுஜம் நகர் மின் மயானம் அருகே நடந்த வாக்குவாதத்தில் பட்டாக்கத்தியால் கழுத்தில் வெட்டினார். தலை துண்டாகி சுவாதி உயிரிழந்தார்.\nசுவாதியின் உடலை அங்கேயே விட்டுவிட்டு தலையை மட்டும் எடுத்துக்கொண்டு சஞ்சய் தப்பினார். நேற்று காலை தலையின்றி உடல் கிடப்பதைப் பார்த்த பொதுமக்கள் தகவல் கொடுத்தனர்.\nசம்பவ இடத்தில் சிதறிக் கிடந்த பாதி வெட்டப்பட்ட கேக், சுவாதியின் செல்போன் ஆகியவற்றை வைத்து போலீசார் விசாரணையை முடுக்கினர். கேக் வாங்கப்பட்ட பேக்கரி மற்றும் அப்பகுதியில் உள்ள 100-க்கும் மேற்பட்ட சிசிடிவி கேமராக்களை ஆய்வு செய்ததில் இருவரும் ஒன்றாகச் சென்ற காட்சிகள் சிக்கின.\nசஞ்சய் தனது வாகனத்தையும் செல்போனையும் காவல் கண்காணிப்பாளர் அலுவலகம் அருகே விட்டுவிட்டு ரயில் தண்டவாளம் வழியாக நடந்து சென்றது தெரியவந்தது. ஈரோடு, தர்மபுரி அல்லது கேரளாவுக்குத் தப்பியிருக்கலாம் என்றும், விரக்தியில் விபரீத முடிவு எடுத்திருக்கலாம் என்றும் போலீசார் கருதுகின்றனர். அவரைத் தேட 10 தனிப்படைகள் அமைக்கப்பட்டுள்ளன.\n\nCoimbatore IT employee beheaded, police hunt boyfriend with 10 teams | Coimbatore news\n📍 சிங்காநல்லூர், கோவை மாவட்டம் | 25 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Singanallur #கோவை #CoimbatoreNews",
+   "prompts": "A row of Tamil Nadu police in khaki uniform stand near the gate of a quiet crematorium compound on the edge of Singanallur, Coimbatore city, as they launch a search for the missing suspect. Behind the low boundary wall, a few bare trees and a concrete shed sit under flat daylight of a mid-morning winter sky, with the Western Ghats and Marudhamalai hill faintly visible far in the background. Several police constables in khaki and one officer in a dark uniform stand together, seen from behind, while a small group of onlookers (men in shirts and trousers, a woman in a cotton saree) watches at a distance near the road. A few two-wheelers and a town bus pass along the road beyond the wall. Shot at eye level with a 35 mm wide lens so the crematorium gate, the police group and the empty road all show the scene clearly, with no faces visible. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up on a half-cut birthday cake with white cream and a chocolate sponge, placed on a plain stone slab or a damp concrete bench at an empty spot near a crematorium wall in Singanallur, Coimbatore city. Beside the cake lies a single mobile phone with its screen turned away and a plain cloth bag, while a small gap in the dry leaves shows where the scene was left behind. In the soft morning daylight, a blurred police khaki sleeve and a constable's boot appear at the edge of the frame, and a distant two-wheeler and a dusty roadside are visible in the background. The cake is shown calmly, with no blood, no weapon and no injured person. Shot at eye level, 35 mm, with shallow depth so the cake and phone are sharp and the background is softly blurred. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
+   "source": "https://www.maalaimalar.com/news/tamilnadu/coimbatore-shocking-murder-it-employee-beheaded-by-boyfriend-over-breakup-during-birthday-celebration",
+   "published": "2026-12-25T07:39:42Z",
+   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('தலைமறைவான காதலனையும், அவர் எடுத்துச் சென்ற காதலியின் தலையையு')",
+   "note": "free-model draft anthropic/claude-haiku-5-5, 11 attempt(s), 1 validator problem(s)",
    "post_time": "right after your reply, same day",
    "_area": "N",
    "_score": 999,
    "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/eb90943f0fd7f509.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/2b75dc21fecb8815.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "கன்னியாகுமரியில் தலை துண்டித்து கொலை: எதிர்க்கட்சித் தலைவர் உதயநிதி ஸ்டாலின் கடும் கண்டனம்",
-   "english_headline": "Opposition leader Udhayanidhi Stalin condemns beheading murder in Kanyakumari following Coimbatore incident",
-   "category": "Crime & Safety",
-   "location": "Coimbatore and Kanyakumari, Coimbatore district",
-   "importance": "High",
-   "scope": "district",
-   "post_to": "Kovai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "கண்டனம்",
-    "loc": "கோவை & குமரி",
-    "hl1": "தலை துண்டித்து கொலை: உதயநிதி கண்டனம்",
-    "hl2": "11-வது முறை என விமர்சனம்",
-    "slides": [
-     {
-      "title": "கொடூர கொலை",
-      "lines": [
-       "கன்னியாகுமரியில் ஒருவரின் தலை துண்டித்து கொலை",
-       "கோவையைத் தொடர்ந்து மீண்டும் ஒரு கொடூர சம்பவம்",
-       "சட்டம் ஒழுங்கு குறித்து உதயநிதி ஸ்டாலின் கேள்வி"
-      ]
-     },
-     {
-      "title": "உதயநிதி கண்டனம்",
-      "lines": [
-       "எதிர்க்கட்சித் தலைவர் <b>உதயநிதி ஸ்டாலின்</b> கண்டனம்",
-       "இது <b>11-வது</b> தலைத்துண்டிப்பு கொலை என விமர்சனம்",
-       "சமூக வலைதளத்தில் முதலமைச்சருக்கு கேள்வி"
-      ]
-     },
-     {
-      "title": "அரசுக்கு விமர்சனம்",
-      "lines": [
-       "சட்டம் ஒழுங்கு சீர்குலைந்துள்ளதாகக் குற்றச்சாட்டு",
-       "குற்றங்களைச் சுட்டிக்காட்டினால் அரசு அலறுவதாகப் பேச்சு",
-       "முதலமைச்சர் நடவடிக்கை எடுக்க உதயநிதி வலியுறுத்தல்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கோவையைத் தொடர்ந்து கன்னியாகுமரியிலும் ஒருவர் தலை துண்டித்து கொலை செய்யப்பட்ட சம்பவம் பெரும் பரபரப்பை ஏற்படுத்தியுள்ளது. இந்த கொடூர சம்பவத்திற்கு எதிர்க்கட்சித் தலைவர் உதயநிதி ஸ்டாலின் கடும் கண்டனம் தெரிவித்துள்ளார். இது தொடர்பாக அவர் வெளியிட்டுள்ள சமூக வலைதளப் பதிவில், இந்த ஆட்சியில் நடக்கும் 11-வது தலைத்துண்டிப்பு கொலை இது என்று குறிப்பிட்டுள்ளார். சட்டம் ஒழுங்கை முதலமைச்சர் முறையாகக் கவனிக்கவில்லை என்றும் அவர் விமர்சித்துள்ளார். குற்றங்களைச் சுட்டிக்காட்டினால் அரசு அவதூறு என்று அலறுவதாகவும், இன்னும் எத்தனை தலைகள் உருளும் வரை முதலமைச்சர் அமைதியாக இருப்பார் என்றும் அவர் கேள்வி எழுப்பியுள்ளார். தமிழகத்தில் சட்டம் ஒழுங்கு முழுமையாகச் சீர்குலைந்துள்ளதாக உதயநிதி ஸ்டாலின் தனது பதிவில் குற்றம் சாட்டியுள்ளார். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 கோவையைத் தொடர்ந்து குமரியிலும் தலை துண்டித்து கொலை: உதயநிதி ஸ்டாலின் கண்டனம்\n\n📰 முழு விவரம்:\nகோவையைத் தொடர்ந்து கன்னியாகுமரியிலும் ஒருவர் தலை துண்டித்து கொலை செய்யப்பட்ட சம்பவம் அதிர்ச்சியை ஏற்படுத்தியுள்ளது. இதற்கு எதிர்க்கட்சித் தலைவர் உதயநிதி ஸ்டாலின் கடும் கண்டனம் தெரிவித்துள்ளார்.\nஇது குறித்து அவர் வெளியிட்டுள்ள பதிவில், இந்த ஆட்சியில் இது 11-வது தலைத்துண்டிப்பு கொலை என்று சுட்டிக்காட்டியுள்ளார். சட்டம் ஒழுங்கு சீர்குலைந்துள்ளதாகவும், முதலமைச்சர் இதில் போதிய கவனம் செலுத்தவில்லை என்றும் அவர் விமர்சித்துள்ளார். குற்றங்களைச் சுட்டிக்காட்டினால் அரசு அதை அவதூறு என்று சொல்வதாகவும் அவர் குற்றம் சாட்டியுள்ளார்.\n\nUdhayanidhi Stalin condemns beheading murder in Kanyakumari | Coimbatore news\n📍 கோவை மற்றும் கன்னியாகுமரி | 25 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #Kanyakumari #CrimeNews #கோவை",
-   "prompts": "A group of Tamil Nadu police in khaki stand near the entrance of a police station on a busy Coimbatore road, seen from behind at a distance, with a two-wheeler and an autorickshaw passing by and a town bus in the background. Shops line the street, and a few onlookers in shirts and sarees stand at a respectful distance. The scene is in daylight under a clear sky, with the Western Ghats and Marudhamalai hill faintly visible far in the background. The camera is at eye level, 35 mm, wide enough to show the police station gate, the road, and the city setting, with no readable signboards or text. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a folded khaki police cap and a wooden or metal desk with a stack of paper files and a black telephone, placed in a government office near a window. The light is soft daylight coming through the window, and a blurred figure in khaki stands far behind the desk, seen from behind. The scene suggests official investigation and law and order concern in a Coimbatore police office, with no visible injuries, weapons, or readable text, shot at eye level with a shallow depth of field at 35 mm. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/news/coimbatore-kanyakumari-beheading-murder-udhayanidhi-stalin",
-   "published": "2026-12-25T12:33:16+05:30",
-   "verification": "DRAFT (gemini/gemini-3-flash-preview) - NOT CLEAN, held from posting - problems: sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences; not grounded: location 'குமரி' is not in the article; hl1 (the first headline on screen) must name the place 'கோவை & குமரி', e.g. 'கோவை & குமரி: ...' or 'கோவை & குமரி-இல் ...' - viewers share news of their own area",
-   "note": "free-model draft gemini/gemini-3-flash-preview, 1 attempt(s), 3 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/47035aa10536ac21.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/b6e1c1a96ca7b61f.jpg"
-   ]
-  },
-  {
-   "tamil_headline": "கோவையில் கொலை செய்யப்பட்ட சுவாதியின் தலையைத் தேடும் பணி 2வது நாளாகத் தொடர்கிறது",
-   "english_headline": "Search for the head of murdered Coimbatore IT employee Swathi continues for the second day; police hunting suspect Sanjay",
-   "category": "Crime & Safety",
-   "location": "Coimbatore city, Coimbatore district",
-   "importance": "High",
-   "scope": "local",
-   "post_to": "Kovai Minnal",
-   "slides_spec": {
-    "v": 3,
-    "cat": "குற்றச் செய்தி",
-    "loc": "கோவை",
-    "hl1": "கோவையில் சுவாதி கொலை: தலையைத் தேடும் பணி",
-    "hl2": "2வது நாளாகத் தொடர்கிறது",
-    "slides": [
-     {
-      "title": "என்ன நடந்தது?",
-      "lines": [
-       "கோவை ஐடி ஊழியர் சுவாதி கொலை வழக்கு",
-       "சுவாதியின் தலையைத் தேடும் பணி 2வது நாளாகத் தொடர்கிறது",
-       "கொலை செய்த சஞ்சய்யை தேடும் பணி தீவிரம்"
-      ]
-     },
-     {
-      "title": "போலீசார் நடவடிக்கை",
-      "lines": [
-       "<b>7 தனிப்படைகள்</b> அமைக்கப்பட்டுள்ளன",
-       "தனிப்படை போலீசார் சஞ்சய்யைத் தேடி வருகின்றனர்"
-      ]
-     }
-    ],
-    "carousel": false
-   },
-   "reel_script": "கோவையில் ஐடி ஊழியர் சுவாதி கொலை வழக்கில் அதிர்ச்சி தொடர்கிறது. கொலை செய்யப்பட்ட சுவாதியின் தலையைத் தேடும் பணி இரண்டாவது நாளாக நடைபெறுகிறது. இந்த வழக்கில் சஞ்சய் என்பவரை போலீசார் தீவிரமாகத் தேடி வருகின்றனர். இதற்காக 7 தனிப்படைகள் அமைக்கப்பட்டுள்ளன. கொலை செய்த சஞ்சய்யை பிடிக்க போலீசார் பல்வேறு இடங்களில் தேடுதல் வேட்டையை நடத்தி வருகின்றனர். தலையைத் தேடும் பணியும் தொடர்ந்து நடைபெற்று வருகிறது. இந்த வழக்கின் அடுத்தகட்ட நடவடிக்கைகள் குறித்த விவரங்கள் வெளியாகும். மேலும் செய்திகளுக்கு கோவை மின்னல் பக்கத்தை பின்தொடருங்கள்.",
-   "caption": "🚨 கோவையில் ஐடி ஊழியர் சுவாதி கொலை: தலையைத் தேடும் பணி 2வது நாளாகத் தொடர்கிறது\n\n📰 முழு விவரம்:\nகோவை ஐடி ஊழியர் சுவாதி கொலை வழக்கில், கொலை செய்யப்பட்ட சுவாதியின் தலையைத் தேடும் பணி இரண்டாவது நாளாகத் தொடர்கிறது.\nகொலை செய்த சஞ்சய்யைத் தேடும் பணி தீவிரமாக நடைபெற்று வருகிறது.\nஇதற்காக 7 தனிப்படைகள் அமைக்கப்பட்டுள்ளன. தனிப்படை போலீசார் சஞ்சய்யைத் தேடி வருகின்றனர்.\n\n👮 நடவடிக்கை: 7 தனிப்படைகள் அமைத்து தேடுதல் பணி நடைபெறுகிறது\n📍 இடம்: கோவை\n\nCoimbatore IT employee Swathi murder case, search for head continues | Coimbatore news\n📍 கோவை மாவட்டம் | 25 டிசம்பர் 2026\n\nஉள்ளூர் செய்திகளுக்கு Follow செய்யுங்கள் 🙏\n\n#KovaiMinnal #Coimbatore #CoimbatoreNews #கோவை #Crime",
-   "prompts": "A group of Tamil Nadu police in khaki uniforms walks in a line along the edge of a dry drain on a quiet Coimbatore city road, searching the ground and bushes at the roadside as part of an ongoing manhunt. Seen from behind and at a distance, with no faces visible. The road has a low compound wall, a few two-wheelers parked on the shoulder and a row of tiled-roof houses in the background, with the Western Ghats faintly visible on the horizon. Two officers carry long wooden lathis and one holds a torch. Daylight, slightly overcast, soft shadows. Camera at eye level, 35 mm, wide enough to show the road and the search line. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).\n---\nA close-up of a police jeep parked beside a roadside open field in Coimbatore city, its khaki-and-white body and roof light bar in focus, with a khaki-uniformed officer's boots and a folded lathi on the wet ground in the foreground. Behind it, a patch of scrub and a stone culvert under a concrete road edge are being searched; a few plastic sacks and a dry gunny bag lie at the culvert, unidentified and not showing any body parts. Daylight, dull weather. Camera slightly high, 35 mm, focused on the jeep and the search ground. Photorealistic press photograph from Coimbatore city, Tamil Nadu, India. One single continuous frame (no collage, no panels), tall vertical 9:16 composition, the main subject in the centre, full-frame camera, sharp focus across the frame, natural light, true-to-life colours, documentary photojournalism. No text, no letters, no numbers, no signboards, no logos, no watermarks, no brand names, no company logos, no product labels, no recognisable faces. Keep the lower third visually simple (road, wall, ground, sky).",
-   "source": "https://www.dinakaran.com/news/coimbatore-murdered-swathi/amp",
-   "published": "2026-12-25T10:40:32+05:30",
-   "verification": "DRAFT (anthropic/claude-haiku-5-5) - NOT CLEAN, held from posting - problems: slides must have 3 or 4 items; reel_script has 59 words; need 60-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)",
-   "note": "free-model draft anthropic/claude-haiku-5-5, 12 attempt(s), 2 validator problem(s)",
-   "post_time": "right after your reply, same day",
-   "_area": "N",
-   "_score": 999,
-   "images": [
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/b1fbb0d5966c20fd.jpg",
-    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/16571b8ec8da7755.jpg"
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/373ad43864255658.jpg",
+    "https://powercut-media.freelancingfashion.workers.dev/kovaiminnal/20261225/8899ffc7ea428339.jpg"
    ]
   }
  ]
