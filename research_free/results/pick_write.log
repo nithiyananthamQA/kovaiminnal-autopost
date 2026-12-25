@@ -1,18 +1,14 @@
-writing [N]: கோவை ஐடி பெண் ஊழியர் கொலை வழக்கு - காதலனை பிடிப்பதில் நீடிக்
-writing [N]: கோவை பெண் கொலையில் தேடப்படும் சஞ்சய் பற்றி முக்கிய தகவல்! து
+writing [N]: கோவா காவல்துறையால் கைது செய்யப்பட்ட சஞ்சய்: புகைப்படம் வெளிய
+writing [N]: கோவை பெண் ஐ.டி. ஊழியர் கொலை: 36 மணி நேரத்தில் காதலன் கைது - 
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-ok gemini/gemini-3.6-flash (21s)
-attempt 1 gemini/gemini-3.6-flash: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.6-flash
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
@@ -23,105 +19,138 @@ fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+dead for this round: gemini/gemini-3.5-flash
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
-fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high d
-switching away from gemini/gemini-3.6-flash for 10 min
+writing [N]: ஐ.டி., பெண் ஊழியர் கொலையில் கொடூர காதலன் கோவாவில் கைது
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 413: {"error":{"message":"Request too large for model `openai/gpt-oss-120b` in organization `or
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 400: {"error":{"message":"Failed to validate JSON. Please adjust your prompt. See 'failed_gener
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
+ok gemini/gemini-3-flash-preview (9s)
+attempt 1 gemini/gemini-3-flash-preview: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  day word wrong: the draft says நாளை but its day (26 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has numbers without their meaning (24, 26); write what each number is: '15 வயது', '30 பாட்டில்கள்', 'அக்டோபர் 26ஆம் தேதி'
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 8 ('அதன் பின், ரெட் பீல்ட்ஸ் வழியாக இரவு, 8:33 மணிக்கு வாலாங்குள'); 33 ('அதன் பின், ரெட் பீல்ட்ஸ் வழியாக இரவு, 8:33 மணிக்கு வாலாங்குள'); 8 ('இரவு, 8:52 மணிக்கு அங்கிருந்து வின்சென்ட் ரோடு வழியாக சென்று'); 52 ('இரவு, 8:52 மணிக்கு அங்கிருந்து வின்சென்ட் ரோடு வழியாக சென்று'); 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4412694 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('சஞ்சயை கோவை அழைத்து வருவதற்காக தனிப்படையினர் கோவா விரைந்துள்')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 10 ('தலைமறைவான அவரை பிடிக்க, 10 தனிப்படைகள் அமைக்கப்பட்டன.'); 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4412694 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 441269420261224214803 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 91 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('சஞ்சயை கோவை அழைத்து வருவதற்காக தனிப்படையினர் கோவா விரைந்துள்'); 1 ('சஞ்சயை கோவை அழைத்து வருவதற்காக தனிப்படையினர் கோவா விரைந்துள்')
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 2 ('அவரை பிடித்துவிட்டால் தலையை எங்கு வீசியுள்ளார் என்பது தெரிந்'); 2 ('2 வாரங்களுக்கு முன்பு சஞ்சய்யை பற்றி சுவாதி வீட்டில் தெரிவித')
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok groq/openai/gpt-oss-120b (1s)
-factcheck by groq/openai/gpt-oss-120b: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-switching away from groq/openai/gpt-oss-120b for 10 min
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
-ok groq/openai/gpt-oss-120b (3s)
-proofread rejected (2 problems)
-  reel_script has 73 words; need 79-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption must contain the exact follow line
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 5 problems
-  The reel_script names the victim (Swathi) and the places of the victim's and accused's families, but the victim is a woman killed in a murder with a severed head; the article is about a rape/sexual offence case only if stated — the article does not state a sexual offence, so this is not triggered; no minor or sexual-offence victim is named in the article.
-  The reel_script states the date as 'அக்டோபர் 23 அன்று இரவு' (October 23), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) without giving a date; this date is not in the article.
-  The reel_script says the parents of the accused were 'போலீஸ் உதவி ஆய்வாளர்கள்' (sub-inspectors), which matches the article, but the caption says 'அக். 23' — the same invented date appears in the caption.
-  The reel_script says Sanjay's phone, ATM card and SIM card were thrown on Vincent Road, but the article says the phone, ATM card and SIM card were in his bag which he threw on Vincent Road; the reel_script omits that the items were placed in a bag, a minor distortion but the claim that he 'did not take' them is contradicted by the article's account that he carried them in a bag before discarding them.
-  The reel_script states the victim was killed at 'சுடுகாட்டுப் பகுதியில்' and the article says 'சுடுகாட்டில', which is consistent, but the reel_script says Sanjay severed the head as an established fact ('காதலன் சஞ்சய் தலையை துண்டித்து கொலை செய்ததாக போலீ�ஸ்') — the article attributes this to police, which is acceptable.
-claude rewrite 2 anthropic/claude-haiku-5-5: 5 problems
-  fact-check: The reel_script names the victim (Swathi) and the places of the victim's and accused's families, but the victim is a woman killed in a murder with a severed head; the article is about a rape/sexual offence case only if stated — the article does not state a sexual offence, so this is not triggered; no minor or sexual-offence victim is named in the article.
-  fact-check: The reel_script states the date as 'அக்டோபர் 23 அன்று இரவு' (October 23), but the article only says 'நேற்று முன்தினம்' (the day before yesterday) without giving a date; this date is not in the article.
-  fact-check: The reel_script says the parents of the accused were 'போலீஸ் உதவி ஆய்வாளர்கள்' (sub-inspectors), which matches the article, but the caption says 'அக். 23' — the same invented date appears in the caption.
-  fact-check: The reel_script says Sanjay's phone, ATM card and SIM card were thrown on Vincent Road, but the article says the phone, ATM card and SIM card were in his bag which he threw on Vincent Road; the reel_script omits that the items were placed in a bag, a minor distortion but the claim that he 'did not take' them is contradicted by the article's account that he carried them in a bag before discarding them.
-  fact-check: The reel_script states the victim was killed at 'சுடுகாட்டுப் பகுதியில்' and the article says 'சுடுகாட்டில', which is consistent, but the reel_script says Sanjay severed the head as an established fact ('காதலன் சஞ்சய் தலையை துண்டித்து கொலை செய்ததாக போலீ�ஸ்') — the article attributes this to police, which is acceptable.
-ok groq/qwen/qwen3.8-27b (1s)
-real photo step skipped for 'Coimbatore woman murder: key information': real photos switched off
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Coimbatore woman murder: key information'
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 1 problems
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 20 ('அதேசமயம் கொலையான இளம்பெண் சுவாதியின் தலையை தேடும் பணியில் கோ'); 2 ('அவரை பிடித்துவிட்டால் தலையை எங்கு வீசியுள்ளார் என்பது தெரிந்'); 2 ('2 வாரங்களுக்கு முன்பு சஞ்சய்யை பற்றி சுவாதி வீட்டில் தெரிவித')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-2108","first":"RN-964"}
-posting job started at once
-ok groq/qwen/qwen3.8-27b (2s)
-proofread by groq/qwen/qwen3.8-27b: 1 problems
+claude rewrite 3 anthropic/claude-haiku-5-5: 3 problems
+  sentence 1 (one-line story) has 16 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  hl1 (the first headline on screen) must name the place 'சிங்காநல்லூர்', e.g. 'சிங்காநல்லூர்: ...' or 'சிங்காநல்லூர்-இல் ...' - viewers share news of their own area
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 18 ('இரவு, 8:18 மணிக்கு அவிநாசி ரோட்டில் உள்ள ஒரு கடையின் கண்காணி'); 89 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 4412694 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 441269420261224214803 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 300 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid'); 12 ('{'title': 'இதையும் படிங்க', 'maincat': 'தமிழகம்', 'maincatid')
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok groq/qwen/qwen3.8-27b (1s)
-real photo step skipped for 'Coimbatore IT employee Swathi murder cas': real photos switched off
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 2 problems
+  reel_script has 88 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('சஞ்சயை கோவை அழைத்து வருவதற்காக தனிப்படையினர் கோவா விரைந்துள்'); 1 ('சஞ்சயை கோவை அழைத்து வருவதற்காக தனிப்படையினர் கோவா விரைந்துள்')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+ok anthropic/claude-haiku-5-5
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script copies the article word for word (19 words in a row, 34% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  day word wrong: the draft says நாளை but its day (26 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 686, Requested 776. Please try again in 27.72s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+switching away from groq/qwen/qwen3.8-27b for 10 min
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Used 671, Requested 868. Please try again in 32.34s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Coimbatore woman IT employee murder: boy': real photos switched off
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+ok anthropic/claude-haiku-5-5
+claude rewrite 3 anthropic/claude-haiku-5-5: 5 problems
+  slide 1 line 1 longer than 60 characters
+  sentence 1 (one-line story) has 12 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  reel_script copies the article word for word (22 words in a row, 28% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  caption copies the article word for word (22 words in a row, 33% of its phrases): keep every fact, name and number but write every sentence in your OWN words (shorter, in spoken order) - never copy a sentence
+  day word wrong: the draft says நாளை but its day (26 Dec) is today - write the day as it is TODAY (இன்று / நாளை from today) together with the date
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+proofread skipped: no free model answered: None
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok anthropic/claude-haiku-5-5
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
+images made: 2 for 'Coimbatore woman IT employee murder: boy'
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261226-0106","first":"RN-966"}
+posting job started at once
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Sanjay, wanted for IT employee Swathi mu': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Coimbatore IT employee Swathi murder cas'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261225-2108","first":"RN-965"}
+images made: 2 for 'Sanjay, wanted for IT employee Swathi mu'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261226-0106","first":"RN-967"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/25/kovai-swathi-murder-got-important-information
-manual link added: https://www.hindutamil.in/news/crime/coimbatore-female-it-employee-murder-case-boyfriend-absconding
-candidate filter: collected=2
-to write: 2 Coimbatore district candidates (max 2 stories)
-round: top 2 of 2 candidates
-candidates waiting: 2 Coimbatore; time left 79 min
-try (N) manual=True: https://www.hindutamil.in/news/crime/coimbatore-female-it-em
-try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/25/kovai-swathi-
+manual link added: https://www.maalaimalar.com/news/tamilnadu/sanjay-arrested-by-goa-police-photograph-released
+manual link added: https://www.dailythanthi.com/news/tamilnadu/murder-of-female-it-employee-in-coimbatore-boyfriend-arrested-within-36-hours-coimbatore-police
+manual link added: https://www.dinamalar.com/news/tamil-nadu-news/brutal-boyfriend-killed-by-it-employee-in-goa-arrested/4413629
+candidate filter: collected=3
+to write: 3 Coimbatore district candidates (max 3 stories)
+round: top 3 of 3 candidates
+candidates waiting: 3 Coimbatore; time left 79 min
+try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-news/brutal-boyfri
+try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/murder-of-female
+try (N) manual=True: https://www.maalaimalar.com/news/tamilnadu/sanjay-arrested-b
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
+NOT filed (N) ஐ.டி., பெண் ஊழியர் கொலையில் கொடூர காதலன் கோவாவில் : duplicate after write
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-candidate loop ended: left 0, tried={'N': 2}, done={'N': 2}, time left 78 min
-filed: 2 Coimbatore district stories (target 2), reels only
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 78 min
+filed: 2 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
-All News sheet: {"ok":true,"added":2,"updated":0} 
+All News sheet: {"ok":true,"added":3,"updated":0} 
 stories: 2
