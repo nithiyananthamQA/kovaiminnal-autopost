@@ -1,182 +1,218 @@
-writing [N]: சுற்றுலாப் பயணிகள் வருகை அதிகரிப்பால் மனித-விலங்கு மோதலைத் த
-writing [N]: வெற்றி மட்டுமல்ல... விளையாட்டையும் கொண்டாடுங்கள்! ஈஷா கிராமோ
+writing [N]: சுவாதி கொலை வழக்கு: கைதான சஞ்சய்க்கு 3 நாள் போலீஸ் காவல்!
+writing [N]: என்னை கொலை செய்வாயோ? - சுவாதியின் கடைசி மெசேஜ்.!
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+writing [N]: பாலியல் புகார் விவகாரம் அதிகாரிகள் ஆஜராக நோட்டீஸ்
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+ok gemini/gemini-3.6-flash (31s)
+attempt 1 gemini/gemini-3.6-flash: 2 problems
+  sentence 1 (one-line story) has 14 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+  caption misses facts of the article (put every one in 📰 முழு விவரம்): காளப்பட்டி ('இதைத் தொடர்ந்து, பலத்த பாதுகாப்புடன் நீதிமன்றத்தில் இருந்து ')
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok gemini/gemini-3.6-flash (31s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+ok gemini/gemini-3.6-flash (21s)
+attempt 1 gemini/gemini-3.6-flash: 1 problems
+  sentence 1 (one-line story) has 17 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.6-flash
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high d
+switching away from gemini/gemini-3.6-flash for 10 min
+fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+fail gemini/gemini-3.6-flash: gemini gemini-3.6-flash 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please che
+switching away from gemini/gemini-3.6-flash for 10 min
 fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please che
 dead for this round: gemini/gemini-3.5-flash
-fail gemini/gemini-3.5-flash: gemini gemini-3.5-flash 429: {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please che
-dead for this round: gemini/gemini-3.5-flash
+ok gemini/gemini-3.6-flash (40s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
-dead for this round: gemini/gemini-3-flash-preview
+ok gemini/gemini-3-flash-preview (10s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok gemini/gemini-3.5-flash (19s)
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+ok gemini/gemini-3-flash-preview (3s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 2 gemini/gemini-3.5-flash: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+ok gemini/gemini-3-flash-preview (17s)
+factcheck by gemini/gemini-3-flash-preview: 0 problems
+attempt 2 gemini/gemini-3.6-flash: 0 problems
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
 fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, plea
 dead for this round: gemini/gemini-3-flash-preview
 fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
-dead for this round: groq/openai/gpt-oss-120b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-writing [N]: விடைபெறுகிறது வடகிழக்கு பருவமழை: விரக்தியில் பி.ஏ.பி., விவசா
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
-ok groq/openai/gpt-oss-120b (5s)
-attempt 1 groq/openai/gpt-oss-120b: 3 problems
+fail gemini/gemini-3-flash-preview: gemini gemini-3-flash-preview 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, plea
+dead for this round: gemini/gemini-3-flash-preview
+ok groq/openai/gpt-oss-120b (4s)
+proofread rejected (3 problems)
   missing key: reel_script
   missing key: caption
   missing key: scenes
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+proofread skipped: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6k595xsevr8qckv4ngn66p1` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1717. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing","type":"tokens","code":"rate_limit_exceeded"}}
+
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
 ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 67 words; need 85-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok groq/qwen/qwen3.8-27b (4s)
-attempt 2 groq/qwen/qwen3.8-27b: 2 problems
-  stray Tamil sign '்' after 'ோ' in «ுத் தோ்வு »
-  stray Tamil sign '்' after 'ோ' in «ுத் தோ்வு »
+real photo step skipped for 'Coimbatore court grants 3 days police cu': real photos switched off
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-ok anthropic/claude-haiku-5-5
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  reel_script has 99 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  hl1 (the first headline on screen) must name the place 'ஆதியோகி வளாகம்', e.g. 'ஆதியோகி வளாகம்: ...' or 'ஆதியோகி வளாகம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('கோவை, விளையாட்டே கொண்டாடப்பட வேண்டியது; வெற்றிகள் மட்டுமல்ல '); 10 ('வெற்றி, தோல்வி என்பது இரண்டாம் பட்சம்தான்.” எனக் கூறினார்.இற'); 25 ('கடந்த 25-ஆம் தேதி தொடங்கிய இறுதிக்கட்டப் போட்டிகளில் 10 மாநி'); 10 ('கடந்த 25-ஆம் தேதி தொடங்கிய இறுதிக்கட்டப் போட்டிகளில் 10 மாநி'); 16 ('கடந்த 25-ஆம் தேதி தொடங்கிய இறுதிக்கட்டப் போட்டிகளில் 10 மாநி'); 15 ('கடந்த 25-ஆம் தேதி தொடங்கிய இறுதிக்கட்டப் போட்டிகளில் 10 மாநி')
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
-  reel_script has 73 words; need 85-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-ok anthropic/claude-haiku-5-5
-claude rewrite 2 anthropic/claude-haiku-5-5: 2 problems
-  reel_script has 84 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 25 ('கடந்த 25-ஆம் தேதி தொடங்கிய இறுதிக்கட்டப் போட்டிகளில் 10 மாநி'); 16 ('கடந்த 25-ஆம் தேதி தொடங்கிய இறுதிக்கட்டப் போட்டிகளில் 10 மாநி'); 15 ('கடந்த 25-ஆம் தேதி தொடங்கிய இறுதிக்கட்டப் போட்டிகளில் 10 மாநி'); 19,540 ('இதில் 40,000-க்கும் மேற்பட்ட கிராமங்களில் இருந்து 7,005 அணிக')
-fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
-switching away from groq/qwen/qwen3.8-27b for 10 min
-free models unavailable: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` 
+fail groq/openai/gpt-oss-120b: groq openai/gpt-oss-120b 429: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o
+switching away from groq/openai/gpt-oss-120b for 10 min
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+image match check unavailable: gemini-3.5-flash: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models
 ok anthropic/claude-haiku-5-5
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-free fact-check unavailable, using Claude: no free model answered: None
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+fail gemini/gemini-3-flash-preview: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)
+poor answer - skipped for 30 min: gemini/gemini-3-flash-preview
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free fact-check unavailable, using Claude: no free model answered: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model 
+images made: 2 for 'Coimbatore court grants 3 days police cu'
 ok anthropic/claude-haiku-5-5
 factcheck by anthropic/claude-haiku-5-5: 6 problems
-  Draft says the northeast monsoon started on 'டிச. 16' in slides_spec, but the article only says it began on the 16th of last month (no month given explicitly as December); the date is not clearly supported.
-  Draft's reel_script and caption say the northeast monsoon 'ends in four days' — the article says it is 'விடைபெறவுள்ள நிலையிலும் நான்கு நாட்களில் விடைபெறவுள்ள', which is supported, but the caption says 'விடைபெறவுள்ள நிலையில்' without the four-day detail; not a problem itself.
-  Draft's slides_spec and caption say 'நேற்று காலை நிலவரப்படி' for reservoir levels; the article says 'நேற்று காலை' so this is supported.
-  Draft's reel_script states 'தற்போது மழைப்பொழிவு குறைந்து சாரல் மழை மட்டுமே பெய்கிறது' — supported by article.
-  Draft's reel_script says 'பி ஏ பி அணைகள்' and attributes 'தென்மேற்கு' rain to this year — supported.
-  Draft's slides_spec line 'சோலையாறு அணை ஒரு முறை கூட நிரம்பவில்லை' under 'தென்மேற்கு பருவமழை' — article says this for the southwest monsoon this year; supported.
-claude rewrite 3 anthropic/claude-haiku-5-5: 6 problems
-  fact-check: Draft says the northeast monsoon started on 'டிச. 16' in slides_spec, but the article only says it began on the 16th of last month (no month given explicitly as December); the date is not clearly supported.
-  fact-check: Draft's reel_script and caption say the northeast monsoon 'ends in four days' — the article says it is 'விடைபெறவுள்ள நிலையிலும் நான்கு நாட்களில் விடைபெறவுள்ள', which is supported, but the caption says 'விடைபெறவுள்ள நிலையில்' without the four-day detail; not a problem itself.
-  fact-check: Draft's slides_spec and caption say 'நேற்று காலை நிலவரப்படி' for reservoir levels; the article says 'நேற்று காலை' so this is supported.
-  fact-check: Draft's reel_script states 'தற்போது மழைப்பொழிவு குறைந்து சாரல் மழை மட்டுமே பெய்கிறது' — supported by article.
-  fact-check: Draft's reel_script says 'பி ஏ பி அணைகள்' and attributes 'தென்மேற்கு' rain to this year — supported.
-  fact-check: Draft's slides_spec line 'சோலையாறு அணை ஒரு முறை கூட நிரம்பவில்லை' under 'தென்மேற்கு பருவமழை' — article says this for the southwest monsoon this year; supported.
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
+  The reel_script and slides/caption give the professor's name as ரமேஷ், but the article names him only as 'பேராசிரியர் ரமேஷ்' — this matches; however the article says he is of SC community and the complaint was 'பாலியல் புகார்' by two women professors; the complainants are described as 'பெண் பேராசிரியர்கள்' in article, reel says 'பெண் பேராசிரியர்கள்' — fine.
+  The reel_script states the professor was transferred to Tarapuram college 'because of this complaint' and then 'விசாரணையில் அந்தப் பாலியல் புகார் பொய் என்று தெரியவந்தது' — the article says the complaint was not proven and was found to be a false complaint, which is consistent.
+  The reel_script and caption give the deadline as 'டிசம்பர் 30ஆம் தேதி' (December 30), but the article only says '30ம் தேதி' without naming the month; the month December is not stated in the article.
+  The reel_script and slides say the commission 'உத்தரவிடப்பட்டது' / 'பரிந்துரை' on அக்டோபர் 10 — the article says the recommendation was sent on அக். 10, which is consistent, but the caption says the commission 'பரிந்துரைத்தது' on அக்டோபர் 10 — consistent.
+  The slides say 'அதிகாரிகள் டிசம்பர் 30ல் நேரில் ஆஜராக உத்தரவு' and the caption says 'டிசம்பர் 30-ல்' — the month is not in the article, so the date is an invented detail.
+  The slides say the 'மாநில ஆணையம் இந்த உத்தரவை வழங்கியது' and 'பரிந்துரை மீது கல்லூரி கல்வி இயக்குனரகம் நடவடிக்கை' — article says the commission asked why the college education directorate hasn't acted; the slide phrasing is roughly consistent but 'அதிகாரிகள் ... ஆஜராக உத்தரவு' is described as an order while the article calls it a notice, which is acceptable.
+attempt 2 gemini/gemini-3-flash-preview: 6 problems
+  fact-check: The reel_script and slides/caption give the professor's name as ரமேஷ், but the article names him only as 'பேராசிரியர் ரமேஷ்' — this matches; however the article says he is of SC community and the complaint was 'பாலியல் புகார்' by two women professors; the complainants are described as 'பெண் பேராசிரியர்கள்' in article, reel says 'பெண் பேராசிரியர்கள்' — fine.
+  fact-check: The reel_script states the professor was transferred to Tarapuram college 'because of this complaint' and then 'விசாரணையில் அந்தப் பாலியல் புகார் பொய் என்று தெரியவந்தது' — the article says the complaint was not proven and was found to be a false complaint, which is consistent.
+  fact-check: The reel_script and caption give the deadline as 'டிசம்பர் 30ஆம் தேதி' (December 30), but the article only says '30ம் தேதி' without naming the month; the month December is not stated in the article.
+  fact-check: The reel_script and slides say the commission 'உத்தரவிடப்பட்டது' / 'பரிந்துரை' on அக்டோபர் 10 — the article says the recommendation was sent on அக். 10, which is consistent, but the caption says the commission 'பரிந்துரைத்தது' on அக்டோபர் 10 — consistent.
+  fact-check: The slides say 'அதிகாரிகள் டிசம்பர் 30ல் நேரில் ஆஜராக உத்தரவு' and the caption says 'டிசம்பர் 30-ல்' — the month is not in the article, so the date is an invented detail.
+  fact-check: The slides say the 'மாநில ஆணையம் இந்த உத்தரவை வழங்கியது' and 'பரிந்துரை மீது கல்லூரி கல்வி இயக்குனரகம் நடவடிக்கை' — article says the commission asked why the college education directorate hasn't acted; the slide phrasing is roughly consistent but 'அதிகாரிகள் ... ஆஜராக உத்தரவு' is described as an order while the article calls it a notice, which is acceptable.
 gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
 groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+free models unavailable: no free model answered: groq qwen/qwen3.8-27b 413: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` i
 ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
-  reel_script has 75 words; need 100-160 (the key facts once each, in at most 90 seconds; every other detail goes in the caption's 📰 முழு விவரம் block)
-  sentence 1 (one-line story) has 13 words; make it 6-9 words (about 2-3 seconds), the details follow in the next sentences
-  hl1 (the first headline on screen) must name the place 'கோவை ஆதியோகி வளாகம்', e.g. 'கோவை ஆதியோகி வளாகம்: ...' or 'கோவை ஆதியோகி வளாகம்-இல் ...' - viewers share news of their own area
-  caption misses facts of the article (put every one in 📰 முழு விவரம்): 12 ('கோவை, விளையாட்டே கொண்டாடப்பட வேண்டியது; வெற்றிகள் மட்டுமல்ல ')
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 3 problems
-  The reel_script's opening sentence states the forest department warned about harassment and action, but the article's main point (monitoring intensified due to tourist influx) is only partly reflected; the forest department's warning is present, so this is minor, but the reel_script says 'வனவிலங்குகளை துன்புறுத்தினால் நடவடிக்கை பாயும்' which is accurate.
-  The caption's 'முழு விவரம்' section says 'வனவிலங்குகளுக்கு அச்சுறுத்தல்... புகைப்படம் எடுத்து துன்புறுத்தினால்' which matches the article; no issue there.
-  The reel_script says 'வால்பாறை வட்டாரம் முழுவதும்' in slides_spec line 'வால்பாறை வட்டாரம் முழுவதும் தங்கும் விடுதிகள் நிரம்பின' - the article says only that cottages and lodges in the Valparai area are full, not 'முழுவதும் (throughout)'; this is an embellishment of the article's claim.
-claude rewrite 1 anthropic/claude-haiku-5-5: 3 problems
-  fact-check: The reel_script's opening sentence states the forest department warned about harassment and action, but the article's main point (monitoring intensified due to tourist influx) is only partly reflected; the forest department's warning is present, so this is minor, but the reel_script says 'வனவிலங்குகளை துன்புறுத்தினால் நடவடிக்கை பாயும்' which is accurate.
-  fact-check: The caption's 'முழு விவரம்' section says 'வனவிலங்குகளுக்கு அச்சுறுத்தல்... புகைப்படம் எடுத்து துன்புறுத்தினால்' which matches the article; no issue there.
-  fact-check: The reel_script says 'வால்பாறை வட்டாரம் முழுவதும்' in slides_spec line 'வால்பாறை வட்டாரம் முழுவதும் தங்கும் விடுதிகள் நிரம்பின' - the article says only that cottages and lodges in the Valparai area are full, not 'முழுவதும் (throughout)'; this is an embellishment of the article's claim.
-ok anthropic/claude-haiku-5-5
-real photo step skipped for 'Northeast monsoon set to end; P.A.P. dam': real photos switched off
-ok anthropic/claude-haiku-5-5
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-ok anthropic/claude-haiku-5-5
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-free fact-check unavailable, using Claude: no free model answered: None
-ok anthropic/claude-haiku-5-5
-factcheck by anthropic/claude-haiku-5-5: 0 problems
-claude rewrite 2 anthropic/claude-haiku-5-5: 0 problems
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
-proofread skipped: no free model answered: None
-images made: 2 for 'Northeast monsoon set to end; P.A.P. dam'
-gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
-groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
-ok anthropic/claude-haiku-5-5
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1305","first":"RN-1011"}
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1707","first":"RN-1014"}
 posting job started at once
-real photo step skipped for 'Valparai forest department steps up moni': real photos switched off
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (0s)
+factcheck by groq/qwen/qwen3.8-27b: 2 problems
+  Missing important fact: The reel_script omits the specific reason for the notice, which is to ask why the College Education Directorate has not taken action on the recommendation sent on October 10 (it only states they were not taken action, but misses the explicit 'why' inquiry directed at the Directorate regarding the delay, which is a key part of the article's narrative).
+  Potential grammatical/semantic issue in slides_spec: The line 'புகார் அளித்த பெண் பேராசிரியர்கள் மீது ஒழுங்கு' is an incomplete phrase (missing the verb or object like 'நடவடிக்கை') making it unclear in the context of a slide bullet point.
+claude rewrite 1 anthropic/claude-haiku-5-5: 2 problems
+  fact-check: Missing important fact: The reel_script omits the specific reason for the notice, which is to ask why the College Education Directorate has not taken action on the recommendation sent on October 10 (it only states they were not taken action, but misses the explicit 'why' inquiry directed at the Directorate regarding the delay, which is a key part of the article's narrative).
+  fact-check: Potential grammatical/semantic issue in slides_spec: The line 'புகார் அளித்த பெண் பேராசிரியர்கள் மீது ஒழுங்கு' is an incomplete phrase (missing the verb or object like 'நடவடிக்கை') making it unclear in the context of a slide bullet point.
+ok anthropic/claude-haiku-5-5
+claude rewrite 2 anthropic/claude-haiku-5-5: 1 problems
+  hl1 (the first headline on screen) must name the place 'தொண்டாமுத்தூர்', e.g. 'தொண்டாமுத்தூர்: ...' or 'தொண்டாமுத்தூர்-இல் ...' - viewers share news of their own area
+ok anthropic/claude-haiku-5-5
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-20b
+ok groq/qwen/qwen3.8-27b (1s)
+factcheck by groq/qwen/qwen3.8-27b: 4 problems
+  Date mismatch: The draft states the notice was sent on 'December 30' (டிசம்பர் 30), but the article states '30th date' (30ம் தேதி) without specifying the month. Given the article's publication date is December 27, 2026, a notice for December 30 would be in the future, which is illogical; the article likely refers to a past date (e.g., October 30) or the current month's 30th is not yet passed, making the specific 'December' label an unsupported/invented detail.
+  Missing context in Slide 1: The line 'புகாரில் கூறப்பட்ட பேராசிரியர் ரமேஷ் தாராபுரம் கல்லூரிக்கு' is grammatically incomplete and confusing. It omits the verb 'transferred' (மாற்றப்பட்டார்) and the object 'to Tharamburan College' is split awkwardly, making the meaning unclear.
+  Missing context in Slide 2: The line 'பேராசிரியர் ரமேஷை மீண்டும் தொண்டாமுத்தூர் கல்லூரியில்' is incomplete. It lacks the verb 'rejoin' (பணியில் சேர்க்கவும்) to explain what the commission recommended.
+  Missing context in Slide 3: The line 'ஏன் நடவடிக்கை எடுக்கவில்லை என கல்லூரி கல்வி' is incomplete. It cuts off before the object 'இயக்குனரகம்' (Education Office) and the verb 'asked' (கேட்டு), making the sentence ungrammatical.
+claude rewrite 3 anthropic/claude-haiku-5-5: 4 problems
+  fact-check: Date mismatch: The draft states the notice was sent on 'December 30' (டிசம்பர் 30), but the article states '30th date' (30ம் தேதி) without specifying the month. Given the article's publication date is December 27, 2026, a notice for December 30 would be in the future, which is illogical; the article likely refers to a past date (e.g., October 30) or the current month's 30th is not yet passed, making the specific 'December' label an unsupported/invented detail.
+  fact-check: Missing context in Slide 1: The line 'புகாரில் கூறப்பட்ட பேராசிரியர் ரமேஷ் தாராபுரம் கல்லூரிக்கு' is grammatically incomplete and confusing. It omits the verb 'transferred' (மாற்றப்பட்டார்) and the object 'to Tharamburan College' is split awkwardly, making the meaning unclear.
+  fact-check: Missing context in Slide 2: The line 'பேராசிரியர் ரமேஷை மீண்டும் தொண்டாமுத்தூர் கல்லூரியில்' is incomplete. It lacks the verb 'rejoin' (பணியில் சேர்க்கவும்) to explain what the commission recommended.
+  fact-check: Missing context in Slide 3: The line 'ஏன் நடவடிக்கை எடுக்கவில்லை என கல்லூரி கல்வி' is incomplete. It cuts off before the object 'இயக்குனரகம்' (Education Office) and the verb 'asked' (கேட்டு), making the sentence ungrammatical.
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+ok groq/qwen/qwen3.8-27b (3s)
+proofread rejected (2 problems)
+  slide 2 title longer than 18 characters
+  hl1 (the first headline on screen) must name the place 'தொண்டாமுத்தூர்', e.g. 'தொண்டாமுத்தூர்: ...' or 'தொண்டாமுத்தூர்-இல் ...' - viewers share news of their own area
+gemini models: gemini-3.6-flash, gemini-3.5-flash, gemini-3-flash-preview, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash
+groq models: openai/gpt-oss-120b, qwen/qwen3.8-27b, openai/gpt-oss-20b, allam-2-7b
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m
+fail groq/qwen/qwen3.8-27b: groq qwen/qwen3.8-27b 429: {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m6
+ok anthropic/claude-haiku-5-5
+real photo step skipped for 'Sexual harassment complaint against Thon': real photos switched off
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
 image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Valparai forest department steps up moni'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1305","first":"RN-1012"}
-real photo step skipped for 'Isha Gramotsavam finals at Adiyogi compl': real photos switched off
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-image match check unavailable: gemini-3.5-flash: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/g
-images made: 2 for 'Isha Gramotsavam finals at Adiyogi compl'
-bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1305","first":"RN-1013"}
+images made: 2 for 'Sexual harassment complaint against Thon'
+bridge: 200 {"ok":true,"added":1,"auto_queued":1,"emailed":0,"reoffered":0,"batch":"B20261228-1708","first":"RN-1015"}
 earlier stories still waiting for images: []
 instagram check: 50 recent posts read from the page
 pick round: only the picked links are written (research_free/pick.py)
-manual link added: https://www.dailythanthi.com/news/tamilnadu/celebrate-not-just-the-victory-but-the-game-itself-sadhgurus-address-at-isha-gramotsavam
-manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/pap-farmers-say-goodbye-to-northeast-monsoon/4414716
-manual link added: https://www.dinamani.com/all-editions/edition-coimbatore/coimbatore/2026/Dec/27/சுற்றுலாப்-பயணிகள்-வருகை-அதிகரிப்பால்-மனித-விலங்கு-மோதலைத்-தடுக்க-வால்பாறையில்-கண்காணிப்பு-தீவிரம்
+manual link added: https://www.dinamani.com/tamilnadu/2026/Dec/28/swathi-murder-case-3-day-police-custody-for-arrested-sanjay
+manual link added: https://www.dinamalar.com/news/tamil-nadu-district-news-coimbatore/notice-to-officers-on-sexual-harassment-charges/4415409
+manual link added: https://www.polimernews.com/districtnews/will-you-kill-me-swathis-last-message-12955742
 candidate filter: collected=3
 to write: 3 Coimbatore district candidates (max 3 stories)
 round: top 3 of 3 candidates
 candidates waiting: 3 Coimbatore; time left 79 min
-try (N) manual=True: https://www.dinamani.com/all-editions/edition-coimbatore/coi
+try (N) manual=True: https://www.polimernews.com/districtnews/will-you-kill-me-sw
 try (N) manual=True: https://www.dinamalar.com/news/tamil-nadu-district-news-coim
-try (N) manual=True: https://www.dailythanthi.com/news/tamilnadu/celebrate-not-ju
+try (N) manual=True: https://www.dinamani.com/tamilnadu/2026/Dec/28/swathi-murder
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 2})
 posting job started at once
+NOT filed (N) என்னை கொலை செய்வாயோ? - சுவாதியின் கடைசி மெசேஜ்.!: duplicate after write
 auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 4})
-auto images: 1 of 1 stories ({'black-forest-labs/flux-1-schnell': 6})
-candidate loop ended: left 0, tried={'N': 3}, done={'N': 3}, time left 78 min
-filed: 3 Coimbatore district stories (target 3), reels only
+candidate loop ended: left 0, tried={'N': 3}, done={'N': 2}, time left 76 min
+filed: 2 Coimbatore district stories (target 3), reels only
 queue: 0 news waiting to be written
 All News sheet: {"ok":true,"added":3,"updated":0} 
-stories: 3
+stories: 2
