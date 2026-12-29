@@ -82,6 +82,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `e09b99c` | Reel: labels only for real money, time and head counts; the second headline line is never cut |
+| 2026-12-29 | `03cf36a` | powercut: notices written |
 | 2026-12-29 | `3198b27` | Crime news: accused, not guilty, before a verdict; acts told as the police's word |
 | 2026-12-29 | `b7c8554` | Power-cut test: no fixed filing day (it failed only because the day got old) |
 | 2026-12-29 | `a718319` | facebook RN-1032 |
@@ -110,6 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `4f9b061` | powercut: notices written |
 | 2026-12-29 | `f727bd7` | powercut: notices written |
 | 2026-12-29 | `068aa5f` | Wrong-news check: ignore hidden characters inside words, and 'treatment' names no hospital |
-| 2026-12-29 | `927acfe` | Facebook: 8 top news a day instead of 5 (owner 29 Dec, one week, then look again) |
-| 2026-12-29 | `b3b7a03` | Wrong news: the paper's headline decides school / college, and a reel says the plain date instead of today / yesterday |
 <!-- recent-changes:end -->
