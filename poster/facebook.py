@@ -32,7 +32,7 @@ WAIT_READY_S = int(os.environ.get("FB_WAIT_S", "300") or 300)
 FB_TAGS = 3              # Facebook: town + topic + page tag (many hashtags do not help there)
 # owner 11 Nov: from 7 Nov Facebook refused most reels (error 368 "we limit how often you can post") - new pages, 13-17 API reels a day.
 # Facebook now gets only the TOP news (urgent, or a topic the page's insights rank best), few a day, spaced; a 368 pauses the page 24 h.
-TOP_PER_DAY = int(os.environ.get("FB_TOP_PER_DAY", "5") or 5)
+TOP_PER_DAY = int(os.environ.get("FB_TOP_PER_DAY", "8") or 8)      # owner 29 Dec: 8 a day (was 5), one week, then look again
 GAP_MIN = int(os.environ.get("FB_GAP_MIN", "120") or 120)
 MIN_WEIGHT = float(os.environ.get("FB_MIN_WEIGHT", "0.4") or 0.4)
 PAUSE_HOURS = 24
