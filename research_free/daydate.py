@@ -235,7 +235,7 @@ def past_day_wrong(d, art):
     """'' or why: the article speaks only of நேற்று, the draft calls it இன்று (28 Dec, Thondamuthur)"""
     if _power_cut(d):
         return ""
-    src = f"{art.get('title') or ''} {art.get('text') or ''}"
+    src = re.sub("[\u200b-\u200d\u2060\ufeff\u00ad]", "", f"{art.get('title') or ''} {art.get('text') or ''}")      # hidden characters inside words
     if not _says(src, "நேற்று") or re.search(r"இன்ற|today", src, re.I):
         return ""
     sp = d.get("slides_spec") if isinstance(d.get("slides_spec"), dict) else {}

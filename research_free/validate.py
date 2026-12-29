@@ -372,18 +372,19 @@ def ending_missing(script, article):
 
 # owner 29 Dec ("you speak school as college"): Thondamuthur's boys' school (RN-1007) went out as 'அரசு கலை அறிவியல் கல்லூரி'.
 # (name, words that say it, words that look like it but are not)
+ZERO_WIDTH = re.compile("[\u200b-\u200d\u2060\ufeff\u00ad]")      # Hindu Tamil puts these inside its words (Chennai RN-820: a right news was held)
 INSTITUTIONS = (
     ("பள்ளி (school)", r"பள்ளி|ஸ்கூல்|வித்யாலய|வித்யாலாய|\bschool|vidyala", r"பள்ளிவாசல்|பள்ளிப்பாளைய|பள்ளிபாளைய|பள்ளிக்கரணை|பள்ளிகரணை|பள்ளிகொண்டா|பள்ளிப்பட்டு|பள்ளிபட்டு|(?<=[\u0B80-\u0BFF])பள்ளி(?=யில் உள்ள கிராம)|திருச்சிராப்பள்ளி|பொச்சம்பள்ளி"),
     ("கல்லூரி (college)", r"கல்லூரி|காலேஜ்|பாலிடெக்னிக்|\bcollege|polytechnic", r"$^"),
     ("பல்கலைக்கழகம் (university)", r"பல்கலை|யுனிவர்சிட்டி|universit", r"$^"),
-    ("மருத்துவமனை (hospital)", r"மருத்துவமனை|ஆஸ்பத்திரி|ஆஸ்பிட்டல்|மருத்துவக்\s?கல்லூரி|சுகாதார நிலைய|ஜி\.?எச்|\bhospital|\bclinic|கிளினிக்|மருத்துவ மைய|சிகிச்சை", r"$^"),
+    ("மருத்துவமனை (hospital)", r"மருத்துவமனை|ஆஸ்பத்திரி|ஆஸ்பிட்டல்|மருத்துவக்\s?கல்லூரி|சுகாதார நிலைய|ஜி\.?எச்|\bhospital|\bclinic|கிளினிக்|மருத்துவ மைய", r"$^"),
 )
 
 
 def institution_problems(d, article):
     """a school / college / university / hospital the article never mentions"""
     def norm(t):
-        return re.sub(r"\u0BB2\u0BCD\u0BB2\u0BC1\u0BBE", "\u0BB2\u0BCD\u0BB2\u0BC2", str(t or ""))      # old print: கல்லுாரி
+        return re.sub(r"\u0BB2\u0BCD\u0BB2\u0BC1\u0BBE", "\u0BB2\u0BCD\u0BB2\u0BC2", ZERO_WIDTH.sub("", str(t or "")))      # old print: கல்லுாரி
     sp = d.get("slides_spec") if isinstance(d.get("slides_spec"), dict) else {}
     lines = [str(l) for x in (sp.get("slides") or []) if isinstance(x, dict) for l in [x.get("title") or ""] + (x.get("lines") or [])]
     text = norm(" ".join([str(d.get("tamil_headline") or ""), str(d.get("reel_script") or ""), str(sp.get("hl1") or ""), str(sp.get("hl2") or ""),
@@ -400,7 +401,7 @@ def title_institution_problems(d, title):
     """the paper's HEADLINE says school, its text once says college (Dinamalar 27 Dec, Thondamuthur: 'பள்ளியில் பவள விழா' / 'அரசு கலை அறிவியல்
     கல்லூரி') and the draft took the text's word: the draft's headline, screen lines and first sentence must not name another kind than the title"""
     def kinds(t):
-        t = re.sub("\u0BB2\u0BCD\u0BB2\u0BC1\u0BBE", "\u0BB2\u0BCD\u0BB2\u0BC2", str(t or ""))
+        t = re.sub("\u0BB2\u0BCD\u0BB2\u0BC1\u0BBE", "\u0BB2\u0BCD\u0BB2\u0BC2", ZERO_WIDTH.sub("", str(t or "")))
         return {name for name, words, other in INSTITUTIONS[:3] if re.search(words, re.sub(other, " ", t), re.I)}
     sp = d.get("slides_spec") if isinstance(d.get("slides_spec"), dict) else {}
     said = kinds(title)

@@ -69,6 +69,14 @@ class Institution(unittest.TestCase):
         self.assertEqual(validate.title_institution_problems(d, "தொண்டாமுத்தூரில் பவள விழா"), [])
         self.assertEqual(validate.title_institution_problems(self.d("பள்ளி, கல்லூரிகளுக்கு விடுமுறை"), "பள்ளிகளுக்கு விடுமுறை"), [])
 
+    def test_hidden_characters_and_treatment(self):
+        """Chennai RN-820 (Hindu Tamil prints zero-width characters inside words) and RN-909 ('treatment' names no hospital)"""
+        self.assertEqual(validate.institution_problems(self.d("நேவல் மருத்துவமனை சாலை"), "நேவல் மருத்\u200bது\u200bவ\u200bமனை சாலை"), [])
+        self.assertEqual(validate.institution_problems(self.d("காயமடைந்தவர்களுக்கு சிகிச்சை"), "10 பேர் காயம்"), [])
+        self.assertEqual(validate.title_institution_problems(self.d("அரசு கல்லூரியில் விழா"), "அரசு கல்\u200bலூரியில் விழா"), [])
+        d = {"tamil_headline": "", "reel_script": "விழா இன்று நடந்தது.", "caption": "", "slides_spec": {}}
+        self.assertTrue(daydate.past_day_wrong(d, {"title": "", "text": "விழா நேற்\u200bறு நடந்தது.", "published": "2026-12-27"}))
+
     def test_old_print_and_places(self):
         self.assertEqual(validate.institution_problems(self.d("அரசு கல்லூரியில் விழா"), "அரசு கல்லுாரியில் விழா"), [])
         self.assertEqual(validate.institution_problems(self.d("பள்ளிப்பாளையத்தில் விபத்து, பள்ளிவாசல் அருகே"), "விபத்து நடந்தது"), [])
