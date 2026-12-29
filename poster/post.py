@@ -933,6 +933,16 @@ def final_caption(row):
 
 
 # ---------------------------------------------------------------- images
+def library_photo(im):
+    try:
+        sys.path.insert(0, str(ROOT / "research_free"))
+        import photolib
+        return photolib.identify(im)
+    except Exception as e:
+        log("photo library not checked:", str(e)[:120])
+        return None
+
+
 def fetch_images(row, work):
     """Kovai Minnal: ONE picture per reel (the reel makes its scenes from different moves / crops of it)"""
     urls = json.loads(row["images"])[:int((CONFIG.get("free_images") or {}).get("pictures_per_reel", 1))]      # owner 30 Oct: 2 per reel
@@ -946,6 +956,13 @@ def fetch_images(row, work):
         raw = work / f"raw{i}"
         raw.write_bytes(r.content)
         im = Image.open(raw).convert("RGB")
+        known = library_photo(im)
+        if known:      # owner 29 Dec: a real photo from photos/ is already sharp - no AI-picture enhancement over it
+            dst = work / f"{'gentle_' if known.get('small') else ''}img{i}.jpg"      # gentle_: a low resolution photo, the reel zooms less (reel4)
+            im.save(dst, "JPEG", quality=95, subsampling=0)
+            raw.unlink()
+            out.append(dst)
+            continue
         if im.width < 2160:  # upscale small AI images so zooming and cropping stay sharp
             f = 2160 / im.width
             im = im.resize((round(im.width * f), round(im.height * f)), Image.LANCZOS)

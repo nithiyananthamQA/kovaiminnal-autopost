@@ -521,6 +521,15 @@ def plan_shots(n_img, content_end, snaps):
     return shots
 
 
+def gentle(shots, layers):
+    """owner 29 Dec 2026: a low resolution real photo (file name gentle_*) gets about a third of the zoom, so it stays sharp"""
+    for s in shots:
+        if Path(str(layers[s["img"]])).name.startswith("gentle_"):
+            s["z0"], s["z1"] = (round(1 + (s[k] - 1) * .35, 3) for k in ("z0", "z1"))
+            s["px"], s["py"] = (round(s[k] * .35, 1) for k in ("px", "py"))
+    return shots
+
+
 def build_html(spec, shots, sents, caps, hook_end, end_t, total, page):
     logo = f"file://{R.KIT.resolve() / page['logo']}"
     foot = f"file://{(Path(__file__).resolve().parent / 'assets' / page.get('footer', 'footer_coimbatore.png')).as_posix()}"
@@ -766,7 +775,7 @@ def main(spec_path, out_mp4, page_key="coimbatore"):
         for g in phrases(wt):
             caps.append({"a": g[0][1], "b": g[-1][2], "words": g})
     snaps = [w[1] for g in caps for w in g["words"]]
-    shots = plan_shots(len(spec["images"]), end_t, snaps)
+    shots = gentle(plan_shots(len(spec["images"]), end_t, snaps), pic_layers(spec["images"]))
     hook_end = max(2.6, min(6.0, ends[0] + 0.3))      # the hook stays while the one-line story is spoken
     V3.build_audio(work, starts, shots, [dict(s, fact="") for s in sents], total)
     page = work / "reel4.html"
