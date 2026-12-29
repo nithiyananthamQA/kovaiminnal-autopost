@@ -82,34 +82,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-04 | `1a10516` | powercut: notices written |
-| 2026-12-04 | `2f7fb45` | Dinamalar: read the link's own story, never a trending card (owner 4 Dec) |
-| 2026-12-04 | `a4711de` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-04 | `9e469aa` | Power cuts: notices that print different cut days are different cuts (owner 4 Dec) |
-| 2026-12-04 | `5e43e0b` | facebook RN-554 |
-| 2026-12-04 | `3d01a36` | facebook RN-555 |
-| 2026-12-04 | `6f19b3f` | powercut: notices written |
-| 2026-12-04 | `cf3a7b9` | powercut: notices written |
-| 2026-12-04 | `28ed1b1` | pick: written and posted |
-| 2026-12-04 | `9b1bbe5` | pick: picked news saved |
-| 2026-12-04 | `c2dced6` | pick: picked news saved |
-| 2026-12-04 | `5d38d7b` | pick: list sent |
-| 2026-12-04 | `5e04f26` | powercut: notices written |
-| 2026-12-04 | `bfb4752` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-04 | `e315a7b` | powercut: notices written |
-| 2026-12-04 | `6a608c6` | powercut: notices written |
-| 2026-12-04 | `7646d82` | powercut: notices written |
-| 2026-12-04 | `23667f7` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-04 | `08553c2` | goldrate posted |
-| 2026-12-04 | `4cb2b8c` | facebook RN-552 |
-| 2026-12-04 | `faad74c` | facebook RN-551 |
-| 2026-12-04 | `85960a7` | facebook RN-550 |
-| 2026-12-04 | `50403ae` | pick: written and posted |
-| 2026-12-04 | `f2f9e72` | pick: picked news saved |
-| 2026-12-04 | `dcf24a2` | pick: picked news saved |
-| 2026-12-04 | `f42fc8f` | pick: list sent |
-| 2026-12-04 | `8245f75` | powercut: notices written |
-| 2026-12-04 | `a0db65a` | powercut: notices written |
-| 2026-12-04 | `ac27a71` | facebook RN-548 |
-| 2026-12-04 | `60e85ac` | facebook RN-549 |
+| 2026-12-29 | `068aa5f` | Wrong-news check: ignore hidden characters inside words, and 'treatment' names no hospital |
+| 2026-12-29 | `927acfe` | Facebook: 8 top news a day instead of 5 (owner 29 Dec, one week, then look again) |
+| 2026-12-29 | `b3b7a03` | Wrong news: the paper's headline decides school / college, and a reel says the plain date instead of today / yesterday |
+| 2026-12-29 | `58ec875` | powercut: notices written |
+| 2026-12-29 | `0ce1c27` | powercut: notices written |
+| 2026-12-29 | `529bbbf` | goldrate posted |
+| 2026-12-29 | `025ca0d` | facebook RN-1027 |
+| 2026-12-29 | `cb38419` | facebook RN-1026 |
+| 2026-12-29 | `045afe8` | pick: written and posted |
+| 2026-12-29 | `c2854e8` | pick: picked news saved |
+| 2026-12-29 | `04686d7` | pick: picked news saved |
+| 2026-12-29 | `e7b50e7` | pick: list sent |
+| 2026-12-29 | `0370b1d` | powercut: notices written |
+| 2026-12-29 | `b5a7b08` | powercut: notices written |
+| 2026-12-29 | `aa2b939` | facebook RN-1025 |
+| 2026-12-29 | `a535b91` | powercut: notices written |
+| 2026-12-29 | `7b11826` | facebook RN-1021 |
+| 2026-12-29 | `dff0f45` | facebook RN-1024 |
+| 2026-12-29 | `7dc3876` | facebook RN-1022 |
+| 2026-12-29 | `b30d883` | facebook RN-1023 |
+| 2026-12-29 | `3212e35` | facebook RN-1019 |
+| 2026-12-29 | `dffc17d` | powercut: notices written |
+| 2026-12-29 | `1982ea5` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-28 | `8f394fa` | pick: written and posted |
+| 2026-12-28 | `31d7b25` | pick: picked news saved |
+| 2026-12-28 | `0ed212b` | pick: picked news saved |
+| 2026-12-28 | `0ab33a8` | pick: list sent |
+| 2026-12-28 | `2aa8a8b` | pick: written and posted |
+| 2026-12-28 | `9ff19f7` | pick: picked news saved |
+| 2026-12-28 | `8230e62` | pick: picked news saved |
 <!-- recent-changes:end -->
