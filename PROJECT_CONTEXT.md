@@ -82,6 +82,10 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `3198b27` | Crime news: accused, not guilty, before a verdict; acts told as the police's word |
+| 2026-12-29 | `b7c8554` | Power-cut test: no fixed filing day (it failed only because the day got old) |
+| 2026-12-29 | `a718319` | facebook RN-1032 |
+| 2026-12-29 | `b4069ec` | facebook RN-1033 |
 | 2026-12-29 | `b632e08` | Library photo check: Claude answers when every free model is at its limit |
 | 2026-12-29 | `55fe24e` | Photo library: 13 more free photos (trains, vegetables, rain, garbage, classroom) |
 | 2026-12-29 | `0b3ca12` | facebook RN-1031 |
@@ -108,8 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `068aa5f` | Wrong-news check: ignore hidden characters inside words, and 'treatment' names no hospital |
 | 2026-12-29 | `927acfe` | Facebook: 8 top news a day instead of 5 (owner 29 Dec, one week, then look again) |
 | 2026-12-29 | `b3b7a03` | Wrong news: the paper's headline decides school / college, and a reel says the plain date instead of today / yesterday |
-| 2026-12-29 | `58ec875` | powercut: notices written |
-| 2026-12-29 | `0ce1c27` | powercut: notices written |
-| 2026-12-29 | `529bbbf` | goldrate posted |
-| 2026-12-29 | `025ca0d` | facebook RN-1027 |
 <!-- recent-changes:end -->
