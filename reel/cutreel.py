@@ -70,22 +70,113 @@ def areas_of(sents):
     return seen
 
 
+MONTH = {"நவ": 11, "டிச": 12, "ஜன": 1, "பிப்": 2, "மார்": 3, "ஏப்": 4, "மே": 5, "ஜூன்": 6, "ஜூலை": 7, "ஆக": 8, "செப்": 9, "அக்": 10}
+_M = "(" + "|".join(MONTH) + ")"
+
+
+def days_in(text):
+    """{(month, day)} of the dates written in a text"""
+    s = re.sub(r"<[^>]+>", "", str(text or ""))
+    out = {(MONTH[m], int(d)) for m, d in re.findall(r"(?<![" + _T + r"])" + _M + r"[" + _T + r"]*\.?\s*(\d{1,2})(?!\d)", s)}
+    out |= {(MONTH[m], int(d)) for d, m in re.findall(r"(?<!\d)(\d{1,2})\s+" + _M, s)}
+    return out | {(int(m), int(d)) for d, m in re.findall(r"(?<!\d)(\d{1,2})[-./](\d{1,2})[-./]20\d\d", s)}
+
+
+def caption_only(caption, known):
+    """places the caption lists that the reel would not show"""
+    sq = lambda t: re.sub(r"[\s.()]", "", t)
+    have, out = sq(known), []
+    for ln in str(caption or "").split("#")[0].splitlines():
+        ln = re.sub(r"[" + _T + r". ]+துணை\s*மின்\s?நிலைய[" + _T + r"]*", " ", ln)
+        names = PLACE.findall(ln)
+        if ln.count(",") >= 3 and not re.search(r"பணிகள்|பழுது|மரக்கிளை", ln):      # a list line: every name of it
+            for x in re.split(r"[,:;–]|\s-\s|\s+மற்றும்\s+", ln):
+                x = TAIL.sub("", re.sub(r"\([^)]*\)", "", x)).strip(" .📍⚡•")
+                if 3 <= len(sq(x)) and len(x) <= 30 and len(x.split()) <= 4 and not NOT_AREA.search(x) and not re.search(r"\d|பகுதி|செய்தி|கோவை|கோயம்புத்தூர்|சென்னை", x):
+                    names.append(x)
+        out += [n for n in names if sq(n) not in have and n not in ("கோயம்புத்தூர்", "ஊர்", "உள்ளூர்")]
+    return list(dict.fromkeys(out))
+
+
+_EMO = re.compile(r"[\U0001F000-\U0001FAFF\u2190-\u2BFF\uFE0F\u200d•]")
+
+
+def _split(t):
+    """at the commas outside brackets"""
+    out, cur, deep = [], "", 0
+    for c in t:
+        deep += (c == "(") - (c == ")")
+        if c == "," and deep <= 0:
+            out.append(cur)
+            cur = ""
+        else:
+            cur += c
+    return out + [cur]
+
+
+def caption_areas(caption):
+    """every area of the caption's list lines (the caption holds the full notice), in order; None = one item is not surely an area"""
+    out = []
+    for ln in str(caption or "").split("#")[0].splitlines():
+        ln = re.sub(r"\s+", " ", _EMO.sub(" ", re.sub(r"<[^>]+>", "", ln))).strip().rstrip(".")
+        if len(_split(ln)) < 3 or re.search(r"பணிகள்|பழுது|மரக்கிளை|லிஃப்ட்|மொபைல்", ln):
+            continue
+        if CLOCK.search(ln) or not re.search(r"[" + _T + r"]", ln):
+            if len(PLACE.findall(ln)) >= 2:
+                return None      # a list mixed with the time: not read safely
+            continue
+        head = re.match(r"^[^,]*?(?::|\s[-–]\s)\s*(.+)$", ln)      # 'X துணை மின் நிலையம் - a, b' / 'பகுதிகள்: a, b'
+        body = PRE.sub("", head[1] if head else ln)
+        if re.search(r":|\s[-–]\s", body):
+            m = re.match(r"^[^,]*?(?::|\s[-–]\s)\s*(.+)$", body)
+            body = m[1] if m else body
+        if re.search(r":|;|\s[-–]\s", body):
+            return None
+        parts = [q for x in _split(body) for q in re.split(r"\s+மற்றும்\s+(?!சுற்று|அத|அருகி)", x)]
+        parts[-1] = TAIL.sub("", parts[-1])
+        for q in parts:
+            q = re.sub(r"\s+ஒரு\s+பகுதி$", " (ஒரு பகுதி)", q.strip(" .;-–"))
+            if not q:
+                continue
+            if len(q) > 36 or len(q.split()) > 6 or q.count("(") != q.count(")") or len(re.sub(r"[\s.()]", "", q)) < 3 or NOT_AREA.search(q) \
+                    or re.search(r"உட்பட|உள்ளிட்ட|பகுதிகள்|மக்கள்|செய்தி|\||கவனத்|பொறியாளர்|அதிகாரி|தெரிவி|அறிவி|இடம்$|சில$|^மேலும்|வரை$", q):
+                return None
+            if q not in out:
+                out.append(q)
+    return out or None
+
+
+def _near(name, areas):
+    import difflib
+    sq = lambda t: re.sub(r"[\s.()\u0BCD-]|ஒரு பகுதி", "", t)
+    n = sq(name)
+    return any(n in sq(a) or sq(a) in n or difflib.SequenceMatcher(None, n, sq(a)).ratio() >= 0.8 for a in areas)
+
+
 def compose(spec, sents):
     """(short sentences, all areas) or None"""
     if not is_cut(spec) or len(sents) < 3:
         return None
     lists = [i for i, x in enumerate(sents) if items_of(x.get("say"))]
     areas = areas_of(sents)
-    if len(areas) < 4 or 0 in lists:
+    full = caption_areas(spec.get("full_text"))
+    if full and len(full) >= len(areas) and all(_near(a, full) for a in areas):      # the caption's list is the full one: the screen shows that
+        areas = full
+    if len(areas) < 4 or not lists or 0 in lists:
         return None
     for i, x in enumerate(sents):      # a comma list about areas that could not be read: nothing may be lost, the old way
         s = str(x.get("say") or "")
         if i and i not in lists and s.count(",") >= 2 and re.search(r"பகுதிக|ஆகிய இடங்|பாதிக்கப்படும்", s) and not CLOCK.search(s) and not re.search(r"பணிகள்|பழுது|மரக்கிளை", s):
             return None
+    script = " ".join(str(x.get("say") or "") for x in sents)
+    if not spec.get("full_text") or caption_only(spec["full_text"], " ".join(areas) + " " + script):
+        return None      # owner 29 Dec ("data correct"): the caption lists a place this script left out - the count on the screen would be wrong
+    if len(days_in(" ".join(str(h) for h in spec.get("hook") or []) + " . " + str(spec.get("mini")) + " . " + script)) > 1:
+        return None      # headline and voice name different days
     shown = " ".join(areas) + " " + str(sents[0].get("say"))
     for i, x in enumerate(sents):      # EVERY place the script names is on the panel; one missing = the reel is made the old, full way
         s = re.sub(r"(?:[" + _T + r".]+\s+){1,3}(?:\d+/\d+\s*(?:கே\s*வி\s*)?)?துணை\s*மின்\s?நிலைய", " ", str(x.get("say") or ""))
-        if i and any(w not in shown for w in PLACE.findall(s) if w not in ("கோயம்புத்தூர்", "ஊர்")):
+        if i and any(w not in shown and not _near(w, areas) for w in PLACE.findall(s) if w not in ("கோயம்புத்தூர்", "ஊர்")):
             return None
         if i in lists and re.search(r"(?:[A-Za-z]|(?<![" + _T + r"])[" + _T + r"]{1,2})\.$", s.strip()):      # 'எச்.எஸ்.' cut the list in two
             return None
@@ -136,7 +227,7 @@ def heading(spec, sents, areas):
     clock = re.sub(r"<[^>]+>", "", old[1]) if len(old) > 1 else ""
     if not d or len(clock) > 34 or not re.fullmatch(r"\s*(?:காலை|மதியம்|பிற்பகல்|மாலை|இரவு)\s+[\d.:]+\D+\d[\d.:]*(?:\s*மணி)?(?:\s*வரை)?\s*", clock):
         return old, spec.get("mini")
-    when = f"{SHORT[d[1]]} {d[2]} • {clock.strip()}"
+    when = f"{SHORT[d[1]]} {d[2]} • " + re.sub(r"\s+முதல்\s+", " – ", clock.strip())
     if not re.search(r"பல(?:்வேறு)?\s*(?:பகுதி|இடங்)|\d+\s*(?:பகுதி|இடங்|துணை)|மாவட்ட", old[0]):      # it already names its place
         return old, when
     spot = leads(spec, areas)[:2]
@@ -168,7 +259,7 @@ CSS = """
 #cutp .ls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 18px;padding:24px 30px 22px}
 #cutp .it{color:#fff;font:800 38px/1.25 'NST','CT';padding:8px 0 4px 14px;white-space:nowrap;border-left:7px solid #E3151B}
 #cutp .it.w{grid-column:1/3}
-#mini{font-size:40px!important;text-align:center}
+#mini{text-align:center}
 .card,#sum{display:none!important}
 """
 PANEL_JS = """<script>(function(){const old=window.renderAt,P=__PAGES__,N=__N__;
@@ -177,7 +268,8 @@ box.innerHTML=P.map((p,i)=>'<div class="pp"><div class="hd"><span>மின்�
  +p.map(a=>'<div class="it'+(a.length>14?' w':'')+'">'+E(a)+'</div>').join('')+'</div></div>').join('');
 document.body.appendChild(box);const pp=[...box.querySelectorAll('.pp')];let fit=false;
 window.renderAt=function(t){old(t);if(!fit&&document.fonts.status==='loaded'){fit=true;pp.forEach(p=>{p.style.display='block';p.querySelectorAll('.it').forEach(e=>{
- let f=38;while(e.scrollWidth>e.clientWidth&&f>28){f--;e.style.fontSize=f+'px';}});p.style.display='none';});}const a=D.hook_end,b=D.end_t-0.2,on=t>=a&&t<b;box.style.opacity=on?Math.min(1,(t-a)/0.3):0;
+ let f=38;while(e.scrollWidth>e.clientWidth&&f>28){f--;e.style.fontSize=f+'px';}});p.style.display='none';});
+ const m=document.getElementById('mini');if(m){let f=40;m.style.setProperty('font-size',f+'px','important');while(m.scrollWidth>m.clientWidth&&f>26){f--;m.style.setProperty('font-size',f+'px','important');}}}const a=D.hook_end,b=D.end_t-0.2,on=t>=a&&t<b;box.style.opacity=on?Math.min(1,(t-a)/0.3):0;
  if(on){const k=Math.min(P.length-1,Math.floor((t-a)/((b-a)/P.length)));pp.forEach((p,i)=>{p.style.display=i===k?'block':'none';});}};})();</script>"""
 
 

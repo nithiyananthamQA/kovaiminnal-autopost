@@ -1091,7 +1091,7 @@ def reel_spec(row, spec, images):
     hook = [(spec.get("hl1") or "").strip(), (spec.get("hl2") or "").strip()]
     return {"v": 3, "story": row["story_id"], "date": spec["date"], "cat": (spec.get("cat") or "").strip(),
             "location": (spec.get("loc") or DEFAULT_LOC)[:60], "voice": "male", "hook": hook,
-            "mini": (row.get("headline_ta") or "").strip(), "source": source_credit(row)[0], "source_full": source_credit(row)[1],
+            "mini": (row.get("headline_ta") or "").strip(), "full_text": (row.get("caption") or "").strip(), "source": source_credit(row)[0], "source_full": source_credit(row)[1],
             "images": [str(p) for p in images], "sentences": sents, "outro": {"say": last},
             "scenes": [{"caption": x["caption"]} for x in sents] + [{"caption": last}]}
 

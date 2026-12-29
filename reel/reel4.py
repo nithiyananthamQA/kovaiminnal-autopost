@@ -702,7 +702,7 @@ def main(spec_path, out_mp4, page_key="coimbatore"):
     work = Path(out_mp4).with_suffix("")
     work = work.parent / (work.name + "_work"); work.mkdir(parents=True, exist_ok=True)
     sents, outro = spec["sentences"], spec["outro"]
-    if cut_short_on():      # owner 29 Dec: a power cut of about 45 s, every area on the screen (reel/cutreel.py); not read safely = the full reel
+    if cut_short_on() and page_key in ("coimbatore", "chennai"):      # owner 29 Dec: a power cut of about 45 s, every area on the screen (reel/cutreel.py); not read safely = the full reel
         try:
             import cutreel
             got = cutreel.compose(spec, sents)

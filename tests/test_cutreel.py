@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "reel"))
 import cutreel as C      # noqa: E402
-SPEC = {"cat": "மின் தடை", "mini": "கோவையில் நாளை மின்தடை", "hook": ["", ""]}
+SPEC = {"cat": "மின் தடை", "mini": "கோவையில் நாளை மின்தடை", "hook": ["", ""], "full_text": "📍 ஒன்னிபாளையம், காட்டம்பட்டி, புத்தூர், வடவள்ளி"}
 FIRST = "இருகூர் பகுதியில் நாளை, டிசம்பர் 30ஆம் தேதி, காலை 10 மணி முதல் பிற்பகல் 3 மணி வரை மின்தடை."
 TWELVE = "குப்பேபாளையம் துணை மின் நிலையத்தின் கீழ் வரும் ஒன்னிபாளையம், காட்டம்பட்டி, புத்தூர், வடவள்ளி, சூலூர், பாரதி நகர், நேரு நகர், சிட்ரா, அரசூர், மோகனூர், இடிகரை மற்றும் நவக்கரை ஆகிய பகுதிகளில் மின்தடை இருக்கும்."
 
@@ -37,6 +37,20 @@ class CutReel(unittest.TestCase):
     def test_other_news_and_cancelled_cuts(self):
         self.assertIsNone(go(FIRST, TWELVE, "நன்றி.", spec={"cat": "மழை", "mini": "கோவையில் மழை"}))
         self.assertIsNone(go(FIRST, TWELVE, "நன்றி.", spec={"cat": "மின் தடை", "mini": "நாளைய மின்தடை ரத்து"}))
+
+    def test_the_screen_shows_the_full_list_of_the_caption(self):
+        full = "📍 பகுதிகள்: ஒன்னிபாளையம், காட்டம்பட்டி, புத்தூர், வடவள்ளி, சூலூர், பாரதி நகர், நேரு நகர், சிட்ரா, அரசூர், மோகனூர், இடிகரை, நவக்கரை, நவாவூர்"
+        sents, areas = go(FIRST, TWELVE, "நன்றி.", spec=dict(SPEC, full_text=full))
+        self.assertEqual((len(areas), areas[-1]), (13, "நவாவூர்"))
+        self.assertIn("13 பகுதிகளில்", " ".join(s["say"] for s in sents))
+
+    def test_caption_and_script_that_do_not_agree(self):
+        for extra in ("நவாவூர்", "ஹோப்ஸ்"):
+            self.assertIsNone(go(FIRST, TWELVE, "நன்றி.", spec=dict(SPEC, full_text=f"📍 ஒன்னிபாளையம், காட்டம்பட்டி, {extra}, வடவள்ளி")))
+        self.assertIsNone(go(FIRST, TWELVE, "நன்றி.", spec=dict(SPEC, full_text="")))
+
+    def test_two_different_days(self):
+        self.assertIsNone(go(FIRST, TWELVE, "நன்றி.", spec=dict(SPEC, hook=["டிச.31 மின்தடை", ""])))
 
     def test_cover(self):
         s = [{"say": "இருகூர், சூலூர் உள்ளிட்ட பகுதிகளில் நாளை, டிசம்பர் 23ஆம் தேதி, மின்தடை."}]

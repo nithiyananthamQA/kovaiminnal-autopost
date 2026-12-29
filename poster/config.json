@@ -76,6 +76,8 @@
   "reel_punch": false,
   "reel_max_seconds": 88,
   "power_cut": {
+    "short_reel": true,
+    "short_reel_note": "owner 29 Dec: about 45 s - short voice, every area of the caption's list on a paged screen panel (reel/cutreel.py); when the list cannot be read safely the full reel is made as before",
     "note": "owner 30 Oct: a power-cut reel reads EVERY area, so it may run to max_seconds (88 = 2 s under verify.py's 90 s check) with up to script_max_words; all other reels keep reel_max_seconds / reach.script_max_words. {} = normal limits",
     "max_seconds": 88,
     "script_max_words": 160
