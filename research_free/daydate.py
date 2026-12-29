@@ -157,4 +157,90 @@ def add_dates(d, today=None, art=None):
                 if x.get("title"):
                     x["title"] = screen(str(x["title"]), today, 18)
                 x["lines"] = [screen(str(l), today, 60) for l in (x.get("lines") or [])]
+    if not _power_cut(d):
+        plain_days(d, today, art)
     return d
+
+
+# owner 29 Dec ("you post yesterday's news as today"): a news written in the evening posts the next morning, so 'இன்று (டிசம்பர் 16)' was
+# read out on the 17th (Kovai 17, 19 and 28 Dec, Chennai 17 Dec). The voice, caption and screen now say the plain date, right on any day.
+# The headline keeps its word: poster/freshness.stale_reason holds a headline with இன்று when its day is over.
+PAST = re.compile(r"(?<![\u0B80-\u0BFF])(இன்று|நேற்று)(?!\s*முன்\s*தின)(?![\u0B80-\u0BFF])")
+_DATE_NEXT = re.compile(r"\s*(?:,\s*)?(?:\(\s*((?:" + _MONTH_WORDS + r")\s*\d{1,2})\s*\)|(?=(?:" + _MONTH_WORDS + r")\s*\d{1,2}))")
+_TIME_NEXT = re.compile(r"\s*(?:அதிகாலை|காலை|மதிய|பிற்பகல்|முற்பகல்|மாலை|இரவு|நள்ளிரவு|முதல்|வரை|அன்று|\d)")
+
+
+def _power_cut(d):
+    """a power cut posts at once and its day word is checked by its own rules"""
+    return bool(re.search(r"மின்\s?(?:தடை|நிறுத்த|வெட்டு)", str(d.get("tamil_headline") or "")))
+
+
+def _says(text, word):
+    return any(m.group(1) == word for m in PAST.finditer(str(text or "")))
+
+
+def day_of(word, today, art=None):
+    """the date இன்று / நேற்று means: from the day the paper printed it when the article uses the word itself, else from the day of writing"""
+    import os
+    import sys
+    base = today
+    if art and _says(f"{art.get('title') or ''} {art.get('text') or ''}", word):
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "poster"))
+        import freshness
+        base = freshness.pub_date(art.get("published")) or today
+    return base - datetime.timedelta(days=word == "நேற்று")
+
+
+def plain(text, today, art=None, limit=None):
+    """'இன்று (டிசம்பர் 16) நடந்தது' -> 'டிசம்பர் 16 அன்று நடந்தது'"""
+    text, out, pos = str(text), [], 0
+    for m in PAST.finditer(text):
+        if m.start() < pos:
+            continue
+        out.append(text[pos:m.start()])
+        nx = _DATE_NEXT.match(text, m.end())
+        if nx and not nx.group(1):      # 'இன்று டிசம்பர் 27ஆம் தேதி': the date itself follows
+            pos = nx.end()
+            continue
+        end = nx.end() if nx else m.end()
+        day = day_of(m.group(1), today, art)
+        date = nx.group(1) if nx else (f"{SHORT[day.month - 1]}{day.day}" if limit else f"{MONTHS[day.month - 1]} {day.day}")
+        out.append(date + ("" if limit or _TIME_NEXT.match(text, end) else " அன்று"))
+        pos = end
+    out.append(text[pos:])
+    new = "".join(out)
+    if limit and len(new) > limit >= len(text):      # no room for the date: the line without a day word is still right
+        new = re.sub(r"\s{2,}", " ", PAST.sub("", text)).strip()
+    return new
+
+
+def plain_days(d, today, art=None):
+    for k in ("reel_script", "caption"):
+        if d.get(k):
+            d[k] = plain(d[k], today, art)
+    sp = d.get("slides_spec")
+    if isinstance(sp, dict):
+        for k, n in (("hl1", 40), ("hl2", 28)):
+            if sp.get(k):
+                sp[k] = plain(sp[k], today, art, n)
+        for x in sp.get("slides") or []:
+            if isinstance(x, dict):
+                if x.get("title"):
+                    x["title"] = plain(x["title"], today, art, 18)
+                x["lines"] = [plain(l, today, art, 60) for l in (x.get("lines") or [])]
+    return d
+
+
+def past_day_wrong(d, art):
+    """'' or why: the article speaks only of நேற்று, the draft calls it இன்று (28 Dec, Thondamuthur)"""
+    if _power_cut(d):
+        return ""
+    src = f"{art.get('title') or ''} {art.get('text') or ''}"
+    if not _says(src, "நேற்று") or re.search(r"இன்ற|today", src, re.I):
+        return ""
+    sp = d.get("slides_spec") if isinstance(d.get("slides_spec"), dict) else {}
+    lines = [str(l) for x in (sp.get("slides") or []) if isinstance(x, dict) for l in (x.get("lines") or [])]
+    if not _says(" ".join([str(d.get("tamil_headline") or ""), str(d.get("reel_script") or ""), str(d.get("caption") or ""), str(sp.get("hl1") or ""), str(sp.get("hl2") or "")] + lines), "இன்று"):
+        return ""
+    day = day_of("நேற்று", datetime.datetime.now(IST).date(), art)
+    return f"the article says நேற்று ({MONTHS[day.month - 1]} {day.day}), the draft says இன்று - write {MONTHS[day.month - 1]} {day.day}, never இன்று"

@@ -52,6 +52,8 @@ def article(url):
         text = max(text, long_lines(h), key=len)
     if not own.get("text") and text and not shares_title(title, text):
         text = ""      # 4 Dec: a text that names nothing of the headline is another story of the page - no text (the writer refuses), never a wrong news
+    # 29 Dec: Dinamalar's "read also" card ({'title': 'இதையும் படிங்க', ... 'newstitle': another story}) stood in the middle of the text
+    text = "\n".join(l for l in text.split("\n") if not re.match(r"\s*\{'title':.*'newstitle':", l))
     return {"url": url, "title": title, "published": pub, "text": text.strip()}
 
 

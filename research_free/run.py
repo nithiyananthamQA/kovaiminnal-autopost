@@ -4,11 +4,18 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import llm, sources
-from validate import autofix, validate
+from validate import autofix, title_institution_problems, validate
 
 
 def day_problems(d, art):
     """owner 19 Nov: a draft written today from yesterday's paper must not copy its நாளை when that day is today"""
+    try:
+        import daydate
+        past = daydate.past_day_wrong(d, art)      # owner 29 Dec: yesterday's news told as today's
+        if past:
+            return ["day word wrong: " + past]
+    except Exception as e:
+        print("past day not checked:", str(e)[:100])
     try:
         sys.path.insert(0, str(HERE.parent / "poster"))
         import freshness
@@ -87,7 +94,7 @@ def write(art, today):
             errors = [str(e)]
             print(f"attempt {attempt} {model}: {e}")
             continue
-        errors = validate(d, art["text"] + " " + art["title"]) + day_problems(d, art)
+        errors = validate(d, art["text"] + " " + art["title"]) + title_institution_problems(d, art["title"]) + day_problems(d, art)
         if not errors:
             errors = factcheck(d, art)
         print(f"attempt {attempt} {model}: {len(errors)} problems", *errors, sep="\n  ")
@@ -104,7 +111,7 @@ def write(art, today):
             except Exception as e:
                 print("claude rewrite failed:", str(e)[:150])
                 break
-            errs = validate(d, art["text"] + " " + art["title"]) + day_problems(d, art)
+            errs = validate(d, art["text"] + " " + art["title"]) + title_institution_problems(d, art["title"]) + day_problems(d, art)
             if not errs:
                 errs = factcheck(d, art)
             print(f"claude rewrite {k + 1} {model}: {len(errs)} problems", *errs, sep="\n  ")
