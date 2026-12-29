@@ -660,7 +660,19 @@ def max_seconds(spec=None):
         import freshness
         if freshness.is_power_cut(spec.get("cat"), spec.get("mini"), *(spec.get("hook") or [])):
             limit = float((cfg.get("power_cut") or {}).get("max_seconds") or limit)
+    if (spec or {}).get("_cut_areas"):      # owner 29 Dec: the short power-cut reel (reel/cutreel.py)
+        limit = min(limit, 45.0)
     return limit
+
+
+def cut_short_on():
+    if os.environ.get("REEL_CUT_SHORT"):
+        return os.environ["REEL_CUT_SHORT"] == "1"
+    try:
+        cfg = json.loads((Path(__file__).resolve().parent.parent / "poster" / "config.json").read_text(encoding="utf-8"))
+        return (cfg.get("power_cut") or {}).get("short_reel") is True
+    except Exception:
+        return False
 
 
 def fit_max(work, n, lead, gap, limit=None):
@@ -690,6 +702,15 @@ def main(spec_path, out_mp4, page_key="coimbatore"):
     work = Path(out_mp4).with_suffix("")
     work = work.parent / (work.name + "_work"); work.mkdir(parents=True, exist_ok=True)
     sents, outro = spec["sentences"], spec["outro"]
+    if cut_short_on():      # owner 29 Dec: a power cut of about 45 s, every area on the screen (reel/cutreel.py); not read safely = the full reel
+        try:
+            import cutreel
+            got = cutreel.compose(spec, sents)
+            if got:
+                sents, spec["_cut_areas"] = got
+                print(f"power cut: short voice, {len(got[1])} areas on the screen panel")
+        except Exception as e:
+            print("short power-cut reel skipped (full reel):", str(e)[:120])
     sents = [dict(x, say=everyday(fix_dates(x["say"])), caption=everyday(fix_dates(x.get("caption", x["say"])))) for x in sents]
     # owner 27 Oct: the on-screen cards use the same everyday words as the voice (headline, number line, fact cards, summary)
     spec["hook"] = [everyday(h) for h in (spec.get("hook") or ["", ""])]
@@ -780,7 +801,12 @@ def main(spec_path, out_mp4, page_key="coimbatore"):
     hook_end = max(2.6, min(6.0, ends[0] + 0.3))      # the hook stays while the one-line story is spoken
     V3.build_audio(work, starts, shots, [dict(s, fact="") for s in sents], total)
     page = work / "reel4.html"
-    page.write_text(build_html(spec, shots, sents, caps, hook_end, end_t, total, R.PAGE))
+    if spec.get("_cut_areas"):
+        spec["hook"], spec["mini"] = cutreel.heading(spec, sents, spec["_cut_areas"])
+    html_page = build_html(spec, shots, sents, caps, hook_end, end_t, total, R.PAGE)
+    if spec.get("_cut_areas"):
+        html_page = cutreel.panel(html_page, spec["_cut_areas"])
+    page.write_text(html_page)
     nframes = int(math.ceil(total * FPS))
     enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
                             "-i", str(work / "mix.wav"), "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
