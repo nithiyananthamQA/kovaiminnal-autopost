@@ -82,6 +82,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `4f16ca2` | Short power-cut reel on: the caption's full area list on the screen, about 45 s; full reel when the list is not read safely |
+| 2026-12-29 | `8c11d2b` | Power-cut reel of about 45 s: short voice, every area on a paged screen panel (off until config power_cut.short_reel) |
 | 2026-12-29 | `e09b99c` | Reel: labels only for real money, time and head counts; the second headline line is never cut |
 | 2026-12-29 | `03cf36a` | powercut: notices written |
 | 2026-12-29 | `3198b27` | Crime news: accused, not guilty, before a verdict; acts told as the police's word |
@@ -110,6 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `db14609` | pick: list sent |
 | 2026-12-29 | `74f666a` | powercut: notices written |
 | 2026-12-29 | `4f9b061` | powercut: notices written |
-| 2026-12-29 | `f727bd7` | powercut: notices written |
-| 2026-12-29 | `068aa5f` | Wrong-news check: ignore hidden characters inside words, and 'treatment' names no hospital |
 <!-- recent-changes:end -->
