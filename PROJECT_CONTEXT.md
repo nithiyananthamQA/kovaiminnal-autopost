@@ -82,6 +82,19 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `b632e08` | Library photo check: Claude answers when every free model is at its limit |
+| 2026-12-29 | `55fe24e` | Photo library: 13 more free photos (trains, vegetables, rain, garbage, classroom) |
+| 2026-12-29 | `0b3ca12` | facebook RN-1031 |
+| 2026-12-29 | `b312e2f` | pick: written and posted |
+| 2026-12-29 | `4503eec` | pick: picked news saved |
+| 2026-12-29 | `9998ea3` | pick: picked news saved |
+| 2026-12-29 | `3cd6beb` | pick: list sent |
+| 2026-12-29 | `a53c618` | powercut: notices written |
+| 2026-12-29 | `96f0aac` | powercut: notices written |
+| 2026-12-29 | `084b9c9` | facebook RN-1028 |
+| 2026-12-29 | `20e709f` | facebook RN-1030 |
+| 2026-12-29 | `95c6547` | facebook RN-1029 |
+| 2026-12-29 | `7b0d769` | powercut: notices written |
 | 2026-12-29 | `0ea0e6f` | Photo library: subjects moved clear of the headline, two unsuitable photos left out |
 | 2026-12-29 | `58825b2` | Real photos from our own library where they fit the news exactly, AI pictures otherwise |
 | 2026-12-29 | `234fa1e` | powercut: notices written |
@@ -99,17 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `0ce1c27` | powercut: notices written |
 | 2026-12-29 | `529bbbf` | goldrate posted |
 | 2026-12-29 | `025ca0d` | facebook RN-1027 |
-| 2026-12-29 | `cb38419` | facebook RN-1026 |
-| 2026-12-29 | `045afe8` | pick: written and posted |
-| 2026-12-29 | `c2854e8` | pick: picked news saved |
-| 2026-12-29 | `04686d7` | pick: picked news saved |
-| 2026-12-29 | `e7b50e7` | pick: list sent |
-| 2026-12-29 | `0370b1d` | powercut: notices written |
-| 2026-12-29 | `b5a7b08` | powercut: notices written |
-| 2026-12-29 | `aa2b939` | facebook RN-1025 |
-| 2026-12-29 | `a535b91` | powercut: notices written |
-| 2026-12-29 | `7b11826` | facebook RN-1021 |
-| 2026-12-29 | `dff0f45` | facebook RN-1024 |
-| 2026-12-29 | `7dc3876` | facebook RN-1022 |
-| 2026-12-29 | `b30d883` | facebook RN-1023 |
 <!-- recent-changes:end -->
