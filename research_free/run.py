@@ -122,6 +122,11 @@ def write(art, today):
     if best is None:
         raise RuntimeError("no usable answer from the models")
     d, model, errs, att = proofread(best, art)
+    try:      # owner 29 Dec: not 'குற்றவாளி' before a verdict; what an arrested person did is told as the police's word
+        import accused
+        d = accused.fix(d, f"{art.get('title') or ''} {art.get('text') or ''}")
+    except Exception as e:
+        print("accused wording not checked:", str(e)[:120])
     import daydate      # owner 22 Nov: never நாளை alone - the date goes with it (people watch the reel later)
     return daydate.add_dates(d, art=art), model, errs, att
 
