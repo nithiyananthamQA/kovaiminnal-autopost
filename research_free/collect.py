@@ -112,6 +112,17 @@ def _photo_library_on():
         return False
 
 
+def _photo_ask(system, user):
+    """the last check of a library photo: free models first, Claude (one very short call) only when none answers, as for image_scenes.
+    29 Dec, first live round: every free model was at its limit after the writing, so a fitting photo was not used (RN-1031)"""
+    try:
+        return llm.ask_json(system, user)[0]
+    except Exception:
+        if not llm.claude_available():
+            raise
+        return llm.ask_claude(system, user, max_tokens=300)[0]
+
+
 def image_scenes(art, d):
     """ONE detailed image prompt (the main scene of this news) built from the article itself (not a generic scene); returns a 1-item list.
     owner 29 Oct: a scene that is too short or does not name the main things of the headline is sent back once."""
@@ -668,7 +679,7 @@ def make_images(group, log=None):
         sid = st.get("english_headline", "")[:40]
         if _photo_library_on():      # owner 29 Dec: our own real photo when it fits this news exactly; any doubt = the AI pictures below
             import photolib
-            pic = photolib.for_story(st, PAGE_NAME, lambda s, u: llm.ask_json(s, u)[0], log=lambda m: (print(m, flush=True), log is not None and log.append(m)))
+            pic = photolib.for_story(st, PAGE_NAME, _photo_ask, log=lambda m: (print(m, flush=True), log is not None and log.append(m)))
             if pic:
                 try:
                     st["images"] = [_upload_image(pic)]
