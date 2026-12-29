@@ -82,6 +82,16 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-29 | `0ea0e6f` | Photo library: subjects moved clear of the headline, two unsuitable photos left out |
+| 2026-12-29 | `58825b2` | Real photos from our own library where they fit the news exactly, AI pictures otherwise |
+| 2026-12-29 | `234fa1e` | powercut: notices written |
+| 2026-12-29 | `3232aff` | pick: written and posted |
+| 2026-12-29 | `0f097fd` | pick: picked news saved |
+| 2026-12-29 | `ae74fce` | pick: picked news saved |
+| 2026-12-29 | `db14609` | pick: list sent |
+| 2026-12-29 | `74f666a` | powercut: notices written |
+| 2026-12-29 | `4f9b061` | powercut: notices written |
+| 2026-12-29 | `f727bd7` | powercut: notices written |
 | 2026-12-29 | `068aa5f` | Wrong-news check: ignore hidden characters inside words, and 'treatment' names no hospital |
 | 2026-12-29 | `927acfe` | Facebook: 8 top news a day instead of 5 (owner 29 Dec, one week, then look again) |
 | 2026-12-29 | `b3b7a03` | Wrong news: the paper's headline decides school / college, and a reel says the plain date instead of today / yesterday |
@@ -102,14 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `dff0f45` | facebook RN-1024 |
 | 2026-12-29 | `7dc3876` | facebook RN-1022 |
 | 2026-12-29 | `b30d883` | facebook RN-1023 |
-| 2026-12-29 | `3212e35` | facebook RN-1019 |
-| 2026-12-29 | `dffc17d` | powercut: notices written |
-| 2026-12-29 | `1982ea5` | comments: normal comments recorded (not e-mailed) |
-| 2026-12-28 | `8f394fa` | pick: written and posted |
-| 2026-12-28 | `31d7b25` | pick: picked news saved |
-| 2026-12-28 | `0ed212b` | pick: picked news saved |
-| 2026-12-28 | `0ab33a8` | pick: list sent |
-| 2026-12-28 | `2aa8a8b` | pick: written and posted |
-| 2026-12-28 | `9ff19f7` | pick: picked news saved |
-| 2026-12-28 | `8230e62` | pick: picked news saved |
 <!-- recent-changes:end -->
