@@ -443,7 +443,9 @@ window.fitAll=function(){_fit();
     const lines=()=>Math.round(h1.offsetHeight/parseFloat(getComputedStyle(h1).lineHeight));
     while((lines()>2||h1.scrollWidth>h1.clientWidth+1)&&fs>56&&n++<60){fs-=2;h1.style.fontSize=fs+'px';}
     if(lines()>2)Object.assign(h1.style,{display:'-webkit-box',webkitLineClamp:'2',webkitBoxOrient:'vertical',overflow:'hidden'});}
-  re(document.querySelector('#hook .h2'),120,48);      // the yellow fact: one line, 76 px down to 48 px (ellipsis only past that)
+  const h2=document.querySelector('#hook .h2');      // the yellow fact: one line, 76 px down to 48 px; longer = two lines, never cut with '...' (owner 29 Dec)
+  if(h2){h2.style.whiteSpace='';h2.style.lineHeight='';re(h2,120,48);
+    if(h2.scrollWidth>h2.clientWidth+1){h2.style.whiteSpace='normal';h2.style.lineHeight='1.2';h2.style.fontSize='58px';}}
   const mi=document.getElementById('mini'); if(mi)mi.style.fontSize='';      // one line at 44 px, ellipsis (no shrinking)
   document.querySelectorAll('.ph').forEach(e=>{e.style.paddingLeft=e.style.paddingRight='42px';re(e,180,44);e.style.paddingLeft=e.style.paddingRight='';});
   document.querySelectorAll('.card .vl').forEach(e=>re(e,170,30));
