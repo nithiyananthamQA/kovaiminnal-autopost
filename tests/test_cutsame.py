@@ -94,6 +94,19 @@ class AtTheFinder(unittest.TestCase):
         self.assertTrue(powercut.same_cut(dict(b, areas=[]), a))      # areas not read: the headline decides as before
 
 
+class NotHeld(unittest.TestCase):
+    """RN-869: a cut that lists its areas is not held because its location is the whole district"""
+    def hold(self, **k):
+        with mock.patch.object(post, "_town_in_story", lambda r: False):
+            return post.news_hold(dict(row(22, WEST), location="Some district", verification="clean", **k))
+
+    def test_location(self):
+        self.assertFalse(self.hold())
+        self.assertIn("only the district", self.hold(caption="நாளை பராமரிப்பு பணி", reel_script="மின்தடை இருக்கும்"))      # no area named
+        self.assertIn("only the district", self.hold(headline_ta="சாலை பணிகள் தொடக்கம்"))      # other news: as before
+        self.assertIn("fact-check", self.hold() or post.news_hold(dict(row(22, WEST), location="Some district", verification="NOT CLEAN problems: fact-check: the time is wrong")))
+
+
 class Reader(unittest.TestCase):
     def test_areas(self):
         got = cutsame.areas(TOP.format(d=19, a=EAST))

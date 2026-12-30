@@ -2615,6 +2615,17 @@ def _town_in_story(row):
     except Exception:
         return False
 
+
+def _cut_with_areas(row):
+    """owner 30 Dec (RN-869, the 22 Dec cut held until its day came): a power cut over many places has the district as its location - the
+    areas it lists are its place. A cut that names no area is still held."""
+    import cutsame
+    try:
+        return cutsame.is_cut(row.get("headline_ta")) and len(cutsame.areas(f"{row.get('caption') or ''}\n{row.get('reel_script') or ''}")) >= 2
+    except Exception:
+        return False
+
+
 def news_hold(row):
     """owner 2 Nov (RN-272): a story with any fact-check problem, or whose location is unknown or only a district, is held"""
     v_ = str(row.get("verification") or "")
@@ -2634,7 +2645,7 @@ def news_hold(row):
         if facts_:
             return "held: fact-check problems - " + "; ".join(facts_)[:200]
     loc_ = str(row.get("location") or "").strip()
-    if re.fullmatch(r"[^,]*\b(district|மாவட்டம்)\.?", loc_, re.I) and not _town_in_story(row):      # a district alone is not a place
+    if re.fullmatch(r"[^,]*\b(district|மாவட்டம்)\.?", loc_, re.I) and not _town_in_story(row) and not _cut_with_areas(row):      # a district alone is not a place
         return "held: location is only the district - the town from the article is missing"
     txt_ = " ".join([str(row.get("caption") or ""), str(row.get("reel_script") or "")])
     if loc_.lower() in ("unknown", "தெரியவில்லை") or re.search(r"இடம்\W*தெரியவில்லை|Location unknown", txt_, re.I):
