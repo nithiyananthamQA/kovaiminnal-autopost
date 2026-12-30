@@ -82,34 +82,34 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
-| 2026-12-29 | `4f16ca2` | Short power-cut reel on: the caption's full area list on the screen, about 45 s; full reel when the list is not read safely |
-| 2026-12-29 | `8c11d2b` | Power-cut reel of about 45 s: short voice, every area on a paged screen panel (off until config power_cut.short_reel) |
-| 2026-12-29 | `e09b99c` | Reel: labels only for real money, time and head counts; the second headline line is never cut |
-| 2026-12-29 | `03cf36a` | powercut: notices written |
-| 2026-12-29 | `3198b27` | Crime news: accused, not guilty, before a verdict; acts told as the police's word |
-| 2026-12-29 | `b7c8554` | Power-cut test: no fixed filing day (it failed only because the day got old) |
-| 2026-12-29 | `a718319` | facebook RN-1032 |
-| 2026-12-29 | `b4069ec` | facebook RN-1033 |
-| 2026-12-29 | `b632e08` | Library photo check: Claude answers when every free model is at its limit |
-| 2026-12-29 | `55fe24e` | Photo library: 13 more free photos (trains, vegetables, rain, garbage, classroom) |
-| 2026-12-29 | `0b3ca12` | facebook RN-1031 |
-| 2026-12-29 | `b312e2f` | pick: written and posted |
-| 2026-12-29 | `4503eec` | pick: picked news saved |
-| 2026-12-29 | `9998ea3` | pick: picked news saved |
-| 2026-12-29 | `3cd6beb` | pick: list sent |
-| 2026-12-29 | `a53c618` | powercut: notices written |
-| 2026-12-29 | `96f0aac` | powercut: notices written |
-| 2026-12-29 | `084b9c9` | facebook RN-1028 |
-| 2026-12-29 | `20e709f` | facebook RN-1030 |
-| 2026-12-29 | `95c6547` | facebook RN-1029 |
-| 2026-12-29 | `7b0d769` | powercut: notices written |
-| 2026-12-29 | `0ea0e6f` | Photo library: subjects moved clear of the headline, two unsuitable photos left out |
-| 2026-12-29 | `58825b2` | Real photos from our own library where they fit the news exactly, AI pictures otherwise |
-| 2026-12-29 | `234fa1e` | powercut: notices written |
-| 2026-12-29 | `3232aff` | pick: written and posted |
-| 2026-12-29 | `0f097fd` | pick: picked news saved |
-| 2026-12-29 | `ae74fce` | pick: picked news saved |
-| 2026-12-29 | `db14609` | pick: list sent |
-| 2026-12-29 | `74f666a` | powercut: notices written |
-| 2026-12-29 | `4f9b061` | powercut: notices written |
+| 2026-12-30 | `5b775ce` | Power-cut finder: this city's own search words, Daily Thanthi and Maalaimalar added, News18 left out (GitHub is refused), unopened pages named in the log |
+| 2026-12-30 | `d50ff7a` | powercut: notices written |
+| 2026-12-30 | `314d85f` | goldrate posted |
+| 2026-12-30 | `437d6d3` | facebook RN-1044 |
+| 2026-12-30 | `cb2cb91` | pick: written and posted |
+| 2026-12-30 | `1a0744b` | pick: picked news saved |
+| 2026-12-30 | `70822ab` | pick: picked news saved |
+| 2026-12-30 | `b09ca72` | pick: list sent |
+| 2026-12-30 | `64e1f46` | powercut: notices written |
+| 2026-12-30 | `14610c0` | powercut: notices written |
+| 2026-12-30 | `f66775f` | facebook RN-1040 |
+| 2026-12-30 | `ede6d55` | facebook RN-1038 |
+| 2026-12-30 | `19f5fb9` | powercut: notices written |
+| 2026-12-30 | `0b9cba3` | facebook RN-1020 |
+| 2026-12-30 | `73562f0` | facebook RN-1043 |
+| 2026-12-30 | `c5ef0fe` | facebook RN-1039 |
+| 2026-12-30 | `1cec5eb` | facebook RN-1041 |
+| 2026-12-30 | `f547f5f` | facebook RN-1042 |
+| 2026-12-30 | `cfee168` | facebook RN-1036 |
+| 2026-12-30 | `beeec52` | facebook RN-1037 |
+| 2026-12-30 | `cc68018` | powercut: notices written |
+| 2026-12-29 | `9ea275a` | pick: written and posted |
+| 2026-12-29 | `75d2fb4` | pick: picked news saved |
+| 2026-12-29 | `2e8c1ae` | pick: picked news saved |
+| 2026-12-29 | `4210aec` | pick: picked news saved |
+| 2026-12-29 | `1736705` | pick: list sent |
+| 2026-12-29 | `e21d69c` | comments: normal comments recorded (not e-mailed) |
+| 2026-12-29 | `559e6d6` | powercut: notices written |
+| 2026-12-29 | `5b34caa` | pick: written and posted |
+| 2026-12-29 | `d5ebdeb` | pick: picked news saved |
 <!-- recent-changes:end -->
