@@ -82,6 +82,7 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `59e8848` | Power cuts: written by code from the notice when the AI writers fail, never with a guess |
 | 2026-12-30 | `3fc6ce0` | Power cuts: a notice that lists its areas is not held for a district-only location (RN-869, 22 Dec) |
 | 2026-12-30 | `eddd50b` | Power cuts: a repeat only when the day and every area are already out, on every check (RN-815, the 19 Dec cut, was never posted) |
 | 2026-12-30 | `b493c2b` | powercut: notices written |
@@ -111,5 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `2e8c1ae` | pick: picked news saved |
 | 2026-12-29 | `4210aec` | pick: picked news saved |
 | 2026-12-29 | `1736705` | pick: list sent |
-| 2026-12-29 | `e21d69c` | comments: normal comments recorded (not e-mailed) |
 <!-- recent-changes:end -->
