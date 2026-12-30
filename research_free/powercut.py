@@ -203,12 +203,38 @@ def check(it, today, now):
     over = F.power_cut_over(title, "", pub, now)
     if over:
         return None, over
-    return {"id": pid(it["url"]), "url": it["url"], "title": title, "published": pub, "cut_day": day.isoformat()}, ""
+    n = {"id": pid(it["url"]), "url": it["url"], "title": title, "published": pub, "cut_day": day.isoformat()}
+    try:
+        import cutsame
+        n["areas"] = cutsame.areas(text)[:150]
+    except Exception as e:
+        log("areas not read:", str(e)[:80])
+    return n, ""
 
 
 def same_cut(a, b):
+    """a = the notice just read, b = one written / posted / found before. owner 30 Dec: one shared place in the headlines is not enough -
+    a list that names more areas is another notice (the writer and the poster compare again before it goes out)"""
     F = fr()
-    return a["url"] == b["url"] or (a.get("cut_day") == b.get("cut_day") and F.same_power_cut(a["title"], a["published"], b["title"], b["published"]))
+    if a["url"] == b["url"]:
+        return True
+    if a.get("cut_day") != b.get("cut_day") or not F.same_power_cut(a["title"], a["published"], b["title"], b["published"]):
+        return False
+    if a.get("areas") and b.get("areas"):
+        import cutsame
+        return not cutsame.enough_new(cutsame.new_areas(a["areas"], "\n".join([b["title"]] + b["areas"])), a["areas"])
+    return True
+
+
+def _posted_areas(sid, title):
+    """areas of a posted cut, from its saved text ([] = not known: the headline decides as before)"""
+    try:
+        fr()
+        import cutsame
+        import post
+        return cutsame.areas(title + "\n" + post.cut_text({"story_id": sid})) if sid else []
+    except Exception:
+        return []
 
 
 def _change_without_original(n, recent):
@@ -234,10 +260,11 @@ def cmd_find():
         log("Sheet rows not available - duplicate check uses this job's own list only:", str(e)[:120])
         recent = []
     posted = [{"url": norm(str(r.get("source") or "")), "title": r.get("headline_ta") or "", "published": r.get("published") or r.get("researched") or "",
-               "cut_day": ""} for r in recent if fr().is_power_cut(r.get("headline_ta") or "")]
+               "cut_day": "", "story_id": r.get("story_id")} for r in recent if fr().is_power_cut(r.get("headline_ta") or "")]
     for p in posted:
         d, _ = fr().cut_day(p["title"], p["published"])
         p["cut_day"] = d.isoformat() if d else ""
+        p["areas"] = _posted_areas(p.pop("story_id", ""), p["title"])
     # owner 2 Nov (review): a notice found earlier whose story never reached the Sheet (the writer failed) is tried again
     try:
         rows_all = list(recent) + list(bridge_get("queue").get("rows", []))

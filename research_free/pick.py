@@ -214,9 +214,10 @@ def check_article(it, recent):
     low = collect.low_interest(title, it["url"])
     if low and ("feature" in low or "editorial" in low):
         return None, low      # recipes, tips, opinion: not news (ceremonies / awards stay - the owner decides)
-    if is_posted(it["url"], title, recent):
+    cut_v = collect.cut_verdict(title, art["text"], art.get("published"), recent)      # owner 30 Dec: a power cut is compared by day + areas only
+    if cut_v or is_posted(it["url"], title if cut_v is None else "", recent):
         return None, "already posted"
-    if collect.same_event_filed(dict(art, title=title), recent, days=2):
+    if cut_v is None and collect.same_event_filed(dict(art, title=title), recent, days=2):
         return None, "same event already posted"
     pub = art.get("published") or ""
     n = {"title": title, "snippet": art["text"][:400], "published": pub, "mentions": 1}

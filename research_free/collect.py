@@ -302,10 +302,33 @@ def _fr():
     return freshness
 
 
+def cut_verdict(head, text, published, recent):
+    """owner 30 Dec (Kovai 8 Dec: Perur / Madhampatti refused as 'duplicate after write'): a power cut repeats the filed ones only when it is
+    for the same day and every area is in them (poster/cutsame.py). '' = news, None = no cut / areas not read: the older checks decide"""
+    try:
+        _fr()
+        import cutsame
+        if not cutsame.is_cut(head):
+            return None
+        import post
+        outs = [(r.get("story_id") or "a filed story", r.get("headline_ta") or "", post.cut_text(r) or _filed_script(r), r.get("published") or r.get("researched"))
+                for r in recent if cutsame.is_cut(r.get("headline_ta"))]
+        return cutsame.repeat((head, text, published), outs)
+    except Exception as e:
+        print("power cut areas not compared (older checks used):", str(e)[:120], flush=True)
+        return None
+
+
 def is_dup(art, d, recent):
+    if any(r.get("source") and r["source"] == art["url"] for r in recent):
+        return True
+    if d:
+        v = cut_verdict(d.get("tamil_headline") or art["title"], f"{d.get('caption') or d.get('instagram_caption') or ''}\n{d.get('reel_script') or ''}", art.get("published"), recent)
+        if v is not None:
+            if v:
+                print(f"power cut: every area is already in {v}", flush=True)
+            return bool(v)
     for r in recent:
-        if r.get("source") and r["source"] == art["url"]:
-            return True
         if _fr().similar(r.get("headline_ta", ""), (d or {}).get("tamil_headline", art["title"]), 0.72, r.get("researched")):
             return True
         if _fr().same_power_cut(r.get("headline_ta"), r.get("researched"), (d or {}).get("tamil_headline", art["title"]), art.get("published")):
@@ -1073,7 +1096,7 @@ def main():
         for n in news:
             if r.get("source") and (r["source"] == n["url"] or r["source"] in n["alts"]):
                 n["status"] = "already filed"
-            elif n["title"] and _fr().similar(r.get("headline_ta", ""), n["title"], 0.6, r.get("researched")):
+            elif n["title"] and not _fr().is_power_cut(n["title"]) and _fr().similar(r.get("headline_ta", ""), n["title"], 0.6, r.get("researched")):      # 30 Dec: a cut is compared by its areas (cut_verdict)
                 n["status"] = "already filed"
     for n in news:
         st = state.get(n["key"], {})
@@ -1200,11 +1223,14 @@ def main():
         low = "" if n.get("manual") else low_interest(art["title"], art["url"])
         if low:      # owner 31 Oct: the article's own headline (a listing title can differ) - checked before any model call
             return {"skip": "not written: " + low, "s": "notext", "log": f"skip ({area}) low interest ({low}): {art['title'][:50]}"}
-        if not n.get("manual") and any(_fr().similar(r.get("headline_ta", ""), art["title"], 0.55, r.get("researched"))
+        cut_v = None if n.get("manual") else cut_verdict(art["title"], art["text"], art["published"], recent)
+        if cut_v:
+            return {"skip": "already filed", "s": "dup", "log": f"skip ({area}) every area is already in {cut_v}: {art['title'][:50]}"}
+        if cut_v is None and not n.get("manual") and any(_fr().similar(r.get("headline_ta", ""), art["title"], 0.55, r.get("researched"))
                                        or same_news(r.get("headline_ta", ""), art["title"], r.get("researched"))
                                        or _fr().same_power_cut(r.get("headline_ta"), r.get("researched"), art["title"], art["published"]) for r in recent):      # already posted / written
             return {"skip": "already filed", "s": "dup", "log": f"skip ({area}) similar to a filed story: {art['title'][:50]}"}
-        dup = "" if n.get("manual") else same_event_filed(art, recent)
+        dup = "" if n.get("manual") or cut_v is not None else same_event_filed(art, recent)
         if dup:      # 29 Oct (Namakkal RN-193 = RN-168): the same event from another outlet under another headline is not written again
             return {"skip": "already filed", "s": "dup", "log": f"skip ({area}) same event as {dup}: {art['title'][:50]}"}
         area = allnews.area_of_story(art["title"], art["text"])      # always AREA ("N"): the one Kovai Minnal page
@@ -1296,7 +1322,7 @@ def main():
             story["post_to"] = PAGE_NAME      # single page: every story is posted on Kovai Minnal only (no collab)
             story["_area"], story["_score"] = area, n["score"]
             out.append(story)
-            recent.append({"headline_ta": story["tamil_headline"], "source": art["url"], "reel_script": story.get("reel_script") or "",      # 30 Oct RN-214 = RN-209,
+            recent.append({"headline_ta": story["tamil_headline"], "source": art["url"], "reel_script": story.get("reel_script") or "", "caption": story.get("caption") or story.get("instagram_caption") or "", "published": art.get("published") or "",      # 30 Oct RN-214 = RN-209,
                            "story_id": story.get("story_id") or "a story filed this round",                                                    # filed 20 min apart in one round
                            "researched": datetime.datetime.now(_fr().IST).strftime("%d %b %Y, %H:%M")})
             filed_titles.append(art["title"])

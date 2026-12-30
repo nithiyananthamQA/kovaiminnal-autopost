@@ -435,6 +435,45 @@ def power_cut_row_over(row, today=None):
     return f"stale: the power cut was on {day:%d %b} - over" if day < today else f"stale: power cut is today ({day:%d %b}) - posted only before its day"
 
 
+_CUT_TEXTS = {}
+
+
+def cut_text(o):
+    """caption + reel script of a story: from the row, else from its saved prebuilt file (the 'recent' rows carry neither)"""
+    if o.get("caption") or o.get("reel_script"):
+        return f"{o.get('caption') or ''}\n{o.get('reel_script') or ''}"
+    sid = o.get("story_id") or ""
+    if sid not in _CUT_TEXTS:
+        _CUT_TEXTS[sid] = ""
+        for f in CACHE.glob(f"{sid}_*_text.json") if sid else []:
+            try:
+                d = json.loads(f.read_text(encoding="utf-8"))
+                _CUT_TEXTS[sid] = f"{d.get('caption') or ''}\n{d.get('reel_script') or ''}"
+            except Exception:
+                pass
+    return _CUT_TEXTS[sid]
+
+
+def cut_verdict(row, outs):
+    """owner 30 Dec (RN-815): poster/cutsame.py - same day AND every area already out. None = the older checks decide"""
+    import cutsame
+    try:
+        return cutsame.repeat((row.get("headline_ta") or "", f"{row.get('caption') or ''}\n{row.get('reel_script') or ''}", row.get("published") or row.get("researched")), outs)
+    except Exception as e:
+        log("power cut areas not compared (older checks used):", row.get("story_id"), str(e)[:120])
+        return None
+
+
+def posted_cuts(row):
+    """[(id, headline, text, time)] of the other power cuts that went out, from the Sheet's rows"""
+    out = []
+    for o in ALL_ROWS:
+        went = any(str(v).startswith("http") for k, v in o.items() if k.endswith("_link")) or str(o.get("post_status") or "").lower().startswith(("posted", "partly"))
+        if went and o.get("story_id") != row.get("story_id") and CUT_HEAD.search(o.get("headline_ta") or ""):
+            out.append((o.get("story_id"), o.get("headline_ta") or "", cut_text(o), o.get("published") or o.get("researched")))
+    return out
+
+
 def cut_repeat(row):
     """1 Dec (Madurai, its first day): the same cut from three papers - the power-cut job's notices count as TICKED (owner_picked), so the
     duplicate check behind that door was never asked and two reels of one cut went out 7 minutes apart (Chennai RN-367 / RN-375 of 29 Nov: the same).
@@ -447,6 +486,10 @@ def cut_repeat(row):
         return ""
     if not RECENT_OK[0] and not any(ig_recent(pg) for pg in pages_of(row)):
         return "waits: the posted rows could not be read (a power cut is never posted without the repeat check)"
+    outs = posted_cuts(row) + [("Instagram " + str(ts), (cap or "").strip().split("\n")[0], cap or "", ts) for pg in pages_of(row) for ts, cap in ig_recent(pg)]
+    verdict = cut_verdict(row, outs)
+    if verdict is not None:
+        return f"duplicate of {verdict}" if verdict else ""
     mine = (head, row.get("reel_script") or "", row.get("published") or row.get("researched"))
     def same(h, text, when):
         return freshness.same_power_cut(h, when, head, mine[2]) or freshness.same_cut_areas(h, text, when, *mine)
@@ -562,7 +605,7 @@ def _skip_reason_base(row):
         why = freshness.old_event((row.get("headline_ta") or "") + " " + (row.get("reel_script") or ""))
         if why:      # owner 29 Oct (RN-29): an old event re-told in a new article
             return why
-        if row.get("reel_script"):      # owner 29 Oct (RN-13/RN-24): the same event from another outlet, in other words
+        if row.get("reel_script") and cut_verdict(row, []) is None:      # owner 29 Oct (RN-13/RN-24): the same event from another outlet, in other words
             global _EVENT_DF
             if _EVENT_DF is None:
                 _EVENT_DF = freshness.event_df([script_of(o) for o in ALL_ROWS])
@@ -582,6 +625,9 @@ def _skip_reason_base(row):
     why = not_coimbatore(row)
     if why:
         return why
+    verdict = cut_verdict(row, posted_cuts(row))
+    if verdict is not None:      # owner 30 Dec: a power cut is compared by day + areas only
+        return f"duplicate of {verdict}" if verdict else ""
     for o in ALL_ROWS:
         went_out = o.get("coimbatore_link") or o.get("reel_link") or str(o.get("post_status") or "").lower().startswith(("posted", "partly"))
         if o.get("story_id") == row.get("story_id") or not went_out:
@@ -1804,6 +1850,9 @@ def ig_duplicate(row, page):
     """the story id/time of a recent Instagram post of this page that is the same news, else ''"""
     import freshness
     ta, en = (row.get("headline_ta") or "").strip(), (row.get("headline_en") or "").strip().lower()
+    verdict = cut_verdict(row, [(ts, cap.strip().split("\n")[0], cap, ts) for ts, cap in ig_recent(page)])
+    if verdict is not None:      # owner 30 Dec (RN-815): never by the first 40 words, every cut opens with the same ones
+        return verdict
     for ts, cap in ig_recent(page):
         head = cap.strip().split("\n")[0]
         if hasattr(freshness, "cancel_differs") and freshness.cancel_differs(ta or row.get("caption") or "", head):

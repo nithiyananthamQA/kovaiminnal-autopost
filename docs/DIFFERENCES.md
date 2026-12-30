@@ -320,3 +320,6 @@ Llama - the reference writes with Gemini then Groq, Claude only when both fail).
   (27 Nov), ours was 35 (26 Nov). Instagram's own 50-in-24-hours guard stays as it was.
 - pick.yml: PICK_ROUND_TOP 3/5/3/3/3/2 = 19 a day (+ the gold-rate reel = 20; power cuts on top), PICK_EXTRA_MAX 0 (was 28 + up to 3 a round).
 - research_free/pick.py verify: a news waiting for tomorrow under the limit is "waiting", not a failure (no red job, no e-mail).
+- poster/cutsame.py (30 Dec 2026): two power cuts are the same news only for the same day with every area already out. The reference has the
+  same rule since 14 Dec (freshness.same_cut_areas / cut_areas_covered, by its list of towns); ours reads the area names from the notice, so a
+  village missing from the list counts too. One or two odd names in a long list (up to 1 in 8) are still a repeat (RN-102 = RN-97, owner 19 Nov).
