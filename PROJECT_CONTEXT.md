@@ -82,6 +82,8 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 <!-- recent-changes:start (updated automatically by .github/workflows/context.yml - do not edit by hand) -->
 | Date | Commit | Change |
 |---|---|---|
+| 2026-12-30 | `eddd50b` | Power cuts: a repeat only when the day and every area are already out, on every check (RN-815, the 19 Dec cut, was never posted) |
+| 2026-12-30 | `b493c2b` | powercut: notices written |
 | 2026-12-30 | `5b775ce` | Power-cut finder: this city's own search words, Daily Thanthi and Maalaimalar added, News18 left out (GitHub is refused), unopened pages named in the log |
 | 2026-12-30 | `d50ff7a` | powercut: notices written |
 | 2026-12-30 | `314d85f` | goldrate posted |
@@ -110,6 +112,4 @@ python3 tools/repost.py RN-158               # (Actions: repost) post a reel aga
 | 2026-12-29 | `1736705` | pick: list sent |
 | 2026-12-29 | `e21d69c` | comments: normal comments recorded (not e-mailed) |
 | 2026-12-29 | `559e6d6` | powercut: notices written |
-| 2026-12-29 | `5b34caa` | pick: written and posted |
-| 2026-12-29 | `d5ebdeb` | pick: picked news saved |
 <!-- recent-changes:end -->
