@@ -323,3 +323,6 @@ Llama - the reference writes with Gemini then Groq, Claude only when both fail).
 - poster/cutsame.py (30 Dec 2026): two power cuts are the same news only for the same day with every area already out. The reference has the
   same rule since 14 Dec (freshness.same_cut_areas / cut_areas_covered, by its list of towns); ours reads the area names from the notice, so a
   village missing from the list counts too. One or two odd names in a long list (up to 1 in 8) are still a repeat (RN-102 = RN-97, owner 19 Nov).
+- research_free/cut_code.py (30 Dec 2026): a power cut the AI writers could not write is written by code from the notice, as in the reference (21 Dec).
+  Ours is its own short file, not a port of cut_code / cutsplit / cut_template: only a notice of one district with a printed date, one time
+  window and every substation list read is written; anything else stays unwritten and the reason is in the log.
