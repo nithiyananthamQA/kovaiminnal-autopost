@@ -240,7 +240,8 @@
    "score": 9.0,
    "power_cut": false,
    "listed_at": "2026-12-30T01:01:33.379922+05:30",
-   "picked_at": "2026-12-30T09:03:32.059587+05:30"
+   "picked_at": "2026-12-30T09:03:32.059587+05:30",
+   "refused": "not filed: stale: announced date 28 Feb has passed"
   },
   "C38d51f0": {
    "id": "C38d51f0",
@@ -322,7 +323,8 @@
    "score": 12.08,
    "power_cut": false,
    "listed_at": "2026-12-30T05:01:27.584227+05:30",
-   "picked_at": "2026-12-30T09:03:32.059578+05:30"
+   "picked_at": "2026-12-30T09:03:32.059578+05:30",
+   "posted": true
   },
   "C53ab94e": {
    "id": "C53ab94e",
@@ -410,7 +412,8 @@
    "score": 10.5,
    "power_cut": false,
    "listed_at": "2026-12-30T09:01:33.592780+05:30",
-   "picked_at": "2026-12-30T09:03:32.059584+05:30"
+   "picked_at": "2026-12-30T09:03:32.059584+05:30",
+   "refused": "not filed: duplicate after write"
   },
   "Cd62b5be": {
    "id": "Cd62b5be",
@@ -1725,7 +1728,11 @@
     "C8d3b426",
     "C984fbc4",
     "Ce3c4124"
-   ]
+   ],
+   "refused": {
+    "C8d3b426": "not filed: stale: announced date 28 Feb has passed",
+    "Ce3c4124": "not filed: duplicate after write"
+   }
   }
  },
  "retry": {}
